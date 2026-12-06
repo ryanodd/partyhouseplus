@@ -1,0 +1,15 @@
+event_inherited();
+FRICTION = false;
+IGNORE_WALLS = false;
+MOVE_MAX_SPEED = 2;
+WILL_BOUNCE = true;
+USE_PLATFORM_WALLS = true;
+TOP_BOUNDARY = scr29_FindLevelBottom(y) - 216;
+BOTTOM_BOUNDARY = scr29_FindLevelBottom(y);
+LEFT_BOUNDARY = 0;
+RIGHT_BOUNDARY = 9000;
+faceDirection = scrChoose(-1, 1);
+timer = scrIRandomRange(0, 40);
+eatPlayer = 0;
+hp = 1;
+changeTime = 40;

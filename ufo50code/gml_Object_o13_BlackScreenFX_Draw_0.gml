@@ -1,0 +1,1 @@
+scrFillScreen(0);

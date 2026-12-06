@@ -1,0 +1,16 @@
+event_inherited();
+FRICTION = 0;
+STOPPED = 1;
+CHASE = 2;
+EXPLODE_ON_DEATH = true;
+LURE_TIME_SETTING = 200;
+moveDirection = DOWN;
+faceDirection = DOWN;
+state = STOPPED;
+timer = scrIRandom(199);
+spawnTimer = 40;
+hp = 3;
+damage = 40;
+lavaProof = true;
+depth = 400;
+mask_index = s30_PumpkinMask;

@@ -1,0 +1,14 @@
+event_inherited();
+scr13_InitPhysics();
+scr13_InitSharedConstants();
+scrFlickerInit(id);
+hp = 3;
+invincibleTimer = 0;
+shrapnelSprite = SHRAPNEL_METAL;
+image_speed = 0;
+image_index = 0;
+invincible = false;
+frozen = false;
+type = OBJ_DESTRUCTIBLE;
+onTracks = false;
+tInvincibleHit = 0;

@@ -1,0 +1,11 @@
+event_inherited();
+life = 3;
+dropRate = 0;
+x += 4;
+y += 4;
+xx = x;
+yy = y;
+dir = 180;
+step = 0;
+image_speed = 0.25;
+depth = 10;

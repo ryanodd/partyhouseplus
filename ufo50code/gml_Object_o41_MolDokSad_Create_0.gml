@@ -1,0 +1,17 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 27;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[7];
+species = SPECIES_MOLDOK;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_VISITED_MICRO;
+rewardStars = 20;
+completedText[0] = scrStringExt("moldok_sad_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("moldok_sad_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("moldok_sad_c3", "*", DIALOGUE_LENGTH, 0);
+completedText[3] = scrStringExt("moldok_sad_c4", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("moldok_sad_p1", "*", DIALOGUE_LENGTH, 0);

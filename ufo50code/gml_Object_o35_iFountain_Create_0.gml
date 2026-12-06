@@ -1,0 +1,12 @@
+ox = 0;
+oy = 0;
+si = 20;
+sirange = 4;
+visRangeMax = 3;
+visRangeMin = 0;
+isWall = false;
+canMove = false;
+used = false;
+uses = max(3 - floor(o35_Game.currentFloor * 0.5), 1);
+interactName[0] = scrString("env_fountain_prompt");
+interactRange = 0;

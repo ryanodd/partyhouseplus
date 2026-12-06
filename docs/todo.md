@@ -1,3 +1,7 @@
+Writer +2 -> +1 pop per trouble
+
+---
+
 Butler 1 pop -> 1 cash
 
 Bartender costs 11 -> 14
@@ -16,8 +20,6 @@ Cheerleader costs 5 -> 6
 Dancer costs 7 -> 6
 
 Cute dog costs 7 -> 8
-
-Writer +2 -> +1 pop per trouble
 
 Monkey 4 -> 6 pop
 Monkey costs 4 -> 5

@@ -1,0 +1,9 @@
+LEFT = -1;
+RIGHT = 1;
+faceDirection = RIGHT;
+origin = -4;
+hp = 1;
+image_speed = 0.3;
+depth = 40;
+onFire = false;
+burnTimer = 0;

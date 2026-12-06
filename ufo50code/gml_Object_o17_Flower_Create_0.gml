@@ -1,0 +1,16 @@
+event_inherited();
+depth = 51;
+hp = 14000;
+big = true;
+scoreVal = 0;
+encounter = 0;
+image_speed = 0.1;
+depth = 70;
+invincibility = 9999;
+blinkSprite = s17_FlowerBossDamage;
+currSpeed = 2;
+direction = 270;
+speed = currSpeed;
+fireTimerMax = 9;
+fireTimer = fireTimerMax;
+stopY = 128;

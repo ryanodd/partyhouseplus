@@ -1,0 +1,14 @@
+depth = 202;
+target = -1;
+segNum = 0;
+damage = 200;
+shake = 0;
+boss = true;
+hpMax = 50;
+hp = hpMax;
+invincibility = 0;
+blink = 0;
+blinkToggle = false;
+targetX = x;
+targetY = y;
+targetTime = 0;

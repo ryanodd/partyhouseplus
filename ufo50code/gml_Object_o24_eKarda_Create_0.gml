@@ -1,0 +1,13 @@
+event_inherited();
+activeState = STATE_ACTIVE;
+deathType = 4;
+spd = 1.5;
+jumpSpawn = false;
+sRun = s24_eKarda;
+sJump = s24_eKardaJump;
+sDead = s24_eFoolDead;
+sPeek = s24_eKardaPeek;
+sDrop = s24_eKardaDrop;
+init = false;
+image_speed = 0.16666666666666666;
+visible = false;

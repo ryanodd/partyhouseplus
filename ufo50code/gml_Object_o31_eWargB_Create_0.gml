@@ -1,0 +1,15 @@
+event_inherited();
+life = 4;
+invincible = 2;
+dangerous = false;
+runIn = true;
+dropRate = 0;
+stunnable = false;
+xsine = 90;
+ysine = 270;
+t = 60;
+ys = 0;
+ye = 80;
+init = false;
+image_speed = 0.2;
+visible = false;

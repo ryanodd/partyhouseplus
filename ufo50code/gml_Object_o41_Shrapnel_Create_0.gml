@@ -1,0 +1,10 @@
+event_inherited();
+timer = 0;
+imageAngle = scrChoose(0, 90, 180, 270);
+image_speed = 0;
+image_index = 0;
+ignoreWalls = true;
+ignoreFloor = true;
+poisoned = false;
+flickerTimer = 0;
+depth = -15;

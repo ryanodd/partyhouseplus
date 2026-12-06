@@ -1,0 +1,10 @@
+event_inherited();
+image_speed = 0;
+walkAnimFrame = 0;
+walkAnimCounter = 0;
+WALK_ANIM_SPEED = 20;
+shakeCount = 0;
+shakeX = 0;
+shakeY = 0;
+dir = 270;
+depthMod = 0;

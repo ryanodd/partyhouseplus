@@ -1,0 +1,16 @@
+event_inherited();
+depth = 100;
+hp = 10;
+deathType = 1;
+weaponIdp = 0;
+dflash = 0;
+invincible = 0;
+face = 1;
+image_speed = 0.1;
+state = 0;
+moveCount = 30;
+faceLeft = true;
+shotCount = 0;
+shotCountMax = 6;
+t = 0;
+flyMode = 0;

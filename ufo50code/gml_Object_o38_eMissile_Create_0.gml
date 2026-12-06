@@ -1,0 +1,11 @@
+event_inherited();
+depth = -5;
+life = 0.1;
+damageValue = 4;
+deletable = true;
+image_speed = 0;
+image_index = 1;
+speed = 0.5;
+tt = 0;
+iFlash = 0;
+tFlash = 0;

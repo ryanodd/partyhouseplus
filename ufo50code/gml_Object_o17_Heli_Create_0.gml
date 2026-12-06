@@ -1,0 +1,14 @@
+event_inherited();
+depth = 50;
+hp = 100;
+scoreVal = 20;
+hasShadow = false;
+blinkSprite = s17_HeliDamage;
+currSpeed = 3;
+direction = 90;
+speed = currSpeed;
+stopY = 64;
+z = 0;
+zVel = 0;
+alarm[1] = 20;
+image_speed = 1/3;

@@ -1,0 +1,15 @@
+event_inherited();
+activeState = STATE_FROZEN_ACTIVE;
+xx = x;
+yy = y;
+xsp = scrRandomRange(-0.2, 0.2);
+ysp = scrRandomRange(-0.2, 0.2);
+xaim = x;
+yaim = y;
+spdMax = 0.35;
+acc = 0.01;
+rot = scrIRandomRange(0, 359);
+rdir = scrChoose(-1, 1);
+image_speed = 0.1;
+depth = -110;
+visible = true;

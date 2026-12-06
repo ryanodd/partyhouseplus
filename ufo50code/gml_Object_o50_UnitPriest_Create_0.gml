@@ -1,0 +1,12 @@
+event_inherited();
+type = PRIESTS;
+attackStyle = RANGE;
+spd = 0.2;
+hp = 3;
+damageMax = 5;
+damageMin = 3;
+attackFreq = 110;
+attackScript = scr50_PriestAttack;
+rangeMax = 88;
+rangeMin = 0;
+value = o50_Game.UNIT_VALUE[type];

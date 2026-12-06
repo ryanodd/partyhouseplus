@@ -1,0 +1,11 @@
+event_inherited();
+image_speed = 0;
+image_index = 0;
+depth = 35;
+imageIndexBase = 0;
+timer = 100;
+TIME_TO_FIRE = 150;
+dir = 0;
+playerX = room_width;
+playerY = room_height;
+killCredit = true;

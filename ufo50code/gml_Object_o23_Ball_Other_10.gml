@@ -1,0 +1,15 @@
+aimInputActive = false;
+newShot = true;
+aim = 90;
+shotCharge = 0;
+shotChargeFlash = 0;
+tOverload = 0;
+dunkReady = false;
+dunkActive = false;
+flamingBallReady = false;
+flamingBallTimer = -1;
+distEvaluated = false;
+closeShot = false;
+inWater = false;
+idleTime = 0;
+goalDist = round(abs(x - (currGoal.x + 8)));

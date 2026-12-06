@@ -1,0 +1,11 @@
+event_inherited();
+depth = 50;
+hp = 3000;
+big = true;
+scoreVal = 400;
+encounter = 0;
+blinkSprite = s17_MothDamage;
+currSpeed = 2;
+direction = 270;
+speed = currSpeed;
+stopY = 96;

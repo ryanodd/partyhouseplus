@@ -1,0 +1,13 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 19;
+faceDirection = RIGHT;
+dialogueColor = global.palette[12];
+species = SPECIES_ALGAEAN;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_VISITED_MICRO;
+completedText[0] = scrStringExt("algean_freed_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("algean_freed_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("algean_freed_c3", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("algean_freed_p1", "*", DIALOGUE_LENGTH, 0);
+rewardStars = 5;

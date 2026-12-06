@@ -1,0 +1,11 @@
+event_inherited();
+hpMax = 1200;
+hp = hpMax;
+mode = 0;
+moveCount = 30;
+vspd = 0;
+xposition = (camera_get_view_x(view_get_camera(0)) + 288) - 64;
+droneCount = 0;
+image_speed = 0;
+deathSfx = false;
+worth = 300;

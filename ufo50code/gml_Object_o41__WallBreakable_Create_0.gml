@@ -1,0 +1,14 @@
+event_inherited();
+depth = 40;
+scr41_InitConstants();
+SIDE_BOUNCINESS = 0.7;
+scrFlickerInit(id);
+category = CAT_WALL_BREAKABLE;
+seed = scr41_ObjectSeed();
+image_speed = 0;
+depth = 40;
+hurtTimer = 0;
+hp = 2;
+createChild = true;
+childBlock = 0;
+childBlockOwner = -4;

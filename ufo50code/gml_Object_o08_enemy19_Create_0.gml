@@ -1,0 +1,12 @@
+event_inherited();
+life = 16;
+shrapnel = 1;
+t = -20;
+x += 8;
+y += 8;
+yStop = y;
+y += 320;
+ysp = -16;
+img = 0;
+z = 24;
+scr08_perspective();

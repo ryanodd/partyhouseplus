@@ -1,0 +1,11 @@
+event_inherited();
+visible = true;
+hp = 8;
+moveSpeed = 0.8;
+damage = 2;
+behavior = o48_Game.BEHAVIOR_CHASE;
+resource = o48_Game.rarityRes[o48_Game.EXTRA_RARE];
+deathEvent = o48_Game.DEATH_NONE;
+xPos = o48_Game.pX;
+yPos = o48_Game.pY;
+flying = true;

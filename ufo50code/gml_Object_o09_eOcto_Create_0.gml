@@ -1,0 +1,11 @@
+state = -1;
+moveCount = 0;
+shootCountMax = 360;
+shootCount = shootCountMax;
+waterNum = 0;
+waterCountMax = 40;
+waterCount = 0;
+hpStart = 12;
+hp = hpStart;
+origX = x;
+origY = 1360;

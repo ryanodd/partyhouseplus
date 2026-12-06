@@ -1,0 +1,2 @@
+exit;
+hours += 1;

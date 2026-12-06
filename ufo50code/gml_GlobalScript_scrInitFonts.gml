@@ -1,0 +1,42 @@
+function scrInitFonts()
+{
+    var fontMapNoJP = " !\"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_'abcdefghijklmnopqrstuvwxyz";
+    fontMapNoJP += "{|}~¡°¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖ×ØÙÚÛÜÝẞßàáâãäåæçèéêëìíîïñòóôõöøùúûüýÿ«»±œŒ";
+    var fontMapJP = "…♪、。「」『』【】〜〽ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽまみむめもゃやゅゆょよらりるれろゎわゐをんゔゕゖ゛゜゠ァアィイゥウェエォオカガキギクグケゲコゴサザシジスズセゼソゾタダチヂッツヅテデトドナニヌネノハバパヒビピフブプヘベペホボポマミムメモャヤュユョヨラリルレロヮワヲンヴヵヶヷヺ・ー！：×△〇◎？☐～（）０１２３４５６７８９";
+    var fontMapFull = fontMapNoJP + fontMapJP;
+    var fontMapBasic = " !'()-./0123456789?@ABCDEFGHIJKLMNOPQRSTUVWXYZ¡¿ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÑÒÓÔÕÖØÙÚÛÜÝẞß«»";
+    var fontMapBasicJP = fontMapBasic + fontMapJP;
+    var fontMapDigital = "-0123456789[";
+    var fontMapDigitalAlphabet = "-0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+    font_add_enable_aa(false);
+    global.fontThinOutline = font_add_sprite_ext(sFontThinOutline, fontMapNoJP, false, 0);
+    global.fontDefault = font_add_sprite_ext(sFontDefault, fontMapNoJP, false, 0);
+    global.fontDefault_JP = font_add_sprite_ext(sFontDefault_JP, fontMapFull, false, 0);
+    global.fontDefaultNoShadow = font_add_sprite_ext(sFontDefaultNoShadow, fontMapNoJP, false, 0);
+    global.fontDefaultNoShadow_JP = font_add_sprite_ext(sFontDefaultNoShadow_JP, fontMapFull, false, 0);
+    global.fontNoShadow = font_add_sprite_ext(sFontNoShadow, fontMapFull, false, 0);
+    global.fontTerminal = font_add_sprite_ext(sFontNoShadow, fontMapFull, false, 0);
+    global.fontGrimstone = font_add_sprite_ext(sFontGrimstone, fontMapFull, false, 0);
+    global.fontFancyShort = font_add_sprite_ext(sFontGrimstoneNoBG, fontMapFull, false, 0);
+    global.fontHandwriting = font_add_sprite_ext(sFontHandwriting, fontMapFull, false, 0);
+    global.fontBlocky = font_add_sprite_ext(sFontBlocky, fontMapFull, false, 0);
+    global.fontAlien = font_add_sprite_ext(sFontAlien, fontMapFull, false, 0);
+    global.fontAvianos = font_add_sprite_ext(sFontAvianos, fontMapFull, false, 0);
+    global.fontUFO = font_add_sprite_ext(sFontUFO, fontMapFull, false, 0);
+    global.fontTall = font_add_sprite_ext(sFontTall, fontMapFull, false, 0);
+    global.fontTallBG = font_add_sprite_ext(sFontTallBG, fontMapFull, false, 0);
+    global.fontGradient = font_add_sprite_ext(sFontGradient, fontMapFull, false, 0);
+    global.fontKanji12 = font_add(working_directory + "fonts\\JF-Dot-ShinonomeMin12-Alt.ttf", 9, false, false, 32, 127);
+    global.fontBlockyTall = font_add_sprite_ext(sFontBlockyTall, fontMapFull, false, 0);
+    global.fontBigWestern = font_add_sprite_ext(sFontBigWestern, fontMapFull, false, 0);
+    global.fontDigital = font_add_sprite_ext(sFontDigital, fontMapDigital, false, 0);
+    global.fontDigital2 = font_add_sprite_ext(sFontDigital2, fontMapDigitalAlphabet, false, 0);
+    global.fontDigitalBig = font_add_sprite_ext(sFontDigitalBig, fontMapDigital, false, 0);
+    global.fontDigitalMini = font_add_sprite_ext(sFontDigitalMini, fontMapDigital, false, 0);
+    global.fontDotMatrix = font_add_sprite_ext(sFontDotMatrix, fontMapBasicJP, true, 2);
+    global.fontCrackBig = font_add_sprite_ext(sFontCrackBig, fontMapBasic, false, 0);
+    global.fontCrackHeader = font_add_sprite_ext(sFontCrackHeader, fontMapBasic, false, 0);
+    global.fontCrackSmall = font_add_sprite_ext(sFontCrackSmall, fontMapBasic, false, 0);
+    global.currFont = global.fontDefault;
+    global.prePauseFont = global.fontDefault;
+}

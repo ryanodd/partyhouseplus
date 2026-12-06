@@ -1,0 +1,2 @@
+exit;
+aiVersus = !aiVersus;

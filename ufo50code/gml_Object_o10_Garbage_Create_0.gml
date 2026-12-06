@@ -1,0 +1,11 @@
+hp = 1;
+moveCountMax = 40;
+moveCount = moveCountMax;
+doesBump = true;
+bump = 0;
+yy = y;
+ys = 0;
+ysin = scrChoose(90, 270);
+image_index = scrIRandomRange(0, 2);
+image_speed = 0;
+depth = 200;

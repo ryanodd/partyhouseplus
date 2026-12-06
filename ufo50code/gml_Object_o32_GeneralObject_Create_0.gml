@@ -1,0 +1,15 @@
+event_inherited();
+zSpeed = 0;
+zGrav = 0;
+zGround = 0;
+destOnGround = true;
+destOnWall = true;
+flicker = 0;
+shadow = 8;
+so[0] = 0;
+so[1] = 0;
+flashing = 0;
+hitspot_x = -1;
+hitspot_y = -1;
+lifetime = -1;
+owner = -4;

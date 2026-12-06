@@ -1,0 +1,9 @@
+depth = 90;
+state = 0;
+t = 0;
+cycle = 1;
+sNum = 0;
+spawnList = -1;
+sprite_index = s03_Goal;
+image_index = 1;
+image_speed = 0;

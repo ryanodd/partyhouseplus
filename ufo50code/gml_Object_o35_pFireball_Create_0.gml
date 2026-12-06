@@ -1,0 +1,10 @@
+event_inherited();
+depth = 1;
+yVel = -4;
+goToX = -1;
+goToY = -1;
+sprite_index = s35_fpElement;
+image_index = 54;
+image_speed = 0;
+alarm[0] = 30;
+alarm[1] = 5;

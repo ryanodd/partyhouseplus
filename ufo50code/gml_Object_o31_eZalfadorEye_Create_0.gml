@@ -1,0 +1,11 @@
+event_inherited();
+life = 100;
+dropRate = 0;
+dangerous = false;
+invincible = 2;
+runIn = true;
+deathAnim = 1;
+dad = -4;
+lifep = life;
+image_speed = 0.16666666666666666;
+depth = 65;

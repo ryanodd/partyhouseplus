@@ -1,0 +1,13 @@
+event_inherited();
+life = 2;
+guts = true;
+z = 0;
+scr08_perspective();
+xWarp = x;
+yWarp = y;
+warn = instance_create(x, y, o08_Warn2b);
+x = -40;
+y = -40;
+img = 0;
+rot = 0;
+drawdly = true;

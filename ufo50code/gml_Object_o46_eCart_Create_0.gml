@@ -1,0 +1,12 @@
+event_inherited();
+life = 2;
+worth = 200;
+spd = 1;
+step = 0;
+image_speed = 0;
+rot = 0;
+xa[0] = x;
+ya[0] = y;
+xa[1] = x;
+ya[1] = y;
+shotState = 1;

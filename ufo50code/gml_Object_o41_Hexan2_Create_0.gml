@@ -1,0 +1,18 @@
+event_inherited();
+isMicro = true;
+ADDITIONAL_HEIGHT = 28;
+faceDirection = RIGHT;
+dialogueColor = global.palette[12];
+species = SPECIES_HEXAN;
+hasRequestReward = true;
+mustRequest = false;
+requestText[0] = scrStringExt("hexan2_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("hexan2_q2", "*", DIALOGUE_LENGTH, 0);
+requestShortText[0] = scrStringExt("hexan2_qs1", "*", DIALOGUE_LENGTH, 0);
+requestShortText[1] = scrStringExt("hexan2_qs2", "*", DIALOGUE_LENGTH, 0);
+requestObj = o41_LampianBook;
+completedText[0] = scrStringExt("hexan2_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("hexan2_c2", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("hexan2_p1", "*", DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("hexan2_p2", "*", DIALOGUE_LENGTH, 0);
+rewardEvent = EVENT_HEXAN_GOT_BOOK;

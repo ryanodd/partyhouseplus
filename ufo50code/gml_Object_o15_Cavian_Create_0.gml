@@ -1,0 +1,12 @@
+event_inherited();
+state = -1;
+image_speed = 0.2;
+depth = 1;
+hp = 8;
+jumpBlastInstantDeath = false;
+moveCount = 120;
+dir = 0;
+offY = -16;
+alarm[1] = 800;
+deathSound = false;
+hasKey = true;

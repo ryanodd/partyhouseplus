@@ -1,0 +1,13 @@
+event_inherited();
+life = 3;
+dropRate = 0;
+stunnable = false;
+dangerous = false;
+passivelyDeletable = false;
+runIn = true;
+deathAnim = 2;
+xCenter = 8;
+yCenter = 8;
+t = ((x % 64) / 16) * 30;
+image_speed = 0;
+depth = 10;

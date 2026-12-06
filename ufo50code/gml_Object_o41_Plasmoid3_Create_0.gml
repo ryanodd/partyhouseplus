@@ -1,0 +1,10 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 23;
+faceDirection = RIGHT;
+dialogueColor = global.palette[4];
+species = SPECIES_PLASMOID;
+completedText[0] = scrStringExt("plasmoid3_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("plasmoid3_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("plasmoid3_c3", "*", DIALOGUE_LENGTH, 0);
+completedText[3] = scrStringExt("plasmoid3_c4", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("plasmoid3_p1", "*", DIALOGUE_LENGTH, 0);

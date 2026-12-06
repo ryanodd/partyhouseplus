@@ -1,0 +1,17 @@
+depth = 150;
+life = 1;
+damage = 1;
+hasTarget = false;
+target = -1;
+faceLeft = false;
+xVel = 0;
+yVel = 0;
+speed = 1;
+direction = 0;
+shotDir = 0;
+shotSpeed = 0;
+shotTurn = 2;
+tBubble = 0;
+soundExplode[0] = sfx_explosion03a;
+soundExplode[1] = sfx_explosion03b;
+soundExplode[2] = sfx_explosion03c;

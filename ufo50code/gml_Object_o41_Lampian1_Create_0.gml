@@ -1,0 +1,13 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 31;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[3];
+species = SPECIES_LAMPIAN;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_MADE_PILGRIMAGE;
+requestText = scrStringExt("lampian1_q1", "*", DIALOGUE_LENGTH, 0);
+requestShortText = requestText;
+completedText = scrStringExt("lampian1_c1", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

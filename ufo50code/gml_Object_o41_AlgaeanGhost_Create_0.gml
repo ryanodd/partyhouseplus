@@ -1,0 +1,11 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 26;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = true;
+dialogueColor = 16777215;
+passiveText[0] = scrStringExt("ghost_p1", "*", DIALOGUE_LENGTH, 0);
+rewardEvent = EVENT_TALKED_TO_GHOST;
+visible = false;
+flashing = false;
+species = SPECIES_ALGAEAN;

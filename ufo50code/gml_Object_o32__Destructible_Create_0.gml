@@ -1,0 +1,12 @@
+USER_RESET = 0;
+USER_GET_HIT = 1;
+zHeight = 0;
+destroyed = false;
+speedChange = -1;
+doesStun = true;
+hitPlayer = true;
+hitEnemies = false;
+offScreenRespawn = false;
+destroySprite = -1;
+image_speed = 0;
+depth = 90;

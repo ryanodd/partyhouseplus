@@ -1,0 +1,9 @@
+xBackClouds = 0;
+xFrontClouds = 0;
+xBackMountains = 0;
+xFrontMountains = 0;
+xTrainTracks = 0;
+screenPos = 0;
+oldScreenPos = 0;
+ending = false;
+depth = 200;

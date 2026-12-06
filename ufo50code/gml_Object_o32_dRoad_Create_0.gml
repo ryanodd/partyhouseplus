@@ -1,0 +1,10 @@
+spawnTime = 0;
+spawnFrequency = 10;
+var n = 0;
+MODE_VERTICAL = n;
+n++;
+MODE_HORIZONTAL = n;
+n++;
+mode = MODE_HORIZONTAL;
+init = false;
+depth = 550;

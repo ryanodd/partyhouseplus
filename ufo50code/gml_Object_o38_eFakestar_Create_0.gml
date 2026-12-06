@@ -1,0 +1,12 @@
+event_inherited();
+life = 2;
+coinValue = 2;
+damageValue = 3;
+dir = 0;
+dirAim = 0;
+spd = 0;
+tt = 0;
+ram = false;
+recoil = false;
+image_speed = 0.25;
+image_index = scrIRandomRange(0, 3);

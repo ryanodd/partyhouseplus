@@ -1,0 +1,63 @@
+scrInputClear();
+scr23_Constants();
+EVENT_SHOT_SETUP = 0;
+EVENT_MOVEMENT_AIR = 1;
+EVENT_MOVEMENT_GROUND = 2;
+EVENT_TO_WALL_NORMAL = 3;
+EVENT_TO_WALL_DIAGONAL = 4;
+STATE_CAMERA_MANUAL = 0;
+STATE_SHOT_AIM = 5;
+STATE_IN_AIR = 10;
+STATE_ROLLING = 11;
+STATE_SHOT_COOLDOWN = 12;
+STATE_BALL_RESPAWN = 20;
+STATE_IN_HOLE = 30;
+STATE_TURN_END = 50;
+SET_DIRECTION = 0;
+SET_SPEED = 1;
+SET_XSPEED = 2;
+SET_YSPEED = 3;
+SPD_MAX = 8;
+state = STATE_SHOT_AIM;
+t = 0;
+myTurn = false;
+allowFreeMovement = true;
+xx = x;
+yy = y;
+xToWall = x;
+yToWall = y;
+xCollision = x;
+yCollision = y;
+logX[0] = x;
+logY[0] = y;
+aimDly = 0;
+brakeDly = 0;
+gravDly = 0;
+sp = 0;
+xsp = 0;
+ysp = 0;
+shotCount = 0;
+goalDist = 9999;
+lastDist = 9999;
+newStage = true;
+inHole = false;
+camScreenOffset = -64;
+camX = max(0, (x - 192) + camScreenOffset);
+tExplode = 0;
+xExplode = 0;
+yExplode = 0;
+tPhantom = 0;
+dirPhantom = 1;
+holeInOneDelay = 0;
+tTrail = 0;
+
+for (var i = 0; i > 5; i++)
+{
+    xTrail[i] = x;
+    yTrail[i] = y;
+}
+
+bgmRetrig = false;
+image_speed = 0;
+mask_index = s23_Ball;
+depth = -50;

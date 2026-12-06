@@ -1,0 +1,10 @@
+event_inherited();
+hp = 60;
+big = false;
+mode = 0;
+moveCount = 30;
+worth = 20;
+dying = false;
+state = 0;
+shotCount = 30;
+image_speed = 0;

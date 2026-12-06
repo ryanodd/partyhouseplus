@@ -1,0 +1,17 @@
+ox = 0;
+oy = 0;
+si = 44;
+sirange = 3;
+visRangeMax = 2;
+visRangeMin = 0;
+itemIs = -1;
+itemTraits = scr35_EquipmentTraits(itemIs);
+itemName = itemTraits[0];
+isWall = false;
+canMove = true;
+contain_text = "";
+interactName[0] = "N/A";
+interactRange = 0;
+used = false;
+opened = false;
+itemCount = 0;

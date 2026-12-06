@@ -1,0 +1,10 @@
+event_inherited();
+hp = 5;
+type = 1;
+moveCountMax = 40;
+moveCount = moveCountMax;
+yy = y;
+ys = 0;
+ysin = scrChoose(90, 270);
+image_speed = 0.25;
+depth = 200;

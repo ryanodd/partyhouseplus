@@ -1,0 +1,14 @@
+scrRandomize(39);
+step = 0;
+t = 0;
+dir = 0;
+moveStep = -1;
+xStep = 0;
+yStep = 0;
+mspd = 6;
+init = false;
+dirPrev = -99;
+xPrev = -99;
+yPrev = -99;
+tank = -1;
+canPush = false;

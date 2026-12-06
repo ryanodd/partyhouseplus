@@ -1,0 +1,17 @@
+event_inherited();
+life = 12;
+damageValue = 3;
+dAnim = 36;
+image_speed = 0;
+image_index = 2;
+face = -1;
+immobile = 2;
+tt = 0;
+legs = instance_create(x, y + 32, o38_eeBotlorLegs);
+iLegs = 0;
+mstate = 0;
+mdir = scrChoose(-1, 1);
+tm = 0;
+ta = 60;
+aim = 2;
+r = 4;

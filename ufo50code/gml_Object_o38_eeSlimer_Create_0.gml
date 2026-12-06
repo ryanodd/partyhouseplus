@@ -1,0 +1,11 @@
+event_inherited();
+life = -1;
+damageValue = 0;
+deletable = true;
+tInit = 0;
+state = 0;
+face = scrChoose(-1, 1);
+image_speed = 0;
+tMod = 10;
+tHold = 0;
+coinValue = 0;

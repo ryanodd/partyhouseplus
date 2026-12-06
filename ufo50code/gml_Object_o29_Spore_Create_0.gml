@@ -1,0 +1,10 @@
+event_inherited();
+scr29_InitPhysics();
+AIR_RESISTANCE = 0;
+STOP_X_AT_WALL = true;
+scrJPlat_SavePhysics(id, 0);
+timer = 0;
+timer2 = 0;
+image_speed = 0;
+depth = 50;
+scr29_SwimInit();

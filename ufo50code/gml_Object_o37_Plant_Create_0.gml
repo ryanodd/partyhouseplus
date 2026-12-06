@@ -1,0 +1,11 @@
+event_inherited();
+type = -1;
+str1 = scrString("its_just_a_thing");
+str2 = "";
+str3 = "";
+activate = false;
+yesNo = -1;
+yesNoWaiting = false;
+image_speed = 0.1;
+createTime = 120;
+alarm[0] = createTime;

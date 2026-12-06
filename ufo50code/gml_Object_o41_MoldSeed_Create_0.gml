@@ -1,0 +1,12 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 10;
+addHeight = ADDITIONAL_HEIGHT;
+mode = STOP;
+harmful = false;
+throwDamage = 0;
+hp = 10;
+commandLevel = 4;
+shiftY = 5;
+iconLeft = 0;
+iconTop = 2;
+canReplace = false;

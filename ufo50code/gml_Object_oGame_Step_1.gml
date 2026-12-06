@@ -1,0 +1,1 @@
+global.halfTime = !global.halfTime;

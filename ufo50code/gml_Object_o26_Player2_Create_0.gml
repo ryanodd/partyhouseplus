@@ -1,0 +1,16 @@
+event_inherited();
+depth = 100;
+type = 1;
+player = 1;
+sprDie = s26_pGirlDie;
+sprFall = s26_pGirlFall;
+sprHeader = s26_pGirlHeader;
+sprJump = s26_pGirlJump;
+sprKick = s26_pGirlKick;
+sprKickBack = s26_pGirlKickBack;
+sprKickBackU = s26_pGirlKickBackU;
+sprKickBackD = s26_pGirlKickBackD;
+sprRun = s26_pGirlRun;
+sprSlide = s26_pGirlSlide;
+sprStand = s26_pGirlStand;
+sprCrouch = s26_pGirlCrouch;

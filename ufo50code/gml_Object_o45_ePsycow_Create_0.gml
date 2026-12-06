@@ -1,0 +1,10 @@
+event_inherited();
+depth = 15;
+hpMax = 40;
+hp = hpMax;
+image_speed = 0.2;
+state = -1;
+ySin = 0;
+ySinChange = 0;
+worth = 150;
+grenade_count = 0;

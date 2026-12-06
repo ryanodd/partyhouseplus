@@ -1,0 +1,10 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 27;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[7];
+species = SPECIES_MOLDOK;
+completedText = scrStringExt("moldok_eye2_c1", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

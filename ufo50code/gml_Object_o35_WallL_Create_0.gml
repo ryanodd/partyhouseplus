@@ -1,0 +1,12 @@
+depth = 100;
+Nindex = 0;
+Findex = 0;
+Nsprite = s35_WallLA;
+Fsprite = s35_WallLB;
+FNsprite = s35_WallLB;
+FFsprite = s35_WallBackB;
+FNindex = 0;
+FFindex = 2;
+spriteCheckX = 0;
+spriteCheckY = 0;
+spriteCheckDraw = false;

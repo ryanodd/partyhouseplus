@@ -1,0 +1,12 @@
+event_inherited();
+life = -1;
+deletable = true;
+shootTimerMax = 120;
+shootTimer = 0;
+shootTimerMax_b = 5;
+shootTimer_b = 0;
+shootCountMax = 3;
+shootCount = shootCountMax;
+moveTimerMax = 2;
+moveTimer = 30;
+image_speed = 0.1;

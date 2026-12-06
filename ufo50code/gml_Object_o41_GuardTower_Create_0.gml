@@ -1,0 +1,16 @@
+scr41_InitConstants();
+plat1 = instance_create(x, y, o41_Platform32);
+plat2 = instance_create(x + 32, y, o41_Platform32);
+leftGunFrame = 1;
+rightGunFrame = 1;
+leftTarget = -4;
+rightTarget = -4;
+leftTimer = 0;
+rightTimer = 40;
+leftAng = 180;
+rightAng = 0;
+leftSimpleAng = 180;
+rightSimpleAng = 0;
+disableMovement = false;
+category = CAT_BG;
+depth = 100;

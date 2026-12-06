@@ -1,0 +1,17 @@
+event_inherited();
+scr41_InitConstants();
+depth = 41;
+seed = scr41_ObjectSeed();
+category = CAT_ITEM;
+image_speed = 0;
+disableMovement = false;
+destroy = false;
+passiveText = "";
+dialogueColor = 16777215;
+species = SPECIES_NONE;
+jumpDownTimer = 0;
+subType = -4;
+guaranteed = false;
+hasStinger = false;
+scrFlickerInit(id);
+isFlickering = true;

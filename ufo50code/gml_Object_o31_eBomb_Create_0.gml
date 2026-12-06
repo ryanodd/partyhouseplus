@@ -1,0 +1,9 @@
+image_speed = 0;
+state = 0;
+t = 0;
+t2 = 0;
+timer = 20;
+ySpeed = scrRandomRange(-2.5, -1.5);
+yDif = -8;
+yy = y + 8;
+hitoss = false;

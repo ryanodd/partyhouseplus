@@ -1,0 +1,12 @@
+life = 8;
+dFlash = 0;
+hitId = -1;
+state = 0;
+t = 0;
+tBul = 0;
+tGhost = 0;
+x1 = 1360;
+x2 = 1456;
+y1 = y;
+ysp = 0;
+dir = scrChoose(-1, 1);

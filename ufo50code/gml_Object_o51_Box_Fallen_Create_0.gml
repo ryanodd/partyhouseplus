@@ -1,0 +1,2 @@
+event_inherited();
+depthMod = 100000;

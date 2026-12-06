@@ -1,0 +1,9 @@
+state = 50;
+t = 0;
+image_speed = 0;
+s[4] = s28_PowerupE;
+s[3] = s28_PowerupD;
+s[2] = s28_PowerupC;
+s[1] = s28_PowerupB;
+s[0] = s28_PowerupA;
+depth = 10;

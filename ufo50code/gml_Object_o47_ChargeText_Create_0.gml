@@ -1,0 +1,12 @@
+depth = -1000;
+ysp = -7;
+xsp = 0;
+stepinterval = 3;
+step = 0;
+alarm[0] = 72;
+alarm[1] = 15;
+image_speed = 0;
+xx = x;
+yy = y;
+flashing = 0;
+flash = -12;

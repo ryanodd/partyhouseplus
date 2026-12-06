@@ -1,0 +1,10 @@
+selected = false;
+timer = 0;
+drafted = false;
+flickerTimer = 0;
+flickerFlag = false;
+crying = false;
+special = false;
+specialDegree = 0;
+image_speed = 0;
+depth = -1;

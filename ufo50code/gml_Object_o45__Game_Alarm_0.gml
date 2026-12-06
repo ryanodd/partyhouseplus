@@ -1,0 +1,1 @@
+scr45_MissionReset();

@@ -1,0 +1,2 @@
+exit;
+hotseat = !hotseat;

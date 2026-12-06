@@ -1,0 +1,10 @@
+event_inherited();
+EVENT_INIT = 0;
+face = -1;
+xx = x;
+yy = y;
+ysp = 0;
+spawner = false;
+init = false;
+tFx = 0;
+depth = -15;

@@ -1,0 +1,16 @@
+life = 1;
+pointsWorth = 100;
+dflash = 0;
+explosionType = 0;
+orbDrop = true;
+state = 0;
+phase = 0;
+step = 0;
+t = 0;
+init = true;
+dangerous = true;
+gotHit = false;
+xx = x;
+yy = y;
+face = 1;
+image_speed = 0;

@@ -1,0 +1,11 @@
+event_inherited();
+isMicro = true;
+ADDITIONAL_HEIGHT = 28;
+faceDirection = LEFT;
+dialogueColor = global.palette[3];
+species = SPECIES_HEXAN;
+hasRequestReward = true;
+requestEvent = EVENT_VISITED_MICRO;
+completedScene = CUT_SCIENTIST_COMPLETE;
+passiveText = scrStringExt("hexan_inv_p", "*", DIALOGUE_LENGTH, 0);
+rewardEvent = EVENT_SOCKET_BLOWN;

@@ -1,0 +1,12 @@
+hp = -4;
+xPos = -4;
+yPos = -4;
+subX = -4;
+subY = -4;
+subFlag = false;
+deltaX = -4;
+deltaY = -4;
+roomID = -4;
+microSeed = -4;
+type = -4;
+faceDirection = 1;

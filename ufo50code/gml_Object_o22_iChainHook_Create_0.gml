@@ -1,0 +1,15 @@
+scr22_DefineConstants();
+EXTEND_SPEED = 24 * global.g22_speed;
+EXTEND_TIME = 8 * global.g22_speedR;
+RETRACT_SPEED = 10 * global.g22_speed;
+sprite_index = s22_GrappleChain;
+image_speed = 0;
+image_index = 1;
+faceDir = RIGHT;
+speed = EXTEND_SPEED;
+alarm[0] = EXTEND_TIME;
+owner = -4;
+retracting = false;
+fulldist = 0;
+hasBall = false;
+canHit = true;

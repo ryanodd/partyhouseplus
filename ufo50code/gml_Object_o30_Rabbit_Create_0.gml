@@ -1,0 +1,14 @@
+event_inherited();
+FRICTION = 0.05;
+STOPPED = 1;
+CHASE = 2;
+LURE_TIME_SETTING = 19;
+moveDirection = DOWN;
+faceDirection = DOWN;
+state = STOPPED;
+timer = scrIRandom(120);
+spawnTimer = 40;
+hp = 10;
+damage = 30;
+depth = 400;
+mask_index = s30_RabbitMask;

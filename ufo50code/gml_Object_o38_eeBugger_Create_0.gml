@@ -1,0 +1,12 @@
+event_inherited();
+image_speed = 0;
+life = -1;
+damageValue = 0;
+tInit = 0;
+deletable = true;
+face = scrChoose(-1, 1);
+dir = 90 - (90 * face);
+active = true;
+scount = 0;
+onCliff = false;
+acid = false;

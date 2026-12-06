@@ -1,0 +1,10 @@
+event_inherited();
+depth = 200;
+image_speed = 0.2;
+hpMax = 20;
+hp = hpMax;
+moveCountMax = 20;
+moveCount = moveCountMax;
+createBubbles = true;
+direction = 0;
+speed = 1;

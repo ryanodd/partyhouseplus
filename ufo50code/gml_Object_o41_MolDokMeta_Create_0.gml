@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 19;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[13];
+species = SPECIES_MOLDOK;
+hasRequestReward = true;
+mustRequest = false;
+requestObj = o41_Meta;
+rewardEvent = EVENT_GRASSHOPPER;
+requestText[0] = scrString("meta_q1");
+requestShortText = requestText;
+completedText[0] = scrString("meta_c1");
+passiveText = completedText;

@@ -1,0 +1,16 @@
+event_inherited();
+PLATFORM_GRACE_PIXELS = 1;
+ADDITIONAL_HEIGHT = 16;
+BOUNCEABLE = true;
+mode = STOP;
+shiftX = 0;
+shiftY = -10;
+struggle = 8;
+carryHeight = scr41_ObjectGetCarryHeight(id);
+addHeight = ADDITIONAL_HEIGHT;
+commandLevel = 2;
+damage = 1.5;
+isMicro = true;
+hp = 2;
+asymmetrical = false;
+hopTimer = scrIRandom(75);

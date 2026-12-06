@@ -1,0 +1,11 @@
+ox = 0;
+oy = 0;
+si = 0;
+sirange = 3;
+visRangeMax = 3;
+visRangeMin = 0;
+isWall = false;
+canMove = true;
+used = false;
+interactName[0] = scrString("env_lavaboat_prompt");
+interactRange = 1;

@@ -1,0 +1,11 @@
+spread = 1;
+xAim = x;
+yAim = y;
+tAnim = 0;
+stepAnim = 0;
+spt[0] = s08_eShot01a;
+spt[1] = s08_eShot01b;
+spt[2] = s08_eShot01c;
+spt[3] = s08_eShot01d;
+zspd = 2/3;
+warn = -4;

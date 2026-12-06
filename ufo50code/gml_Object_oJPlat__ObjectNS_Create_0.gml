@@ -1,0 +1,1 @@
+scrJPlat_InitObject();

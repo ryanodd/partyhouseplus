@@ -1,0 +1,18 @@
+event_inherited();
+depth = 210;
+image_speed = 0.25;
+maxHP = 900;
+hp = maxHP;
+damage = 20;
+state = -1;
+weakSpot = 0;
+changeWeakSpotTime = 600;
+waitCountMax = 180;
+moveCountMax = 100;
+moveCount = moveCountMax;
+shotCountMax = 80;
+shotCount = shotCountMax;
+flyCountMax = 120;
+flyCountMin = 40;
+flyCount = flyCountMax;
+active = false;

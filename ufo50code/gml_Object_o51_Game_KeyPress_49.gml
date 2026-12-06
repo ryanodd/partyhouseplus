@@ -1,0 +1,6 @@
+exit;
+
+if (PLAYER_MOVE_SPEED == 1)
+    PLAYER_MOVE_SPEED = 2;
+else
+    PLAYER_MOVE_SPEED = 1;

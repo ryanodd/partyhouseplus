@@ -1,0 +1,11 @@
+event_inherited();
+SIDE_BOUNCINESS = 0.7;
+BOTTOM_BOUNCINESS = 0.7;
+image_speed = 0;
+image_index = 0;
+depth = 300;
+deltaX = 0;
+destroy = false;
+destroyTimer = 0;
+scrFlickerInit(id);
+essential = false;

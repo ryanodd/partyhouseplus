@@ -1,0 +1,14 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 19;
+faceDirection = LEFT;
+autoTalk = false;
+autoLook = true;
+dialogueColor = global.palette[12];
+species = SPECIES_ALGAEAN;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_KILLED_WATER_BEAR;
+requestText[0] = scrStringExt("algean5_q1", "*", DIALOGUE_LENGTH, 0);
+requestShortText = requestText;
+completedText[0] = scrStringExt("algean5_c1", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

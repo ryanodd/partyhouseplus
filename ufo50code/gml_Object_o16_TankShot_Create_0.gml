@@ -1,0 +1,15 @@
+init = false;
+rot = 0;
+safety = 0;
+xCollision = x;
+yCollision = y;
+xTile[0] = x;
+yTile[0] = y;
+xTile[1] = x;
+yTile[1] = y;
+xTile[2] = x;
+yTile[2] = y;
+xTile[3] = x;
+yTile[3] = y;
+image_speed = 1/3;
+depth = -10;

@@ -1,0 +1,9 @@
+operational = false;
+init = false;
+state = 0;
+step = 0;
+t = 0;
+dir = 0;
+timer = 180;
+depth = 90;
+visible = false;

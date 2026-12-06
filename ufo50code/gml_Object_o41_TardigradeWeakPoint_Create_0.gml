@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 0;
+gravityOn = false;
+ignoreWalls = true;
+ignoreFloor = true;
+mode = STOP;
+depth = 0;
+commandLevel = 4;
+canPickup = false;
+hp = 5;
+harmful = false;
+damage = 0;
+faceDirection = RIGHT;
+destroyOutsideRoom = false;
+willExplode = true;
+canReplace = false;

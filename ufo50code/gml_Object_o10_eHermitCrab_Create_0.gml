@@ -1,0 +1,16 @@
+event_inherited();
+depth = 200;
+image_speed = 0.2;
+hpMax = 10;
+hp = hpMax;
+faceLeft = false;
+hspeed = 1;
+type = 2;
+shielder = true;
+state = 0;
+shotCountMax = 60;
+shotCount = shotCountMax;
+moveCountMax = (shotCountMax * 3) + (shotCountMax / 2);
+moveCount = moveCountMax;
+createBubbles = true;
+doesBump = false;

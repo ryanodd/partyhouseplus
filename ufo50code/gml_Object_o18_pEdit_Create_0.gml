@@ -1,0 +1,13 @@
+px = 0;
+py = 0;
+type = 0;
+leftBorder = 3568;
+rightBorder = 3808;
+upBorder = 688;
+downBorder = 864;
+editNo = false;
+holdCount = 0;
+skipFrame = false;
+visible = false;
+tBlink = 0;
+scrInputClear();

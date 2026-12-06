@@ -1,0 +1,14 @@
+event_inherited();
+RIGHT = 0;
+LEFT = 1;
+image_speed = 0;
+image_index = 0;
+imageIndexBase = 0;
+depth = 35;
+timer = 0;
+TIME_TO_SPAWN = 100;
+child = -4;
+dir = RIGHT;
+killCredit = true;
+scrFlickerInit(id);
+bonusCount = 3;

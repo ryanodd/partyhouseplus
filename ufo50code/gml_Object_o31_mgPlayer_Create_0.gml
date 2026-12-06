@@ -1,0 +1,18 @@
+scrInputClear();
+state = 0;
+t = 0;
+ti = -1;
+nPlayer = 0;
+z = 0;
+dir = 90;
+dirBuffer = 1;
+death = false;
+revive = false;
+tRevive = 0;
+imgA = 1;
+imgB = 0;
+xface = 1;
+yStack = 0;
+win = false;
+image_speed = 0;
+image_index = 3;

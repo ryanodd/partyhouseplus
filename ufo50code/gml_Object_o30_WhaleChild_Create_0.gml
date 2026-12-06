@@ -1,0 +1,18 @@
+event_inherited();
+FRICTION = 0.05;
+STOPPED = 1;
+CHASE = 2;
+LURE_TIME_SETTING = 19;
+image_speed = 0.2;
+moveDirection = scrIRandomRange(1, 8);
+faceDirection = moveDirection;
+state = CHASE;
+spawnTimer = 40;
+timer = 70;
+hp = 1;
+damage = 35;
+harmlessTimer = 24;
+lavaProof = true;
+parent = -4;
+depth = 400;
+mask_index = s30_WhaleChildMask;

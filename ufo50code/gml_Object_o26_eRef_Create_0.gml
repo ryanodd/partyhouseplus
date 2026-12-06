@@ -1,0 +1,10 @@
+depth = 200;
+type = 1;
+state = -1;
+image_speed = 0.1;
+direction = 225;
+speed = 0;
+speedMax = 1;
+blinkToggle = true;
+miscCount = 120;
+alarm[0] = 1;

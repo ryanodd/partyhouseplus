@@ -1,0 +1,17 @@
+event_inherited();
+gravityOn = false;
+ignoreFloor = true;
+ignoreWalls = true;
+GRAVITY = 0.15;
+TERMINAL_VELOCITY = 6;
+FRICTION = 0.1;
+AIR_RESISTANCE = 0;
+STOP_X_AT_WALL = true;
+CEILING_SLOWDOWN = 1.2;
+VERTICAL_BOUNCE_THRESHOLD = 0.5;
+BOUNCEABLE = true;
+PLATFORM_GRACE_PIXELS = 3;
+image_speed = 0;
+deflectPriority = 10;
+inHand = true;
+scrFlickerInit(id);

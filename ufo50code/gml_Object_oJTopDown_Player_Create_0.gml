@@ -1,0 +1,10 @@
+event_inherited();
+ALLOW_DIAGONALS = true;
+MOVE_ACCELERATION = 0.5;
+MOVE_DECELERATION = 999;
+MOVE_MAX_SPEED = 3;
+moveDirection = RIGHT;
+lastDirection = RIGHT;
+disableMovement = false;
+controller = 1;
+scrInputClear();

@@ -1,0 +1,10 @@
+xx = xstart;
+yy = ystart;
+x = xx;
+y = yy;
+xSpeed = 0;
+ySpeed = 0;
+image_index = 0;
+image_speed = 0;
+mask_index = s03_NoMask;
+init = false;

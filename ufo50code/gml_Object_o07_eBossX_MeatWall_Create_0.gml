@@ -1,0 +1,9 @@
+depth = 1000;
+moveTimer = 0;
+moveDir = 0;
+moveCount = 0;
+moveCount2 = 0;
+damage = 15;
+wriggleAmt = 0;
+wriggleTime = 0;
+active = false;

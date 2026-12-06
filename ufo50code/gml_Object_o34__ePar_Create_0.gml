@@ -1,0 +1,12 @@
+state = 0;
+step = 0;
+t = 0;
+life = 1;
+worth = 50;
+deathType = 0;
+face = -1;
+dFlash = 0;
+xCenter = 0;
+yCenter = 0;
+drawSprite = false;
+depth = -10;

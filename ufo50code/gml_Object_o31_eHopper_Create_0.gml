@@ -1,0 +1,12 @@
+event_inherited();
+xCenter = 8;
+yCenter = 8;
+deathAnim = 1;
+t = 999;
+yOff = 0;
+ySpeed = 0;
+mSpeed = 0;
+dir = 270;
+runIn = true;
+xAim = x;
+track = false;

@@ -1,0 +1,15 @@
+event_inherited();
+FRICTION = 0.05;
+STOPPED = 1;
+CHASE = 2;
+moveDirection = RIGHT;
+faceDirection = RIGHT;
+state = STOPPED;
+timer = scrIRandom(200);
+spawnTimer = 80;
+harmlessTimer = 80;
+hp = 12;
+damage = 30;
+disappearTimer = 0;
+depth = 400;
+mask_index = s30_FlowerMask;

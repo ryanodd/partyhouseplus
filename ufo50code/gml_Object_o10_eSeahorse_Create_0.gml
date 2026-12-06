@@ -1,0 +1,14 @@
+event_inherited();
+depth = 200;
+currFrame = 0;
+hpMax = 15;
+hp = hpMax;
+state = -1;
+speed = 0;
+miscCount = 0;
+type = 3;
+moveCountMax = 40;
+moveCount = moveCountMax;
+shotCountMax = 60;
+shotCount = shotCountMax;
+createBubbles = true;

@@ -1,0 +1,14 @@
+MINE_SPRAY = false;
+MINE_REMOTE = false;
+MINE_LURE = false;
+MINE_TIMER_MAX = 120;
+MINE_LURE_ADD_TIME = 80;
+MINE_TIMER_WARNING = 80;
+LURE_TIMER_MAX = 400;
+BULLET_SPEED = 4;
+mineTimer = 0;
+image_speed = 0.2;
+auraTimer = 0;
+justPlaced = 16;
+lureTimer = 0;
+depth = 500;

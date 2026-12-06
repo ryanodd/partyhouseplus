@@ -1,0 +1,2 @@
+gml_GlobalScript_scr36_CreateCard.gml
+Defines each card's attributes

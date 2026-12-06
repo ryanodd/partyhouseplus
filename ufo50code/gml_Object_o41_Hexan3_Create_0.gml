@@ -1,0 +1,10 @@
+event_inherited();
+isMicro = true;
+ADDITIONAL_HEIGHT = 28;
+faceDirection = RIGHT;
+dialogueColor = global.palette[13];
+species = SPECIES_HEXAN;
+completedText[0] = scrStringExt("hexan3_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("hexan3_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("hexan3_c3", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("hexan3_p", "*", DIALOGUE_LENGTH, 0);

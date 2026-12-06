@@ -1,0 +1,258 @@
+var _xv = camera_get_view_x(view_get_camera(0));
+var _yv = camera_get_view_y(view_get_camera(0));
+
+switch (dayEvent)
+{
+    case EVENT_NOTHING:
+        break;
+    
+    case EVENT_RAIN:
+        var xsp = 0;
+        var ysp = 0;
+        
+        with (o32_Player)
+        {
+            xsp = lengthdir_x(dSpeed, dir) + lengthdir_x(sSpeed, dirSlide);
+            ysp = lengthdir_y(dSpeed, dir) + lengthdir_y(sSpeed, dirSlide);
+        }
+        
+        if ((generalTimer % 50) == 0)
+        {
+            repeat (min((generalTimer div 1000) + 1, 4))
+            {
+                var _x = (scrIRandomRange(_xv, _xv + 384 + 96) div 16) * 16;
+                var _y = (scrIRandomRange(_yv - 32, _yv + 216 + 32) div 16) * 16;
+                
+                if (!position_meeting(_x + 8, _y + 8, oBlockPar) && !position_meeting(_x - 8, _y - 8, oBlockPar) && !position_meeting(_x - 8, _y + 8, oBlockPar) && !position_meeting(_x + 8, _y + 8, o32_dWaterWay) && !position_meeting(_x + 8, _y + 8, o32_Bush) && (abs(angle_difference(point_direction(o32_Player.x, o32_Player.y, o32_Player.x + lengthdir_x(o32_Player.dSpeed, o32_Player.dirCam), o32_Player.y + lengthdir_y(o32_Player.dSpeed, o32_Player.dirCam)), point_direction(o32_Player.x, o32_Player.y, _x, _y))) > 30 || o32_Player.dSpeed == 0))
+                {
+                    with (instance_create(_x, _y, o32_Slime))
+                        image_index = 3;
+                }
+            }
+        }
+        
+        break;
+    
+    case EVENT_INVASION:
+        if (!instance_exists(o32_eUFOInvader))
+        {
+            var _x = (scrIRandomRange(_xv, _xv + 384 + 96) div 16) * 16;
+            var _y = (scrChoose(_yv - 32, _yv + 216 + 64) div 16) * 16;
+            
+            with (instance_create(_x, _y, o32_eUFOInvader))
+                target = -4;
+        }
+        
+        if (instance_number(o32_eUFOInvaderSmall) < 3 && (generalTimer % 50) == 0)
+        {
+            var _x, _y;
+            
+            if (scrChoose(0, 1))
+            {
+                _x = (scrIRandomRange(_xv, _xv + 384 + 96) div 16) * 16;
+                _y = (scrChoose(_yv - 32, _yv + 216 + 64) div 16) * 16;
+            }
+            else
+            {
+                _x = (scrChoose(_xv, _xv + 384 + 96) div 16) * 16;
+                _y = (scrIRandomRange(_yv - 32, _yv + 216 + 64) div 16) * 16;
+            }
+            
+            with (instance_create(_x, _y, o32_eUFOInvaderSmall))
+            {
+                speed = 4;
+                stateTime = 0;
+                rattle = 0;
+                flashing = 0;
+                
+                if (instance_exists(o32_Player))
+                    direction = point_direction(x, y, o32_Player.x, o32_Player.y);
+            }
+        }
+        
+        break;
+    
+    case EVENT_ZOMBIES:
+        if ((generalTimer % 20) == 0)
+        {
+            var _x, _y;
+            
+            if (scrChoose(0, 1))
+            {
+                _x = (scrIRandomRange(_xv, _xv + 384 + 96) div 16) * 16;
+                _y = (scrChoose(_yv - 32, _yv + 216 + 64) div 16) * 16;
+            }
+            else
+            {
+                _x = (scrChoose(_xv, _xv + 384 + 96) div 16) * 16;
+                _y = (scrIRandomRange(_yv - 32, _yv + 216 + 64) div 16) * 16;
+            }
+            
+            if (!position_meeting(_x, _y, oBlockPar) && !position_meeting(_x + 15, _y + 15, oBlockPar) && !position_meeting(_x + 8, _y + 8, o32_dWaterWay) && instance_number(o32_Dude) < 64)
+            {
+                repeat (3 + scrIRandom(4))
+                {
+                    with (instance_create(_x + scrIRandom(16), _y + scrIRandom(16), o32_Dude))
+                    {
+                        zombieMode = true;
+                        sprite_index = s32_DudeZombie;
+                        t = scrIRandom(40);
+                        direction = point_direction(x, y, _xv + 192, _yv + 108);
+                        spd = 1;
+                        depth = -40;
+                    }
+                }
+            }
+        }
+        
+        if (instance_exists(o32_Player))
+        {
+            with (o32_Dude)
+            {
+                if (!zombieMode)
+                    continue;
+                
+                if (!scr32_OnScreen(-16, x, y, _xv, _yv))
+                    continue;
+                
+                var _pdist = 1000;
+                
+                if (instance_exists(oPlayer))
+                    _pdist = point_distance(x, y, oPlayer.x, oPlayer.y);
+                
+                type = 0;
+                target = instance_nearest(x, y, o32__enemyPar);
+                
+                if (!instance_exists(target) || _pdist < 100)
+                    target = oPlayer;
+                
+                if (instance_exists(target))
+                    direction = point_direction(x, y, target.x, target.y);
+                
+                spd = approach(spd, 0.8, 0.01);
+            }
+        }
+        
+        break;
+    
+    case EVENT_ONION_MONSTER:
+        if (!instance_exists(o32_eOnionMonster))
+            instance_create(room_width * 0.5, room_height * 0.5, o32_eOnionMonster);
+        
+        break;
+    
+    case EVENT_MAFIA_RAMPAGE:
+        if ((generalTimer % 20) == 0)
+        {
+            if ((generalTimer % 200) == 0)
+            {
+                with (o32_eGangsterCar)
+                {
+                    if (target == -4 && !scr32_OnScreen(160, x, y, _xv, _yv))
+                    {
+                        instance_destroy();
+                        break;
+                    }
+                }
+                
+                with (o32_ePoliceCar)
+                {
+                    if (target == -4 && !scr32_OnScreen(160, x, y, _xv, _yv))
+                    {
+                        instance_destroy();
+                        break;
+                    }
+                }
+            }
+            else
+            {
+                with (o32_eGangsterCar)
+                {
+                    if (target == -4 && !scr32_OnScreen(512, x, y, _xv, _yv))
+                    {
+                        instance_destroy();
+                        break;
+                    }
+                }
+                
+                with (o32_ePoliceCar)
+                {
+                    if (target == -4 && !scr32_OnScreen(512, x, y, _xv, _yv))
+                    {
+                        instance_destroy();
+                        break;
+                    }
+                }
+            }
+            
+            var _x, _y;
+            
+            if (scrChoose(0, 1))
+            {
+                _x = (scrIRandomRange(_xv, _xv + 384 + 96) div 16) * 16;
+                _y = (scrChoose(_yv - 32, _yv + 216 + 64) div 16) * 16;
+            }
+            else
+            {
+                _x = (scrChoose(_xv, _xv + 384 + 96) div 16) * 16;
+                _y = (scrIRandomRange(_yv - 32, _yv + 216 + 64) div 16) * 16;
+            }
+            
+            if (!position_meeting(_x, _y, oBlockPar) && !position_meeting(_x + 15, _y + 15, oBlockPar) && !position_meeting(_x + 8, _y + 8, o32_dWaterWay) && position_meeting(_x, _y, o32_dRoad))
+            {
+                if (instance_number(o32_eGangsterCar) < 2)
+                    instance_create(_x + scrIRandom(8) + 4, _y + scrIRandom(8) + 4, o32_eGangsterCar);
+                else if (instance_number(o32_ePoliceCar) < 2)
+                    instance_create(_x + scrIRandom(8) + 4, _y + scrIRandom(8) + 4, o32_ePoliceCar);
+            }
+        }
+        
+        break;
+    
+    case EVENT_FLOODING:
+        if ((generalTimer % 120) == 0 && instance_exists(oPlayer))
+        {
+            with (o32_Hydrant)
+                event_user(USER_START_SPEWING);
+            
+            with (o32_dWaterWay)
+            {
+                if (image_xscale > 5 && image_yscale > 5)
+                {
+                    var _x = clamp(((oPlayer.x div 32) * 32) + 8, x + 48 + 8, ((x + (image_xscale * 16)) - 48) + 8);
+                    var _y = clamp(((oPlayer.y div 16) * 16) + 8, y + 48 + 8, ((y + (image_yscale * 16)) - 48) + 8);
+                    var _dir = round(point_direction(_x, _y, oPlayer.x, oPlayer.y) / 90) * 90;
+                    
+                    if (_dir == 90 || _dir == 270)
+                        _y += lengthdir_y(32, _dir);
+                    else
+                        _x += lengthdir_x(32, _dir);
+                    
+                    for (var i = -2; i < 2; i++)
+                    {
+                        with (instance_create(_x + lengthdir_x(i * 16, _dir + 90), _y + lengthdir_y(i * 16, _dir + 90), o32_WaveCrash))
+                        {
+                            direction = _dir;
+                            x += (i * 8 * lengthdir_x(1, _dir));
+                            y += (i * 8 * lengthdir_y(1, _dir));
+                            xstart = x;
+                            ystart = y;
+                            alarm[0] = 120;
+                            sprite_index = s32_WaveCrash;
+                            image_angle = direction;
+                            visible = true;
+                            spawnedFromWater = other.id;
+                        }
+                    }
+                }
+            }
+            
+            with (o32_Hydrant)
+            {
+                if (state == STATE_SPEWING && !scr32_OnScreen(0, x, y, _xv, _yv))
+                    spewTime = 0;
+            }
+        }
+        
+        break;
+}

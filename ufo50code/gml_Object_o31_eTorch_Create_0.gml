@@ -1,0 +1,10 @@
+depth = 90;
+state = 0;
+t = 0;
+auto = true;
+instance_create(x, y, o31_SoftWall);
+track = true;
+xCenter = 8;
+yCenter = 8;
+image_speed = 0.1;
+depth = 10;

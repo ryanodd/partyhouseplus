@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 23;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = true;
+dialogueColor = global.palette[2];
+species = SPECIES_TERMITE;
+hasRequestReward = true;
+mustRequest = false;
+requestScene = false;
+requestText = scrStringExt("termite_1_q", 0, DIALOGUE_LENGTH, 0);
+requestShortText = scrStringExt("termite_1_qs", 0, DIALOGUE_LENGTH, 0);
+requestEvent = EVENT_EGG_RETURN;
+completedText[0] = scrStringExt("termite_1_c1", 0, DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("termite_1_c2", 0, DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("termite_1_p", 0, DIALOGUE_LENGTH, 0);

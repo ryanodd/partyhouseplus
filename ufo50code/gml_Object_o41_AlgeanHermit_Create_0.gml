@@ -1,0 +1,10 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 20;
+faceDirection = RIGHT;
+autoLook = false;
+dialogueColor = global.palette[12];
+species = SPECIES_ALGAEAN;
+completedText[0] = scrStringExt("algean_hermit_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("algean_hermit_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("algean_hermit_c3", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("algean_hermit_p1", "*", DIALOGUE_LENGTH, 0);

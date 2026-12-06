@@ -1,0 +1,9 @@
+depth = 50;
+active = false;
+state = 0;
+t = 0;
+var block = instance_create(x, y, oBlockSq);
+block.visible = false;
+harm = -4;
+image_speed = 0;
+image_index = 0;

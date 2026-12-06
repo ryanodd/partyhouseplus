@@ -1,0 +1,11 @@
+event_inherited();
+dropRate = 30;
+deathAnim = 1;
+hitFull = true;
+dir = 270;
+img = scrChoose(0, 4, 8);
+img2 = 0;
+tImg = 0;
+spd = 0;
+x -= 8;
+y -= 8;

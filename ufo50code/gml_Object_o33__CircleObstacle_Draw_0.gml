@@ -1,0 +1,7 @@
+draw_self();
+
+if (instance_exists(o33_Game) && o33_Game.fogMargin > 0)
+{
+    if (!point_in_rectangle(pX, pY, o33_Game.fogMargin, o33_Game.fogMargin, room_width - o33_Game.fogMargin - 1, room_height - o33_Game.fogMargin - 1))
+        draw_sprite_ext(sprite_index, image_index, x, y, 1, 1, 0, global.palette[o33_Game.FOG_COLOR], o33_Game.FOG_ALPHA[o33_Game.fogAlpha]);
+}

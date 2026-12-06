@@ -1,0 +1,17 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 23;
+faceDirection = RIGHT;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[2];
+species = SPECIES_TERMITE;
+hasRequestReward = true;
+mustRequest = false;
+requestText[0] = scrStringExt("cut_digger_1_q1", 0, DIALOGUE_LENGTH, 0);
+requestShortText[0] = scrStringExt("cut_digger_1_q1", 0, DIALOGUE_LENGTH, 0);
+requestEvent = EVENT_EGG_QUEST;
+completedText[0] = scrStringExt("cut_digger_1_c1", 0, DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("cut_digger_1_c2", 0, DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("cut_digger_1_p", 0, 72, 0);
+rewardEvent = EVENT_OPENED_POT_DOOR;
+rewardEventReconcile = true;

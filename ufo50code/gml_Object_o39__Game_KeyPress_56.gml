@@ -1,0 +1,2 @@
+exit;
+insanity += 1;

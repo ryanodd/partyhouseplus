@@ -1,0 +1,14 @@
+scr22_DefineConstants();
+z = 0;
+zVel = 0;
+zAcc = 0.3;
+fric = 0.01;
+stopped = false;
+force = 0;
+mySpeed = 0;
+spin = 0;
+spinActive = false;
+hitDir = RIGHT;
+alarm[0] = 100;
+owner = -4;
+depth = -1;

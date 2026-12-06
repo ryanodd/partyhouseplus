@@ -1,0 +1,10 @@
+scr48_InitConstants();
+image_speed = 0;
+image_index = 0;
+displayXScale = 1;
+faceDirection = RIGHT;
+passThru = false;
+wall1 = instance_create(x - 16, y - 16, o48_SquareWall);
+wall2 = -4;
+wall3 = -4;
+overlap = -4;

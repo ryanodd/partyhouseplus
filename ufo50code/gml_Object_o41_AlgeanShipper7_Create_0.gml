@@ -1,0 +1,17 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 19;
+faceDirection = LEFT;
+autoLook = true;
+dialogueColor = global.palette[12];
+species = SPECIES_ALGAEAN;
+hasRequestReward = true;
+requestEvent = EVENT_STOPPED_WAR;
+mustRequest = false;
+requestText[0] = scrStringExt("algean_ship7_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("algean_ship7_q2", "*", DIALOGUE_LENGTH, 0);
+requestText[2] = scrStringExt("algean_ship7_q3", "*", DIALOGUE_LENGTH, 0);
+requestText[3] = scrStringExt("algean_ship7_q4", "*", DIALOGUE_LENGTH, 0);
+requestShortText = requestText;
+completedText[0] = scrStringExt("algean_ship7_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("algean_ship7_c2", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

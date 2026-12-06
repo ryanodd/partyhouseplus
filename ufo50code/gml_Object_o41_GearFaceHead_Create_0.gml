@@ -1,0 +1,12 @@
+event_inherited();
+PLATFORM_GRACE_PIXELS = 1;
+ADDITIONAL_HEIGHT = 15;
+ignoreFloor = true;
+ignoreWalls = true;
+gravityOn = false;
+depth = 0;
+faceDirection = 1;
+image_index = 0;
+image_speed = 0;
+disableMovement = false;
+harmful = false;

@@ -1,0 +1,13 @@
+event_inherited();
+worth = 100;
+image_speed = 0;
+sine = 90;
+yDif = 0;
+ySpeed = 0;
+sinePow = 1.5;
+t = 90;
+tExtra = 60;
+yy = y;
+flonk = false;
+tAgr = 0;
+spdScroll = 0.75;

@@ -1,0 +1,18 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 27;
+faceDirection = LEFT;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[12];
+species = SPECIES_ALGAEAN;
+hasRequestReward = true;
+requestEvent = EVENT_STOPPED_WAR;
+mustRequest = false;
+requestText[0] = scrStringExt("beldor_soldier2_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("beldor_soldier2_q2", "*", DIALOGUE_LENGTH, 0);
+requestText[2] = scrStringExt("beldor_soldier2_q3", "*", DIALOGUE_LENGTH, 0);
+requestText[3] = scrStringExt("beldor_soldier2_q4", "*", DIALOGUE_LENGTH, 0);
+requestShortText = requestText;
+completedText[0] = scrStringExt("beldor_soldier2_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("beldor_soldier2_c2", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

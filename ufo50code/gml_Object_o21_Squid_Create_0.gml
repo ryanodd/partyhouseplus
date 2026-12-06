@@ -1,0 +1,11 @@
+event_inherited();
+CARRIES_PASSENGERS = true;
+SIDE_BOUNCINESS = 0.7;
+TOP_BOUNCINESS = 0.8;
+BOTTOM_BOUNCINESS = 0.5;
+VERTICAL_BOUNCE_THRESHOLD = 0.75;
+BOUNCEABLE = false;
+gravityOn = false;
+image_speed = 0.1;
+depth = 120;
+faceDirection = LEFT;

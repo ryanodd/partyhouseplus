@@ -1,0 +1,9 @@
+depth = 300;
+type = 0;
+state = 0;
+faceLeft = false;
+moveCountMax = 20;
+moveCount = moveCountMax;
+animFrame = 0;
+animTimer = 30;
+alarm[0] = animTimer;

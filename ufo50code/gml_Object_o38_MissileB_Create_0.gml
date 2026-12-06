@@ -1,0 +1,13 @@
+event_inherited();
+depth = -1;
+life = 2;
+damageValue = 2;
+dAnim = 17;
+deletable = true;
+image_speed = 0;
+tt = 0;
+iFlash = 0;
+tFlash = 0;
+active = true;
+track = true;
+riser = false;

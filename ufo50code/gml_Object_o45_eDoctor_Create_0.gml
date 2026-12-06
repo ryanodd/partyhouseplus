@@ -1,0 +1,17 @@
+event_inherited();
+depth = 99;
+sprite_index = s45_eDoctor;
+hpMax = 30;
+hp = hpMax;
+faceLeft = true;
+state = -1;
+moveCount = 60;
+ANIM_IDLE = 0;
+ANIM_WALK = 1;
+ANIM_DASH = 5;
+ANIM_SPIN = 3;
+ANIM_LAND = 4;
+ANIM_HURT = 8;
+animState = ANIM_IDLE;
+worth = 300;
+blinkToggle = true;

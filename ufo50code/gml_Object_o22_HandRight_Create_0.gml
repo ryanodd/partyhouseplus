@@ -1,0 +1,13 @@
+scr22_DefineConstants();
+visible = false;
+active = false;
+ai = true;
+faceDir = RIGHT;
+sel = 2;
+ready = false;
+readyCountMax = 120;
+readyCount = readyCountMax;
+moveCountMax = 4;
+moveCount = moveCountMax;
+scrInputClear();
+depth = -2;

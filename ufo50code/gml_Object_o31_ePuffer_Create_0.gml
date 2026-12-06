@@ -1,0 +1,14 @@
+event_inherited();
+life = 4;
+dropRate = 60;
+deathAnim = 1;
+hitFull = true;
+invincible = 2;
+xdir = scrChoose(-1, 1);
+xsp = 0;
+ysp = 1.5;
+ymod = 0;
+tAnim = 0;
+yy = -80;
+visible = false;
+depth = 10;

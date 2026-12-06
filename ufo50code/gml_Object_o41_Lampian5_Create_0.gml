@@ -1,0 +1,18 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 31;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[3];
+species = SPECIES_LAMPIAN;
+hasRequestReward = true;
+requestEvent = EVENT_MADE_PILGRIMAGE;
+mustRequest = false;
+requestText[0] = scrStringExt("lampian5_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("lampian5_q2", "*", DIALOGUE_LENGTH, 0);
+requestText[2] = scrStringExt("lampian5_q3", "*", DIALOGUE_LENGTH, 0);
+requestText[3] = scrStringExt("lampian5_q4", "*", DIALOGUE_LENGTH, 0);
+requestShortText[0] = scrStringExt("lampian5_qs1", "*", DIALOGUE_LENGTH, 0);
+requestShortText[1] = scrStringExt("lampian5_qs2", "*", DIALOGUE_LENGTH, 0);
+requestShortText[2] = scrStringExt("lampian5_q4", "*", DIALOGUE_LENGTH, 0);
+completedText[0] = scrStringExt("lampian5_c1", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

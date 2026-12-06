@@ -1,0 +1,13 @@
+scr22_DefineConstants();
+STATE_INACTIVE = -2;
+STATE_WATCH_RALLY = -1;
+STATE_TOSS_BALL = 0;
+STATE_AWARD_POINT = 100;
+state = STATE_INACTIVE;
+substate = 0;
+miscCount = 0;
+lookDirection = NONE;
+penaltyTimer = 0;
+origX = x;
+origY = y;
+sweatToggle = false;

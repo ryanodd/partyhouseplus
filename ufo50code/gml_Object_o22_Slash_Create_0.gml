@@ -1,0 +1,13 @@
+scr22_DefineConstants();
+image_speed = 1 * global.g22_speed;
+xOff = 32;
+faceDir = RIGHT;
+up = false;
+down = false;
+left = false;
+right = false;
+followPlayer = true;
+slashFrom = -4;
+chargeCount = 0;
+slashType = false;
+z = 0;

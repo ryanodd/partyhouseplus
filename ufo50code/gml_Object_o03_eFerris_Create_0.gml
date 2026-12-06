@@ -1,0 +1,15 @@
+init = false;
+t = 0;
+phase = 1;
+wCount = 8;
+wid = 48;
+wagonType = o03_eFerrisWagon;
+dir = 0;
+spacing = 360 / wCount;
+rspeed = 0;
+xx = x + 16;
+yy = y + 16;
+yspeed = 0;
+firstLand = true;
+image_speed = 0;
+image_index = 0;

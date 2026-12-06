@@ -1,0 +1,10 @@
+event_inherited();
+hp = 666;
+treasure = 13;
+shootType = 13;
+moveSpeed = 2;
+moveTime = 40;
+waitTime = 20;
+currLoc = 0;
+taunt = false;
+tauntNum = 0;

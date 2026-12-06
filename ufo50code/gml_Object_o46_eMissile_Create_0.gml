@@ -1,0 +1,12 @@
+event_inherited();
+speed = 0.5;
+worth = 10;
+soft = true;
+state = 0;
+aimDir = direction;
+tt = 0;
+iFlash = 0;
+tFlash = 0;
+tThruster = 0;
+image_speed = 0;
+depth = -45;

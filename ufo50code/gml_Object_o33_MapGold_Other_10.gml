@@ -1,0 +1,1 @@
+v1 = scrChoose(UC_AVERAGE_COST, UC_AVERAGE_COST + 1);

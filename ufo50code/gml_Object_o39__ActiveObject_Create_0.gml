@@ -1,0 +1,15 @@
+name = "THE OBJECT";
+desc = scrString("what_is_this");
+desc1 = scrString("what_is_this");
+desc2 = "";
+desc3 = "";
+canTake = false;
+ITEM_CLOSED = 0;
+ITEM_OPEN = 1;
+ITEM_OFF = 0;
+ITEM_ON = 1;
+state = 0;
+open = 0;
+isDoor = false;
+active = true;
+nextRoom = 1;

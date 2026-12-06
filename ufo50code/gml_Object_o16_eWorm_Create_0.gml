@@ -1,0 +1,10 @@
+event_inherited();
+life = 3;
+dFlash = 0;
+dir = 0;
+face = 1;
+init = false;
+siz = 3;
+part = array_create(siz, -4);
+spd = 2;
+image_speed = 0.1;

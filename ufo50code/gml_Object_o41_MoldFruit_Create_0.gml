@@ -1,0 +1,10 @@
+event_inherited();
+isMicro = true;
+rot = 0;
+flip = false;
+fragile = true;
+spawnObj = o41_MoldSeed;
+spawnObjX = 8;
+spawnObjY = 8;
+throwDamage = 0;
+hp = 1;

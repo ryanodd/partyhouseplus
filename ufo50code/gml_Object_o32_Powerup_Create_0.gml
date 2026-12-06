@@ -1,0 +1,14 @@
+USER_RESET = 0;
+USER_GET_COLLECTED = 1;
+var n = 0;
+TYPE_TIME_EXTEND = n++;
+powerupType = TYPE_TIME_EXTEND;
+zHeight = 48;
+event_user(USER_RESET);
+tBalloon = 0;
+imgBalloon = 0;
+sine = 90;
+ySin = 0;
+overWater = false;
+init = false;
+depth = -100;

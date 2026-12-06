@@ -1,0 +1,13 @@
+event_inherited();
+hp = 60;
+image_speed = 0;
+image_index = 0;
+image = 0;
+straightThrow = true;
+willReturn = true;
+struggle = 10;
+isMicro = true;
+throwDamage = 2;
+struggle = false;
+asymmetrical = true;
+shiftX = 0;

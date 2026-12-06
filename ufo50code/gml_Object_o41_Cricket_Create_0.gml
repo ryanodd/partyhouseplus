@@ -1,0 +1,14 @@
+event_inherited();
+PLATFORM_GRACE_PIXELS = 1;
+ADDITIONAL_HEIGHT = 12;
+BOUNCEABLE = true;
+mode = STOP;
+depth = 24;
+shiftX = 0;
+shiftY = 7;
+iconTop = 8;
+struggle = 0;
+carryHeight = scr41_ObjectGetCarryHeight(id);
+addHeight = ADDITIONAL_HEIGHT;
+commandLevel = 1;
+hopTimer = 0;

@@ -1,0 +1,14 @@
+scr20_InitConstants();
+xPos = 0;
+yPos = 0;
+family = PURPLE;
+level = ENEMY_BABY;
+myPower = 1;
+timer = 0;
+spriteColor = 16777215;
+squish = false;
+squishShift = 0;
+fellInHole = false;
+holeShiftX = 0;
+holeShiftY = 0;
+image_index = 0;

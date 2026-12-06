@@ -1,0 +1,11 @@
+event_inherited();
+depth = 50;
+hp = 300;
+scoreVal = 80;
+blinkSprite = s17_LadybugDamage;
+currSpeed = 2;
+direction = 270;
+speed = currSpeed;
+fireTimerMax = 9;
+fireTimer = fireTimerMax;
+stopY = 96;

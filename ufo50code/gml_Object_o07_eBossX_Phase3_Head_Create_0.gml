@@ -1,0 +1,18 @@
+event_inherited();
+depth = 150;
+image_speed = 0.25;
+direction = scrRandom(360);
+speed = 1;
+maxHP = 999;
+hp = maxHP;
+hpPrev = hp;
+damage = 20;
+state = 0;
+moveCountMax = 120;
+moveCount = moveCountMax;
+shieldCountMax = 1200;
+shieldOnThresh = 600;
+shieldCount = shieldCountMax;
+myBody = 0;
+depth -= 5;
+canGrow = true;

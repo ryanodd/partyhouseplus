@@ -1,0 +1,11 @@
+event_inherited();
+scrRandomize(39);
+xg = x;
+yg = y;
+xgr = x;
+ygr = y;
+deathType = 6;
+extraSpawn = false;
+hasBeenInView = false;
+image_speed = 0.2;
+depth = -20;

@@ -1,0 +1,12 @@
+type = -1;
+str1 = scrString("its_just_a_thing");
+str2 = "";
+str3 = "";
+activate = false;
+yesNo = -1;
+yesNoWaiting = false;
+canHit = true;
+tHit = 0;
+hitActivate = false;
+dispStrOnHit = false;
+strHit = scrString("hurt_default");

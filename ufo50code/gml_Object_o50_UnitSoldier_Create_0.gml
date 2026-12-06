@@ -1,0 +1,16 @@
+event_inherited();
+type = SOLDIERS;
+attackStyle = MELEE;
+spd = 0.4;
+hp = 6;
+damageMax = 3;
+damageMin = 1;
+attackFreq = 80;
+attackScript = scr50_SoldierAttack;
+rangeMax = 20;
+rangeMin = 12;
+rangeHardMin = 0;
+rangeVert = 8;
+priorityRange = 64;
+avoidFlying = true;
+value = o50_Game.UNIT_VALUE[type];

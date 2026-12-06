@@ -1,0 +1,12 @@
+scrInputClear();
+CENTER_X = 216;
+CENTER_Y = 100;
+RADIUS = 88;
+ORB_DENSITY = 40;
+ROTATION_SPEED = 0.25;
+STRETCH_BASE = 123;
+STRETCH_RANGE = 5;
+STRETCH_SPEED = 0.7;
+rotation = 0;
+stretch = STRETCH_BASE;
+stretch_sin = 0;

@@ -1,0 +1,11 @@
+event_inherited();
+depth = 1200;
+visible = true;
+myButt = instance_create(x, y, o06_eeEnemyBugDraw);
+myButt.owner = id;
+myButt.sprite_index = s06_AntButt;
+myBody.sprite_index = s06_AntBody;
+myHead.sprite_index = s06_AntHead;
+myLoop = instance_nearest(xstart, ystart, o06_AntStart);
+myHole = instance_nearest(xstart, ystart, o06_AntHole);
+killValue = 1;

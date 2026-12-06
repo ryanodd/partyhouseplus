@@ -1,0 +1,10 @@
+state = 0;
+x += 8;
+y += 8;
+life = 1;
+dFlash = 0;
+hitId = -1;
+t = 0;
+direction = scrIRandomRange(0, 8) * 45;
+speed = 0.75;
+image_speed = 0.1;

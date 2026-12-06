@@ -1,0 +1,14 @@
+event_inherited();
+isMicro = true;
+ADDITIONAL_HEIGHT = 28;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[2];
+species = SPECIES_HEXAN;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_PRISONER_ESCAPES;
+rewardStars = 30;
+completedText[0] = scrStringExt("hexan_prisoner_freed_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("hexan_prisoner_freed_c2", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("hexan_prisoner_freed_p1", "*", DIALOGUE_LENGTH, 0);

@@ -1,0 +1,15 @@
+event_inherited();
+life = 12;
+coinValue = 4;
+state = 0;
+face = -1;
+dAnim = 38;
+immobile = 2;
+step = 0;
+xpos = 1;
+sp = -1;
+IMG_IDLE = 0;
+IMG_SQUAT = 1;
+IMG_JUMP = 2;
+IMG_SHOOT = 3;
+image_speed = 0;

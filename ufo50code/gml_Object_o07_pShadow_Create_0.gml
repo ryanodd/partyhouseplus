@@ -1,0 +1,11 @@
+depth = 99;
+image_speed = 0.5;
+faceLeft = false;
+flip = false;
+ty = 0;
+spd = 0;
+powerShot = false;
+triShot = false;
+longShot = false;
+phaseShot = false;
+alarm[0] = 180;

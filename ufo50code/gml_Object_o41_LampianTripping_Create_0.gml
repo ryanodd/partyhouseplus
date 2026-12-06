@@ -1,0 +1,11 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 31;
+faceDirection = LEFT;
+dialogueColor = global.palette[13];
+species = SPECIES_LAMPIAN;
+completedText[0] = scrStringExt("cut_hexan_tripping_1", 0, DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("cut_hexan_tripping_2", 0, DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("cut_hexan_tripping_3", 0, DIALOGUE_LENGTH, 0);
+completedText[3] = scrStringExt("cut_hexan_tripping_4", 0, DIALOGUE_LENGTH, 0);
+completedText[4] = scrStringExt("cut_hexan_tripping_5", 0, DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("cut_hexan_tripping_p", 0, DIALOGUE_LENGTH, 0);

@@ -1,0 +1,11 @@
+type = 0;
+force = 1;
+face = 1;
+hit = false;
+flip = false;
+human = false;
+t = 0;
+step = 0;
+dad = -4;
+image_speed = 0;
+depth = -45;

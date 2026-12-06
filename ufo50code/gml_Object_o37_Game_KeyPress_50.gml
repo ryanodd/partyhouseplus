@@ -1,0 +1,10 @@
+exit;
+tShipPart1 = 1;
+tShipPart2 = 1;
+tShipPart3 = 1;
+tGear = 1;
+tSpider = 1;
+tIngots += 1;
+gun = 1;
+shipFuel = 1;
+shopBought[5] = true;

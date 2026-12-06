@@ -1,0 +1,17 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 26;
+faceDirection = RIGHT;
+autoLook = false;
+dialogueColor = global.palette[12];
+species = SPECIES_SPIDER;
+hasRequestReward = true;
+requestScene = CUT_SPIDER_REQUEST;
+requestShortText = scrStringExt("spider_qs", "*", DIALOGUE_LENGTH, 0);
+requestObj = o41_Enemy3;
+completedText[0] = scrStringExt("spider_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("spider_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("spider_c3", "*", DIALOGUE_LENGTH, 0);
+completedText[3] = scrStringExt("spider_c4", "*", DIALOGUE_LENGTH, 0);
+completedText[4] = scrStringExt("spider_c5", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("spider_p", "*", DIALOGUE_LENGTH, 0);
+rewardStars = 30;

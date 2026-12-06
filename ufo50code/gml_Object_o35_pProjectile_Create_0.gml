@@ -1,0 +1,17 @@
+event_inherited();
+depth = 1;
+critIncrement = scrChoose(1, 2);
+isCritical = false;
+attackPow = o35_Game.attackPow;
+canPierce = false;
+canStun = false;
+ignoreDef = false;
+attackDamageVsArmor = 0;
+attackCritVsArmor = 0;
+canBeBlocked = true;
+isPoisoned = 0;
+isBurning = 0;
+isSlowed = 0;
+hitTime = 10;
+alarm[0] = 30;
+alarm[1] = 5;

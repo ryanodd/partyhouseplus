@@ -1,0 +1,11 @@
+event_inherited();
+damageValue = 99;
+step = 0;
+dir = 0;
+spd = 1.3;
+sine = 90;
+xx = x;
+yy = y;
+xOffset = scrIRandomRange(-5, 5) * 16;
+yOffset = scrIRandomRange(-5, 5) * 16;
+image_speed = 0.16666666666666666;

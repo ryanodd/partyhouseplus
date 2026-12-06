@@ -1,0 +1,12 @@
+event_inherited();
+image_speed = 0.2;
+depth = 200;
+fric = 0;
+waterX = x;
+waterY = y;
+canMimic = false;
+dir = scrChoose(-1, 1);
+aimDir = ((xstart / 16) * 45) % 360;
+aimOffset = scrRandomRange(90, 135);
+playerCollide = true;
+heightLevel = 0;

@@ -1,0 +1,4 @@
+function scr29_DefineObjectList()
+{
+    objList = [oJPlat____Floor, oEffect, o29__Fire, o29__Water, o29_3Lives, o29_5Lives, o29_10Lives, o29_BlockGateClosedA, o29_BlockGateClosedB, o29_BlockGateClosedC, o29_BlockGateClosedD, o29_BlockGateOpen, o29_BlockGateOpenA, o29_BlockGateOpenB, o29_BlockGateOpenC, o29_BlockGateOpenD, o29_BossEnergyBall, o29_BossMonster, o29_Checkpoint, o29_Drain, o29_ElevatorBottom, o29_ElevatorRail, oJTopDown__Object, o29_EnemyFlyer, oJPlat__ObjectNS, o29_Exit, o29_ExitPit, o29_ExtraLives, o29_Faucet, o29_FireballerDown, o29_FireballerLeft, o29_FireballerRight, o29_FireballerUp, o29_FlameUnlit, o29_FloorPlateA, o29_FloorPlateB, o29_FloorPlateC, o29_FloorPlateD, oJPlat_Ladder, o29_LaserLeft, o29_LaserRight, o29_LaserShot, o29_MotherShip, o29_MoveAlongShip, o29_NestLeft, o29_NestLimiter, o29_NestRight, o29_Plant, oJPlat_PlayerNS, o29_PointScore, o29_RolloutLeft, o29_RolloutRight, o29_SpikesLeft, o29_SpikesRight, o29_Torpedo, oJTopDown_Wall];
+}

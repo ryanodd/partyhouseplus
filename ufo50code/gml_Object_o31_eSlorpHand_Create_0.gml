@@ -1,0 +1,17 @@
+event_inherited();
+destroyOnTouch = false;
+destroyOffScreen = false;
+state = 0;
+t = 0;
+dad = -4;
+oHand = -4;
+sineActive = true;
+ys = 0;
+pos = 0;
+xx = x;
+yy = y;
+xw = 0;
+yw = 0;
+tPunch = 75;
+image_speed = 0;
+depth = -10;

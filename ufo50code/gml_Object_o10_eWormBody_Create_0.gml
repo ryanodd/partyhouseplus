@@ -1,0 +1,9 @@
+depth = 201;
+image_speed = 0.2;
+target = -1;
+tail = -1;
+damage = 200;
+invincibility = 0;
+hp = 20;
+hprev = hp;
+blink = 0;

@@ -1,0 +1,9 @@
+sine = 90;
+xDif = 0;
+t = 0;
+cycle = 0;
+mode = 0;
+pop = false;
+init = false;
+image_speed = 0;
+depth = -20;

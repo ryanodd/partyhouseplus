@@ -1,0 +1,14 @@
+depth = -5;
+isFlying = false;
+image_speed = 0.2;
+z = 0;
+alarm[0] = 1;
+destroyed = 0;
+parCount = 5;
+parSub = 0;
+active = false;
+done = false;
+data[0] = "..";
+data[1] = "...";
+data[2] = "....";
+myActivator = -4;

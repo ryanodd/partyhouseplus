@@ -1,0 +1,12 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 11;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[2];
+species = SPECIES_MISC_BUG;
+completedText = scrStringExt("cut_fatworm_c", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("cut_fatworm_c", "*", DIALOGUE_LENGTH, 0);
+talkTimer = 0;
+isAsleep = false;

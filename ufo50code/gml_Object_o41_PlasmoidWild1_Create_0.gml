@@ -1,0 +1,10 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 23;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+dialogueColor = global.palette[14];
+species = SPECIES_PLASMOID;
+completedScene = CUT_PLASMOID_WILD;
+passiveText[0] = scrStringExt("plasmoid_wild1_p1", "*", DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("plasmoid_wild1_p2", "*", DIALOGUE_LENGTH, 0);

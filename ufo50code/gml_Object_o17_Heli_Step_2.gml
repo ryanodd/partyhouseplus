@@ -1,0 +1,6 @@
+event_inherited();
+
+if (!scrOnScreen())
+    canShoot = false;
+else if (scrOnScreen() && !canShoot)
+    canShoot = true;

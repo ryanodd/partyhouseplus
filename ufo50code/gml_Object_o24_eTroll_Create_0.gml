@@ -1,0 +1,10 @@
+event_inherited();
+deathType = 5;
+soulDestroy = false;
+face = -1;
+invincible = 2;
+rankCheck = false;
+altVersion = false;
+bigJump = false;
+image_speed = 0;
+visible = false;

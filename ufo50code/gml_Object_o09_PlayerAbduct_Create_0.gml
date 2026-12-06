@@ -1,0 +1,9 @@
+depth = 99800;
+player = 0;
+type = 0;
+image_speed = 0.1;
+state = 0;
+origX = x;
+blinkTime = 10;
+blinkToggle = false;
+miscCount = 240;

@@ -1,0 +1,9 @@
+MAX_STYLES = 3;
+wallStyle = rand(1, MAX_STYLES);
+bgStyle = rand(1, MAX_STYLES);
+bgAltNum = rand(1, 5);
+bgMod = rand(0, 2);
+bgModStyle = bgStyle;
+bgModToggle = 0;
+timer = 0;
+depth = 9999;

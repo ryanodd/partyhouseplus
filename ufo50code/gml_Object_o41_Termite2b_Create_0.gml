@@ -1,0 +1,18 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+ADDITIONAL_HEIGHT = 23;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = true;
+dialogueColor = global.palette[2];
+species = SPECIES_TERMITE;
+hasRequestReward = true;
+requestText[0] = scrStringExt("termite_2b_q1", 0, DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("termite_2b_q2", 0, DIALOGUE_LENGTH, 0);
+requestShortText = scrStringExt("termite_2b_qs", 0, DIALOGUE_LENGTH, 0);
+requestObj = o41_LiveWood;
+completedText[0] = scrStringExt("termite_2b_c1", 0, DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("termite_2b_p", 0, DIALOGUE_LENGTH, 0);
+rewardStars = 15;

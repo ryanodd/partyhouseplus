@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 44;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[13];
+species = SPECIES_OTHER;
+hasRequestReward = true;
+requestText[0] = scrStringExt("worse_half_q1", "*", DIALOGUE_LENGTH, 4);
+requestText[1] = scrStringExt("worse_half_q2", "*", DIALOGUE_LENGTH, 4);
+requestText[2] = scrStringExt("worse_half_q3", "*", DIALOGUE_LENGTH, 4);
+requestShortText = requestText;
+requestObj = o41_BetterHalf;
+completedScene = CUT_FACE_HALF;
+passiveText = "";

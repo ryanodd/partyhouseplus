@@ -1,0 +1,12 @@
+scr13_InitSharedConstants();
+timer = 0;
+image_speed = 0;
+image_index = 0;
+spriteAngle = 0;
+explosive = false;
+hp = 1;
+frozen = false;
+owner = -4;
+scrFlickerInit(id);
+stopTime = 2;
+blackScreen = false;

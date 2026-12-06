@@ -1,0 +1,16 @@
+scr33_InitConstants();
+v1 = 0;
+v2 = 0;
+v3 = 0;
+v4 = 0;
+destroy = false;
+image_speed = 0;
+player = 0;
+scrRandomize(0);
+fixed = false;
+fixedV1 = -1;
+fixedV2 = -1;
+fixedV3 = -1;
+fixedV4 = -1;
+type = 0;
+depth = 10;

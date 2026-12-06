@@ -1,0 +1,13 @@
+event_inherited();
+direction = 90;
+hpMax = 60;
+hp = hpMax;
+moveCountMax = 40;
+moveCount = moveCountMax;
+shotCountMax = 200;
+shotCount = shotCountMax;
+turnClockwise = scrChoose(true, false);
+alarm[1] = 1;
+tail = -4;
+image_speed = 0.2;
+depth = 200;

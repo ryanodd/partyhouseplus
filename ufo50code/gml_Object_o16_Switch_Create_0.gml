@@ -1,0 +1,12 @@
+var n = 0;
+STATE_IDLE = n++;
+STATE_OPEN = n++;
+STATE_CLOSING = n++;
+init = false;
+state = STATE_IDLE;
+t = 0;
+flash = false;
+xDoor = x;
+yDoor = y;
+image_speed = 0;
+depth = 90;

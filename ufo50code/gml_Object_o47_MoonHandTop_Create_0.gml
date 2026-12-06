@@ -1,0 +1,18 @@
+event_inherited();
+depth = 200;
+hpdefault = 250;
+hp = hpdefault;
+freezeOnHit = false;
+destroyOnScreenClear = false;
+bossNum = 2;
+death = 0;
+deathexplosions = 0;
+lastexplosion = 0;
+shake = 0;
+statecount = 0;
+y = 32;
+yy = y;
+yspmax = 5;
+shotinterval = 90;
+shottimer = -60;
+image_speed = 0;

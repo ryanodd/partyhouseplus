@@ -1,0 +1,17 @@
+event_inherited();
+IMAGE_LOOK_270 = 0;
+IMAGE_LOOK_225 = 1;
+IMAGE_LOOK_315 = 2;
+IMAGE_CLOSED = 3;
+IMAGE_CHARGE = 4;
+state = 50;
+t = scrChoose(60, 80, 100, 120, 140);
+life = 100;
+runIn = true;
+invincible = 2;
+dangerous = false;
+passivelyDeletable = false;
+dead = false;
+fx = -4;
+image_index = IMAGE_CLOSED;
+depth = 64;

@@ -1,0 +1,11 @@
+scrSfx(sfx_explosion00, 55);
+instance_create(x + 8, y + 8, oFX_ExplosionBig);
+obj = instance_create(x + 8, y + 8, o15_Fireball);
+obj.direction = 90;
+obj.speed = 3;
+obj = instance_create(x + 8, y + 8, o15_Fireball);
+obj.direction = 135;
+obj.speed = 3;
+obj = instance_create(x + 8, y + 8, o15_Fireball);
+obj.direction = 45;
+obj.speed = 3;

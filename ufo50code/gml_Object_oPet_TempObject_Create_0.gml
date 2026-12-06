@@ -1,0 +1,11 @@
+canBounce = false;
+z = 0;
+zVel = 0;
+zVelMax = 8;
+zGrav = 0.2;
+hasShadow = false;
+inside = true;
+lifeMax = 1800;
+life = lifeMax;
+blinkOn = true;
+image_speed = 0.1;

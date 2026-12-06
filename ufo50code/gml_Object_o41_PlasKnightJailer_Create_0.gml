@@ -1,0 +1,18 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 25;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[13];
+species = SPECIES_PLASMOID;
+hasRequestReward = true;
+mustRequest = false;
+requestText[0] = scrStringExt("plasknight_jailer_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("plasknight_jailer_q2", "*", DIALOGUE_LENGTH, 0);
+requestText[2] = scrStringExt("plasknight_jailer_q3", "*", DIALOGUE_LENGTH, 0);
+requestShortText = scrStringExt("plasknight_jailer_qs", "*", DIALOGUE_LENGTH, 0);
+requestObj = o41_Key;
+completedText[0] = scrStringExt("plasknight_jailer_c1", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("plasknight_jailer_p1", "*", DIALOGUE_LENGTH, 0);
+rewardStars = 10;
+rewardEvent = EVENT_LOCKUP_PRISONER;
+rewardEventReconcile = true;

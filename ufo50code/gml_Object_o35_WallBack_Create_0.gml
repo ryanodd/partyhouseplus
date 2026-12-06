@@ -1,0 +1,9 @@
+depth = 500;
+FLsprite = s35_WallBackB;
+FRsprite = s35_WallBackB;
+FFsprite = s35_WallBackB;
+FLindex = 0;
+FRindex = 0;
+FLcrop = 0;
+FRcrop = 0;
+spriteCheckDraw = -1;

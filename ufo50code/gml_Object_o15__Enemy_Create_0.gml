@@ -1,0 +1,17 @@
+jumpBlastInstantDeath = true;
+spikeRollerDamage = true;
+state = 0;
+image_speed = 0.25;
+depth = 1;
+hp = 1;
+trueHP = 1;
+faceLeft = false;
+spikeRollerDamage = true;
+invincibility = 0;
+blink = 0;
+blinkToggle = false;
+damagedCount = 0;
+moveCountMax = 40;
+moveCount = moveCountMax;
+dir = 0;
+offY = 0;

@@ -1,0 +1,14 @@
+ox = 0;
+oy = 0;
+si = 13;
+sirange = 3;
+visRangeMax = 3;
+visRangeMin = 1;
+isWall = true;
+canMove = true;
+duration = 5;
+drawtime = 0;
+shake = 0;
+used = false;
+interactName[0] = scrString("env_ice_block_prompt");
+interactRange = 1;

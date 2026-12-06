@@ -1,0 +1,1 @@
+scrRandomize(39);

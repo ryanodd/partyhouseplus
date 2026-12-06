@@ -1,0 +1,9 @@
+t = 0;
+step = 0;
+state = 0;
+xx = x + 8;
+yy = y + 8;
+depth = 90;
+xPlat = x;
+yPlat = y - 48;
+sizPlat = 4;

@@ -1,0 +1,12 @@
+event_inherited();
+type = ARCHERS;
+attackStyle = RANGE;
+spd = 0.2;
+hp = 4;
+damageMax = 3;
+damageMin = 0;
+attackFreq = 100;
+attackScript = scr50_ArcherAttack;
+rangeMax = 160;
+rangeMin = 32;
+value = o50_Game.UNIT_VALUE[type];

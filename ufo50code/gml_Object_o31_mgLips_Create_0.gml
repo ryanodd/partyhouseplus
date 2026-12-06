@@ -1,0 +1,10 @@
+state = 0;
+t = 0;
+step = 0;
+dealDamage = false;
+z = 0;
+image_index = 0;
+image_speed = 0;
+visible = false;
+depth = 100 - (x / 16) - ((y / 16) * 10);
+xface = 1;

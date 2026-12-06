@@ -1,0 +1,2 @@
+steam_shutdown();
+scrQuit();

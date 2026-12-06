@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 31;
+faceDirection = LEFT;
+autoTalk = false;
+autoLook = false;
+dialogueColor = global.palette[13];
+species = SPECIES_LAMPIAN;
+hasRequestReward = true;
+requestEvent = EVENT_VISITED_MICRO;
+completedText[0] = scrStringExt("lampian6_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("lampian6_c2", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("lampian6_p1", "*", DIALOGUE_LENGTH, 0);
+rewardObj = o41_LampianBook;
+rewardObjX = 1344;
+rewardObjY = 464;
+rewardRepeated = true;

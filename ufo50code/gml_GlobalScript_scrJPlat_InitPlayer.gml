@@ -1,0 +1,43 @@
+function scrJPlat_InitPlayer()
+{
+    ALLOW_JUMPING = true;
+    JUMP_STRENGTH = 6;
+    ALLOW_JUMP_CANCELING = true;
+    JUMP_CANCEL_AMOUNT = 0.5;
+    ALLOW_DOUBLE_JUMP = false;
+    ALLOW_JUMP_DOWN = 8;
+    ALLOW_MID_AIR_CHANGE = true;
+    COYOTE_TIME = 0;
+    PEAK_FLOATINESS = 0;
+    HOLD_FOR_FLOAT = true;
+    ALLOW_JUMPING_WHILE_HOLDING_DOWN = false;
+    MOVE_SPEED = 2;
+    MOVE_ACCELERATION = 0.3;
+    AIR_MOVE_SPEED = 2;
+    AIR_MOVE_ACCELERATION = 0.1;
+    LADDER_SPEED = 1;
+    ALLOW_LADDER_CLIMBING = true;
+    ALLOW_LADDER_JUMPING = false;
+    LADDER_JUMP_STRENGTH = JUMP_STRENGTH;
+    LADDER_JUMP_STRENGTH_HORIZONTAL = 0;
+    LADDER_LET_GO_AT_TOP = true;
+    LADDER_ABOVE_MARGIN = 1;
+    LADDER_BELOW_MARGIN = 1;
+    LADDER_GRACE_PIXELS = 0;
+    ALLOW_CROUCHING = true;
+    CROUCH_STOP = false;
+    GRAVITY_CONTROL_FLIP = false;
+    controller = 1;
+    faceDirection = RIGHT;
+    airDirection = RIGHT;
+    onLadder = false;
+    jumpDownTimer = false;
+    inCrouch = false;
+    jumping = false;
+    disableMovement = false;
+    alreadyDoubleJumped = false;
+    readyToGrabLadder = true;
+    postLadderTimer = 0;
+    scrInputClear();
+    return true;
+}

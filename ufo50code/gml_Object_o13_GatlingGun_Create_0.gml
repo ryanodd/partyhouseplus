@@ -1,0 +1,10 @@
+event_inherited();
+objHP = 20;
+objShrapnelSprite = SHRAPNEL_CONCRETE;
+objArmed = true;
+objBiDirectional = true;
+objWeakThrow = true;
+objHeavy = false;
+objTriggerable = true;
+objAmmo = 6;
+depth = 31;

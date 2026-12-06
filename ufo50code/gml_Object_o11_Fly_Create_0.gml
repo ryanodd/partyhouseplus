@@ -1,0 +1,14 @@
+image_speed = 0;
+depth = 10;
+init = false;
+state = 0;
+t = scrIRandomRange(5, 30);
+tt = 0;
+iSpeed = 1;
+face = 1;
+xsp = 0;
+ysp = 0;
+xx = x;
+yy = y;
+ysin = 0;
+sine = scrChoose(90, 270);

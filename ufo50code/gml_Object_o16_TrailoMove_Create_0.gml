@@ -1,0 +1,17 @@
+operational = false;
+t = 0;
+goDir = 1;
+dir = 90;
+moveStep = -1;
+xStep = 0;
+yStep = 0;
+init = false;
+dirPrev = -99;
+xPrev = -99;
+yPrev = -99;
+tank = -4;
+step = 0;
+timg = 0;
+canPush = false;
+myDeathSound = sfx_explosion07b;
+visible = false;

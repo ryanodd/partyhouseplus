@@ -1,0 +1,10 @@
+event_inherited();
+type = ENEMY_SNAIL;
+hpStart = 35;
+hp = hpStart;
+damage = 6;
+size = 1;
+origX = x;
+origY = y;
+shadowBig = true;
+myBloodSprite = s09_fxBloodGreen;

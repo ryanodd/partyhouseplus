@@ -1,0 +1,15 @@
+event_inherited();
+scr13_InitPhysics();
+scr13_InitSharedConstants();
+image_speed = 0;
+image_index = 0;
+depth = 30;
+animationTimer = 0;
+spookTrigger = false;
+spooked = false;
+distanceTraveled = 0;
+frozen = false;
+oldX = x;
+onTracks = false;
+tSpookedSound = -1;
+failSafeTimer = 0;

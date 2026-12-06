@@ -1,0 +1,17 @@
+scrInputClear();
+state = 0;
+t = 0;
+damaged = 2;
+nPlayer = 0;
+yDrop = 0;
+dir = 90;
+spd = 1.25;
+xx = x;
+yy = y;
+ysin = 270;
+yDif = -48;
+yDifBody = 0;
+control = true;
+option = -4;
+image_speed = 0;
+depth = -300;

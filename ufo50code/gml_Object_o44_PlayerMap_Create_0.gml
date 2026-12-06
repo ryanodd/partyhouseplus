@@ -1,0 +1,12 @@
+event_inherited();
+depth = 100;
+deltaX = 0;
+deltaY = 0;
+xFace = 1;
+t = 0;
+init = false;
+moving = false;
+wake = false;
+image_speed = 0;
+depth = 0;
+scrInputClear();

@@ -1,0 +1,12 @@
+event_inherited();
+depth = 1;
+critIncrement = scrChoose(1, 2);
+isCritical = false;
+attackPow = o35_Game.attackPow;
+canPierce = false;
+canStun = false;
+ignoreDef = false;
+sprite_index = s35_fpElement;
+image_index = 58;
+image_speed = 0;
+aliveTime = 0;

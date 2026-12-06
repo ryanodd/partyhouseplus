@@ -1,0 +1,2 @@
+exit;
+totalScore += 50;

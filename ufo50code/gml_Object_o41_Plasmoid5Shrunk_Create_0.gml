@@ -1,0 +1,14 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+ADDITIONAL_HEIGHT = 11;
+faceDirection = RIGHT;
+dialogueColor = global.palette[4];
+species = SPECIES_PLASMOID;
+completedText[0] = scrStringExt("plasmoid5_shrunk_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("plasmoid5_shrunk_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("plasmoid5_shrunk_c3", "*", DIALOGUE_LENGTH, 0);
+completedText[3] = scrStringExt("plasmoid5_shrunk_c4", "*", DIALOGUE_LENGTH, 0);
+completedText[4] = scrStringExt("plasmoid5_shrunk_c5", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("plasmoid5_shrunk_p1", "*", DIALOGUE_LENGTH, 0);

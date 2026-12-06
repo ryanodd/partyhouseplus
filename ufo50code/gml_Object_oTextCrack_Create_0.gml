@@ -1,0 +1,11 @@
+style = 0;
+gnomeID = -1;
+str[0] = "-TEXT-";
+waveCountMax = 4;
+waveCount = waveCountMax;
+wave = 0;
+scrollCountMax = 4;
+scrollCount = scrollCountMax;
+scrollSpeed = 1;
+positioned = false;
+depth = -2;

@@ -1,0 +1,11 @@
+depth = 50;
+state = 0;
+t = 0;
+step = 0;
+image_index = 3;
+image_speed = 0;
+active = false;
+instance_create(x, y, oBlockSq);
+slime[0] = -1;
+slime[1] = -1;
+slime[2] = -1;

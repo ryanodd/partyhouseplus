@@ -1,0 +1,11 @@
+var _xv = camera_get_view_x(view_get_camera(0));
+obj = instance_create(camera_get_view_x(view_get_camera(0)) + 384 + 64, 992, o09__eGrunt);
+obj.state = -2;
+obj.countsAsKill = false;
+obj = instance_create(_xv + 384 + 64, 1008, o09__eGrunt);
+obj.state = -2;
+obj.countsAsKill = false;
+obj = instance_create(camera_get_view_x(view_get_camera(0)) + 384 + 64, 1024, o09__eGrunt);
+obj.state = -2;
+obj.countsAsKill = false;
+instance_destroy();

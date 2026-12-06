@@ -1,0 +1,1 @@
+explodingMax = 10;

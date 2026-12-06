@@ -1,0 +1,16 @@
+event_inherited();
+depth = 200;
+hpMax = 20;
+hp = hpMax;
+faceLeft = true;
+state = -1;
+moveCount = 60;
+ANIM_IDLE = 0;
+ANIM_SHOOT = 1;
+ANIM_SHOOTHIGH = 2;
+ANIM_JUMP = 3;
+ANIM_HANG = 4;
+ANIM_HURT = 5;
+animState = ANIM_IDLE;
+worth = 300;
+blinkToggle = true;

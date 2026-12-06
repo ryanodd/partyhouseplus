@@ -1,0 +1,11 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 28;
+faceDirection = RIGHT;
+autoLook = false;
+dialogueColor = global.palette[12];
+species = SPECIES_HEXAN;
+completedText[0] = scrString("hexan_wild_c1");
+completedText[1] = scrString("hexan_wild_c2");
+completedText[2] = scrString("hexan_wild_c3");
+passiveText[0] = scrString("hexan_wild_p1");
+passiveText[1] = scrString("hexan_wild_p2");

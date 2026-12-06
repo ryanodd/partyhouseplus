@@ -1,0 +1,9 @@
+obj = instance_create(x, y, o09_iShotgun);
+obj.thrower = id;
+obj.hp = 6;
+obj.grav = 0.2;
+obj.x = x + 16;
+obj.hspeed = 2;
+obj.z = 32;
+obj.zVel = 3;
+obj.spinning = true;

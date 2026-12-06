@@ -1,0 +1,1 @@
+terminalID = "bio boss right";

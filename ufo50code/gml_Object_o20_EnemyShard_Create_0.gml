@@ -1,0 +1,13 @@
+scrFlickerInit(id);
+image_speed = 0.2;
+xPos = 0;
+yPos = 0;
+xDirection = 0;
+yDirection = 0;
+moveCounter = 0;
+deathTimer = 0;
+timer = 0;
+range = 1;
+hitPlayer = -4;
+lethal = true;
+scr20_InitConstants();

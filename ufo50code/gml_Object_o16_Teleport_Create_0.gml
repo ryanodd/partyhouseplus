@@ -1,0 +1,9 @@
+type = 0;
+img = 0;
+t = 0;
+tVis = -1;
+camChange = false;
+xx = x;
+yy = y;
+image_speed = 0;
+depth = 90;

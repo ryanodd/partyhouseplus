@@ -1,0 +1,11 @@
+t = 0;
+tt = 0;
+worth = 500;
+invincible = 1;
+xBoost = 3;
+tSparkle = 0;
+sparkle = 0;
+sine = scrChoose(90, 270);
+ySin = 0;
+image_index = scrChoose(0, 1, 2);
+image_speed = 0;

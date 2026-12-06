@@ -1,0 +1,11 @@
+event_inherited();
+life = -1;
+pointsWorth = 0;
+explosionType = 2;
+orbDrop = false;
+sine = 90;
+xSpeed = 0;
+speedMax = 0.5;
+acc = 0;
+tFlick = 0;
+destroy = false;

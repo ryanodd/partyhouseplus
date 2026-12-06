@@ -1,0 +1,12 @@
+event_inherited();
+depth = 5;
+life = 5;
+immobile = 2;
+dAnim = 13;
+image_speed = 0.1;
+trig = false;
+step = 0;
+t = 180;
+t = (x % 128) * 10;
+dir = -1;
+dirpre = -1;

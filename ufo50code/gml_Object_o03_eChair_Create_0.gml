@@ -1,0 +1,13 @@
+event_inherited();
+life = 2;
+pointsWorth = 200;
+init = false;
+sine = 90;
+yDif = 0;
+ySpeed = 0;
+trig = 0;
+dir = 1;
+xSpeed = 1;
+knockback = 0;
+kSpeed = 0;
+image_speed = 0.05;

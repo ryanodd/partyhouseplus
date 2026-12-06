@@ -1,0 +1,9 @@
+dad = -4;
+mySprite = 0;
+tankSprite[0] = s16_TankA;
+tankSprite[1] = s16_TankB;
+tankSprite[2] = s16_TankC;
+tankSprite[3] = s16_TankD;
+tankSprite[4] = s16_TankE;
+tankSprite[5] = s16_eSpider;
+image_speed = 0;

@@ -1,0 +1,11 @@
+depth = 50;
+phase = 0;
+tt = 0;
+xx = x + 8;
+yy = y + 8;
+trig[0] = false;
+trig[1] = false;
+trig[2] = false;
+trig[3] = false;
+sprd = 30;
+range = 24;

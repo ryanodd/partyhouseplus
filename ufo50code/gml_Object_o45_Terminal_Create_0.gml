@@ -1,0 +1,16 @@
+depth = 9999;
+metaTerminal = false;
+type = 0;
+convoID = 0;
+convo = 0;
+str1 = "BEEP BOOP! I AM A TERMINAL!";
+str2 = "";
+str3 = "";
+activate = false;
+activator = -1;
+yesNo = -1;
+yesNoWaiting = false;
+startBattle = false;
+alarm[0] = 1;
+image_speed = 0.2;
+terminalID = "none";

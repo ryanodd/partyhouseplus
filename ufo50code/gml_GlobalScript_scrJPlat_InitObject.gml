@@ -1,0 +1,41 @@
+function scrJPlat_InitObject()
+{
+    LEFT = -1;
+    RIGHT = 1;
+    GRAVITY = 0.3;
+    TERMINAL_VELOCITY = 10;
+    FRICTION = 0.2;
+    AIR_RESISTANCE = 0;
+    STOP_X_AT_WALL = true;
+    CEILING_SLOWDOWN = 2;
+    BOUNCEABLE = false;
+    VERTICAL_BOUNCE_THRESHOLD = 0.5;
+    PLATFORM_GRACE_PIXELS = 3;
+    CARRIES_PASSENGERS = true;
+    HORIZONTAL_NUDGING = false;
+    ADDITIONAL_HEIGHT = 0;
+    REPELS_MOVING_OBJECTS = false;
+    aX = x;
+    aY = y;
+    deltaX = 0;
+    deltaY = 0;
+    bounceX = 0;
+    bounceY = 0;
+    bounceID = -4;
+    stopX = false;
+    stopY = false;
+    carrierX = 0;
+    onGround = true;
+    offGround = 0;
+    touchLeft = false;
+    touchRight = false;
+    inCeiling = false;
+    touchCeiling = false;
+    gravityOn = true;
+    halfGravityOn = false;
+    ignoreFloor = false;
+    ignoreWalls = false;
+    carrierX = 0;
+    carrierPlatform = -4;
+    return true;
+}

@@ -1,0 +1,11 @@
+event_inherited();
+life = 1;
+damageValue = 3;
+deletable = true;
+dAnim = 19;
+active = true;
+image_speed = 0.2;
+sfact = 0;
+sine = scrIRandom(359);
+free = true;
+depth = -1;

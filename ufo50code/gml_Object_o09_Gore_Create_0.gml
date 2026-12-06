@@ -1,0 +1,9 @@
+type = rand(0, 2);
+deathDrop = false;
+faceLeft = false;
+tDelay = 0;
+z = 0;
+zVel = 0;
+grav = 0.25;
+visible = false;
+myBloodSprite = s09_fxBlood;

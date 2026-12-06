@@ -1,0 +1,12 @@
+event_inherited();
+life = 2;
+worth = 100;
+image_speed = 0;
+mSpeed = 2;
+dSpeed = 0;
+xc = x;
+yc = y;
+rot = 0;
+shot = 0;
+rsiz = 10;
+photoshift = false;

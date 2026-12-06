@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 28;
+faceDirection = LEFT;
+dialogueColor = global.palette[13];
+species = SPECIES_HEXAN;
+hasRequestReward = true;
+mustRequest = false;
+requestText[0] = scrStringExt("hexan7_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("hexan7_q2", "*", DIALOGUE_LENGTH, 0);
+requestShortText = requestText;
+requestObj = o41_HexanArtifact;
+completedText[0] = scrStringExt("hexan7_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("hexan7_c2", "*", DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("hexan7_p", "*", DIALOGUE_LENGTH, 0);
+rewardEvent = EVENT_ARTIFACT_RETURN;
+rewardEventReconcile = true;

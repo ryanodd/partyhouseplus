@@ -1,0 +1,9 @@
+depth = 1;
+image_speed = 0.1;
+state = 0;
+origX = x;
+origY = y;
+xVel = 0;
+yVel = 0;
+moveCount = 0;
+shakeCount = 0;

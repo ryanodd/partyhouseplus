@@ -1,0 +1,12 @@
+event_inherited();
+life = 8;
+invincible = 2;
+yDieOffset = -16;
+ybOff = -16;
+face = -1;
+xShake = 0;
+spd = 1;
+tDamage = 0;
+tImg = 0;
+tShot = 0;
+shot = false;

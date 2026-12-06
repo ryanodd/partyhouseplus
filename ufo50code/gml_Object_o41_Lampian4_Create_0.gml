@@ -1,0 +1,12 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 31;
+faceDirection = RIGHT;
+autoLook = false;
+dialogueColor = global.palette[13];
+species = SPECIES_LAMPIAN;
+completedText[0] = scrStringExt("lampian4_p1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("lampian4_p2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("lampian4_p3", "*", DIALOGUE_LENGTH, 0);
+completedText[3] = scrStringExt("lampian4_p4", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("lampian4_p3", "*", DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("lampian4_p4", "*", DIALOGUE_LENGTH, 0);

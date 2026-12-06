@@ -1,0 +1,10 @@
+event_inherited();
+RAGE_WARNING = -1;
+RAGE_ONSET = -1;
+RAGE_EXPIRE = -1;
+SPEED_FASTER = 1.6;
+SPEED_FAST = 0.8;
+SPEED_DEFAULT = 0.4;
+SPEED_SLOW = 0.2;
+SPEED_SLOWER = 0.1;
+parent = -4;

@@ -1,0 +1,3 @@
+event_inherited();
+SIDE_BOUNCINESS = 0;
+BOTTOM_BOUNCINESS = 0;

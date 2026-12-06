@@ -1,0 +1,2 @@
+exit;
+levelsComplete[lvl] = true;

@@ -1,0 +1,11 @@
+depth = -3;
+scrInputClear();
+image_speed = 0;
+pressTimer = 0;
+state = 0;
+miscCount = 0;
+faceLeft = false;
+moveSpeed = 2;
+hspeed = moveSpeed;
+tensionTimer = rand(10, 16);
+misses = 0;

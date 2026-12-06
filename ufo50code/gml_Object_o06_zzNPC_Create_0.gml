@@ -1,0 +1,11 @@
+npc_id = "";
+str[0] = "DON'T GIVE UP!";
+str[1] = "";
+str[2] = "";
+alarm[0] = 1;
+canBeRescued = false;
+isRescued = false;
+collideCount = 0;
+portraitFrame = 0;
+image_speed = 0;
+in_view = true;

@@ -1,0 +1,10 @@
+event_inherited();
+depth = 60;
+objHP = 3;
+objShrapnelSprite = SHRAPNEL_FEATHER;
+objBiDirectional = true;
+objFaceDirection = scrChoose(LEFT, RIGHT);
+objAnimated = true;
+objLure = true;
+objFloaty = true;
+objPunchable = true;

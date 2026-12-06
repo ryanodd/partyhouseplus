@@ -1,0 +1,12 @@
+scrRandomize(50);
+state = 0;
+t = 0;
+active = true;
+xx = x;
+yy = y;
+spawnSet = 0;
+face = 1;
+faceY = 1;
+dir = 0;
+sRotation = 0;
+depth = 5;

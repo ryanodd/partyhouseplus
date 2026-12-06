@@ -1,0 +1,14 @@
+TYPE_MINIBOSS = 0;
+TYPE_STAGE_BOSS = 1;
+TYPE_ELFAZAR = 2;
+TYPE_DUD = 9;
+state = 0;
+t = 0;
+type = 0;
+dad = -4;
+wall = -4;
+xCenter = 0;
+yCenter = 0;
+xCard = x;
+yCard = y;
+image_speed = 0;

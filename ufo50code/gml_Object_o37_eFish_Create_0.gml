@@ -1,0 +1,10 @@
+event_inherited();
+type = 1;
+planted = true;
+flying = true;
+shootType = 9;
+shootDist = 9999;
+shootMax = 1;
+disappear = false;
+waitTime = 120;
+moveCount = waitTime;

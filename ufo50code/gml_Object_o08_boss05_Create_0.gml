@@ -1,0 +1,31 @@
+event_inherited();
+countsAsKill = false;
+nonCollision = true;
+lifeMax = 80;
+life = 180;
+lifeP = 180;
+image_speed = 0.08333333333333333;
+iimg = 0;
+z = 60;
+scr08_perspective();
+z = 80;
+fireballActive = true;
+xMove = true;
+tUfoAnim = 0;
+tWarp = 128;
+xState = 0;
+xPos = 96;
+xPosPre = xPos;
+ySin = 90;
+tAtt = 0;
+tFireball = 60;
+fireballPre = -1;
+yDrop = 0;
+f = 0;
+nxspd[0] = 0;
+nyspd[0] = 0;
+nxspd[1] = 0;
+nyspd[1] = 0;
+
+for (var i = 0; i < 2; i++)
+    node[i] = -4;

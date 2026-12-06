@@ -1,0 +1,17 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 31;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[13];
+species = SPECIES_LAMPIAN;
+hasRequestReward = true;
+requestEvent = EVENT_VISITED_MICRO;
+rewardStars = 15;
+completedText[0] = scrStringExt("lampian_exile_c1", 0, DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("lampian_exile_c2", 0, DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("lampian_exile_c3", 0, DIALOGUE_LENGTH, 0);
+completedText[3] = scrStringExt("lampian_exile_c4", 0, DIALOGUE_LENGTH, 0);
+completedText[4] = scrStringExt("lampian_exile_c5", 0, DIALOGUE_LENGTH, 0);
+completedText[5] = scrStringExt("lampian_exile_c6", 0, DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("lampian_exile_p1", 0, DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("lampian_exile_p2", 0, DIALOGUE_LENGTH, 0);

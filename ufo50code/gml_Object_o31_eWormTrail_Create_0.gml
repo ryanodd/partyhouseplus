@@ -1,0 +1,12 @@
+event_inherited();
+life = 100;
+stunnable = false;
+dropRate = 0;
+burrow = true;
+invincible = 2;
+dangerous = false;
+runIn = true;
+tDust = 0;
+dad = -4;
+image_index = 10;
+image_speed = 0;

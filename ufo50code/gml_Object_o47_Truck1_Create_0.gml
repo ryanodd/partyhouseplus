@@ -1,0 +1,15 @@
+event_inherited();
+enemypoint = 500;
+debrisindex = 2;
+debrisamount = 1;
+hpdefault = 35;
+hp = hpdefault;
+basicMovement = false;
+bigBoyNotif = true;
+breaking = false;
+alarm = 60;
+bouncetimes = 0;
+glv = 168;
+y = 164;
+yy = y;
+image_speed = 0.2;

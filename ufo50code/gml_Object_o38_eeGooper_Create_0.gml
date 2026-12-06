@@ -1,0 +1,11 @@
+event_inherited();
+life = -1;
+damageValue = 0;
+deletable = true;
+state = 0;
+active = true;
+xsp = scrRandomRange(0.8, 1.4) * scrChoose(-1, 1);
+ysp = scrRandomRange(-2.3, -3.5);
+tBlow = scrChoose(60, 90, 120);
+tInit = 0;
+image_speed = 0;

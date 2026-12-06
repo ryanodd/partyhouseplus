@@ -1,0 +1,13 @@
+event_inherited();
+depth = 5;
+life = 20;
+damageValue = 4;
+dAnim = 35;
+image_speed = 0.1;
+recenter = false;
+cspd = 0.005;
+legactive = scrChoose(0, 2);
+limg = 0;
+tImg = 0;
+lbalance = 0;
+init = false;

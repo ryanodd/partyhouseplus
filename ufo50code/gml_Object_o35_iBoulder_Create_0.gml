@@ -1,0 +1,16 @@
+ox = 0;
+oy = 0;
+si = 34;
+sirange = 3;
+visRangeMax = 3;
+visRangeMin = 1;
+isWall = true;
+canMove = true;
+duration = 5;
+drawtime = 0;
+shake = 0;
+used = false;
+interactName = -1;
+interactRange = -1;
+rollDir = -1;
+visible = false;

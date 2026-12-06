@@ -1,0 +1,15 @@
+event_inherited();
+spawnSet = scrChoose(14, 14, 15);
+tImg = 0;
+tPrev = 0;
+tBoost = 0;
+tDespawn = 0;
+xAim = x + (scrIRandomRange(24, 48) * scrChoose(-1, 1));
+yAim = y + (scrIRandomRange(24, 48) * scrChoose(-1, 1));
+face = sign(xAim - x);
+acc = 0.05;
+xsp = 0;
+ysp = 0;
+xsp2 = 0;
+ysp2 = 0;
+image_speed = 0;

@@ -1,0 +1,10 @@
+myScene = -1;
+myMessage = -1;
+alignCenter = false;
+yShift = 0;
+xShift = 0;
+skipfull = false;
+str[0] = "";
+str[1] = "";
+str[2] = "";
+str[3] = "";

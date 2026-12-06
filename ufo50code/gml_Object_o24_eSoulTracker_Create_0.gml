@@ -1,0 +1,15 @@
+event_inherited();
+activeState = STATE_FROZEN_ACTIVE;
+t = 60;
+xx = x;
+yy = y;
+xsp = 0;
+ysp = 0;
+spdMax = 0.8;
+acc = 0.02;
+xOff = 0;
+yOff = 0;
+image_index = scrChoose(0, 1);
+image_speed = 0.1;
+depth = -110;
+visible = true;

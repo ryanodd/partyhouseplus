@@ -1,0 +1,14 @@
+event_inherited();
+RAGE_WARNING = 300;
+RAGE_ONSET = 400;
+RAGE_EXPIRE = 500;
+rageCounter = 0;
+spikes[RIGHT] = false;
+spikes[UP] = false;
+spikes[LEFT] = false;
+spikes[DOWN] = false;
+die = false;
+splat = false;
+scrFlickerInit(id);
+flashTimer = 0;
+depth = 25;

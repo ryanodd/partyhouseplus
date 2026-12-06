@@ -1,0 +1,12 @@
+event_inherited();
+deathType = 5;
+invincible = 2;
+soulDestroy = false;
+yLow = y;
+yHigh = y - 48;
+hoverState = 0;
+tAnim = 0;
+dmgRecoil[0] = 120;
+dmgRecoil[1] = 80;
+dmgRecoil[2] = 40;
+currRecoil = 0;

@@ -1,0 +1,2 @@
+exit;
+savedTotal += 5;

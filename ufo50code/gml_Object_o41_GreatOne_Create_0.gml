@@ -1,0 +1,14 @@
+event_inherited();
+gravityOn = false;
+ADDITIONAL_HEIGHT = 28;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[3];
+species = SPECIES_MOLDOK;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_VISITED_MICRO;
+completedScene = CUT_GREAT_ONE;
+passiveText = "";

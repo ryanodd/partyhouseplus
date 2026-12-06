@@ -1,0 +1,15 @@
+scr05_InitConstants();
+scrFlickerInit(id);
+type = 0;
+hp = 1;
+timer = 0;
+target = -1;
+bossHighlight[0][0] = false;
+bossHighlight[0][1] = false;
+bossHighlight[1][0] = false;
+bossHighlight[1][1] = false;
+image_speed = 0.2;
+image_index = rand(0, 3);
+damageTimer = 0;
+tPlaceFx = 0;
+tSpawnFx = 0;

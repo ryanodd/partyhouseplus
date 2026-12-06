@@ -1,0 +1,14 @@
+event_inherited();
+life = 1;
+dropRate = 50;
+stunnable = false;
+deathAnim = 1;
+runIn = true;
+hitFull = true;
+spd = 2;
+t = 30;
+dir = point_direction(x, y, camera_get_view_x(view_get_camera(0)) + 192, camera_get_view_y(view_get_camera(0)) + 108);
+dir = scrQuantize(dir, 10);
+adjust = 0;
+image_speed = 0.25;
+depth = -250;

@@ -1,0 +1,24 @@
+if (hp < 1 && state != -99)
+{
+    muteBGM();
+    
+    with (o07__Game)
+        scrSfx(soundBossExplode, 80);
+    
+    blink = 280;
+    alarm[11] = 1;
+    alarm[1] = -1;
+    alarm[2] = 1;
+    invincibility = 9999;
+    moveCount = 280;
+    state = -99;
+    
+    with (o07_eFly)
+        instance_destroy();
+    
+    with (o07_eHoming)
+        instance_destroy();
+}
+
+if (active)
+    o07__Game.bossHP = hp;

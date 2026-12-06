@@ -1,0 +1,15 @@
+event_inherited();
+scr43_InitConstants();
+FRICTION = 0.05;
+IGNORE_WALLS = true;
+MOVE_MAX_SPEED = 3;
+WILL_BOUNCE = false;
+USE_PLATFORM_WALLS = false;
+TOP_BOUNDARY = 0;
+BOTTOM_BOUNDARY = 216;
+LEFT_BOUNDARY = 0;
+RIGHT_BOUNDARY = 384;
+image_speed = 0;
+depth = 450;
+moveDir = RIGHT;
+delayTimer = 1000;

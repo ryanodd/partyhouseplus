@@ -1,0 +1,10 @@
+event_inherited();
+deathType = 5;
+soulDestroy = false;
+invincible = 2;
+y -= 128;
+yCurr = 0;
+midStop = false;
+tBomb = 0;
+image_index = 5;
+image_speed = 0;

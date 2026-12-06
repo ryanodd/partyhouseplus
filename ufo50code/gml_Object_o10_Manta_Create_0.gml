@@ -1,0 +1,11 @@
+event_inherited();
+depth = 200;
+image_speed = 0.2;
+hpMax = 30;
+hp = hpMax;
+moveCountMax = 120;
+moveCount = moveCountMax;
+createBubbles = true;
+turnDir = scrChoose(1, -1);
+direction = 0;
+speed = 1;

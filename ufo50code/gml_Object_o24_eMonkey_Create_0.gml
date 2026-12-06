@@ -1,0 +1,13 @@
+event_inherited();
+activeState = STATE_ACTIVE;
+deathType = 4;
+face = scrChoose(-1, 1);
+ysp = 1.5;
+ydrop = y;
+y = floor(camera_get_view_y(view_get_camera(0)) - 16);
+yy = y;
+rep = 1;
+rrand = 11;
+dangerous = false;
+sprite_index = s24_eMonkeyRoll;
+image_speed = 0.25;

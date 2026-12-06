@@ -1,0 +1,14 @@
+state = 0;
+step = 0;
+t = 0;
+photoed = false;
+invincible = 0;
+bonusCount = 6;
+xTot = sprite_get_width(sprite_index);
+yTot = sprite_get_height(sprite_index);
+xx = round(x + (xTot * 0.5));
+yy = round(y + (yTot * 0.5));
+xOffset = 0;
+yOffset = 0;
+image_speed = 0;
+depth = 95;

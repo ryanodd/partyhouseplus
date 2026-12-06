@@ -1,0 +1,14 @@
+event_inherited();
+FRICTION = 0.05;
+STOPPED = 1;
+CHASE = 2;
+LURE_TIME_SETTING = 279;
+moveDirection = DOWN;
+faceDirection = DOWN;
+state = STOPPED;
+timer = scrIRandom(400);
+spawnTimer = 40;
+hp = 8;
+damage = 40;
+depth = 400;
+mask_index = s30_ToucanMask;

@@ -1,0 +1,1 @@
+terminalID = "hidden wall hint";

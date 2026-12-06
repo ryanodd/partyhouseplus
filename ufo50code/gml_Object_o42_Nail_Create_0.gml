@@ -1,0 +1,10 @@
+event_inherited();
+gravityOn = false;
+ignoreFloor = true;
+ignoreWalls = true;
+GRAVITY = 0.25;
+TERMINAL_VELOCITY = 6;
+AIR_RESISTANCE = 0;
+STOP_X_AT_WALL = false;
+burstSprite = s42_NailBurst;
+DEFLECT_SAME = false;

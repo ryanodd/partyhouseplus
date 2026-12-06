@@ -1,0 +1,16 @@
+event_inherited();
+PLATFORM_GRACE_PIXELS = 1;
+ADDITIONAL_HEIGHT = 12;
+mode = STOP;
+depth = 24;
+shiftX = 0;
+shiftY = 5;
+iconLeft = 17;
+iconTop = 9;
+spawnObj = o41_Moth;
+fragile = true;
+willExplode = true;
+harmful = false;
+carryHeight = scr41_ObjectGetCarryHeight(id);
+addHeight = ADDITIONAL_HEIGHT;
+commandLevel = 1;

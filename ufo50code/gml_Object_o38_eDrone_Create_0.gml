@@ -1,0 +1,17 @@
+event_inherited();
+life = 2;
+coinValue = 2;
+spdMax = 0.4;
+acc = 0.005;
+rDir = scrChoose(-1, 1);
+rot = scrIRandomRange(0, 23) * 15;
+dist = 40;
+sine = 90;
+xAim = x + lengthdir_x(24, rot);
+yAim = y + lengthdir_y(24, rot);
+xc = x;
+yc = y;
+attNext = 0;
+attState = 0;
+fflash = 0;
+image_speed = 0.2;

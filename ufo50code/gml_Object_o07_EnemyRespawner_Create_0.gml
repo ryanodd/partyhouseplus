@@ -1,0 +1,11 @@
+respawnCountMax = 5;
+respawnCount = 5;
+respawnType = o07_eFly;
+owner = -4;
+xscale = 1;
+yscale = 1;
+angle = -1;
+enemyDrop = -1;
+myType = -1;
+spawnMaxTotal = -1;
+spawnMaxDrop = -1;

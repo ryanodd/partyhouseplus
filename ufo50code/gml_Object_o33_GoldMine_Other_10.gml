@@ -1,0 +1,1 @@
+v1 = MINE_AMOUNT;

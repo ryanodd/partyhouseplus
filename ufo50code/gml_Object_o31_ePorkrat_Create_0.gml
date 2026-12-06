@@ -1,0 +1,17 @@
+event_inherited();
+IMAGE_DOWN_IDLE = 0;
+IMAGE_DOWN_JUMP = 1;
+IMAGE_UP_IDLE = 2;
+IMAGE_UP_JUMP = 3;
+IMAGE_TORNADO = 4;
+life = 2;
+dangerous = false;
+invincible = 2;
+deathAnim = 1;
+spd = 1;
+yd = -320;
+yOff = 0;
+atready = false;
+dir = 270;
+tImg = 0;
+image_index = IMAGE_DOWN_JUMP;

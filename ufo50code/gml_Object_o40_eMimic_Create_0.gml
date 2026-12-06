@@ -1,0 +1,9 @@
+image_speed = 0;
+x += 8;
+y += 8;
+state = 0;
+t = 0;
+life = 10;
+dFlash = 0;
+hitId = -1;
+dirP = 9;

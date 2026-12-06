@@ -1,0 +1,11 @@
+event_inherited();
+worth = 100;
+image_speed = 0;
+sine = 90;
+yDif = 0;
+ySpeed = 0;
+sinePow = 1.5;
+t = 90;
+yy = y;
+fake = -1;
+spdScroll = -0.25;

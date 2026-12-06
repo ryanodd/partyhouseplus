@@ -1,0 +1,11 @@
+image_index = 0;
+image_speed = 0;
+depth = 1000 - y;
+hp = 7;
+hurtTimer = 0;
+armor = 0;
+armorHurtTimer = 0;
+flightY = 0;
+height = 3;
+type = -1;
+scrFlickerInit(id);

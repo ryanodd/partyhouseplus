@@ -1,0 +1,16 @@
+event_inherited();
+life = 2;
+worth = 100;
+x += 8;
+y += 8;
+xBase = x;
+yBase = y;
+xx = x;
+yy = y;
+xsp = 0;
+ysp = 0;
+acc = 0.01;
+xAim = scrIRandomRange(-32, 32);
+yAim = scrIRandomRange(-32, 32);
+image_speed = 0.2;
+depth -= 1;

@@ -1,0 +1,18 @@
+event_inherited();
+activeState = STATE_ACTIVE;
+deathType = 6;
+xP = x;
+yP = y;
+xAim = x;
+yAim = y;
+sineM = 1;
+ySine = 0;
+xspMax = 0.75;
+xBrake = 1;
+tAtt = 0;
+stateA = 0;
+shot = false;
+b = -4;
+knockDir = 0;
+knockSpd = 0;
+image_speed = 0;

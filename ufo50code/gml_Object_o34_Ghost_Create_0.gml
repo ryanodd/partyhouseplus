@@ -1,0 +1,11 @@
+depth = -100;
+state = 0;
+t = 0;
+tflick = 0;
+face = 1;
+xSpeed = 0;
+ySpeed = 1;
+image_speed = 0.1;
+tShot = 0;
+scrInputClear();
+myWpn = -1;

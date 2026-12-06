@@ -1,0 +1,10 @@
+depth = 100;
+xPos = 0;
+yPos = 0;
+image_speed = 0;
+count = 1;
+xPos = 0;
+yPos = 0;
+timer = 0;
+scrFlickerInit(id);
+scr20_InitConstants();

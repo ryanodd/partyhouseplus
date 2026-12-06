@@ -1,0 +1,18 @@
+event_inherited();
+scrRandomize(50);
+image_speed = 0.25;
+yDieOffset = -16;
+ybOff = -16;
+life = 3;
+face = -1;
+tImg = 0;
+xShake = 0;
+tDamage = 0;
+spd = 0.5;
+jRand = 16;
+sine = 270;
+ysin = 0;
+sineSpd = 3;
+invincible = 3;
+yDieOffset = -16;
+ybOff = -16;

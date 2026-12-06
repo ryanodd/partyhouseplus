@@ -1,0 +1,14 @@
+event_inherited();
+hp = 0;
+faceLeft = true;
+image_speed = 0.1;
+smallShadow = true;
+grav = 0.2;
+vspeed = randSpace(1);
+hspeed = randSpace(2);
+y += 16;
+z = 32;
+zVel = rand(1, 3);
+spinning = true;
+floorCount = floorCountDead;
+alarm[11] = blinkTime;

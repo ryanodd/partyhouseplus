@@ -1,0 +1,17 @@
+event_inherited();
+type = BOMBERS;
+attackStyle = RANGE;
+spd = 0.6;
+updateFreq = 16;
+hp = 5;
+damageMax = 6;
+damageMin = 4;
+attackFreq = 110;
+attackScript = scr50_BomberAttack;
+rangeMax = 24;
+rangeMin = 0;
+flying = true;
+flightY = -16;
+animFreq = 4;
+fatigueTimer = scrIRandom(160);
+value = o50_Game.UNIT_VALUE[type];

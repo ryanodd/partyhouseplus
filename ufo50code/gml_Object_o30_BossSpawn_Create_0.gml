@@ -1,0 +1,16 @@
+event_inherited();
+FRICTION = 0;
+STOPPED = 1;
+CHASE = 2;
+EXPLODE_ON_DEATH = true;
+LURE_TIME_SETTING = 200;
+moveDirection = DOWN;
+faceDirection = DOWN;
+state = STOPPED;
+timer = 229;
+spawnTimer = 40;
+hp = 12;
+damage = 45;
+lavaProof = true;
+depth = 400;
+mask_index = s30_BossSpawnMask;

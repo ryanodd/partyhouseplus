@@ -1,0 +1,13 @@
+faceindex = 0;
+faceframes[0] = 1;
+faceframes[1] = 2;
+faceframes[2] = 60;
+faceframes[3] = 4;
+faceframes[4] = 10;
+faceframes[5] = 4;
+faceframes[6] = 90;
+faceframes[7] = 5;
+faceframes[8] = 90;
+faceframes[9] = 5;
+faceframes[10] = 90;
+alarm[0] = faceframes[0];

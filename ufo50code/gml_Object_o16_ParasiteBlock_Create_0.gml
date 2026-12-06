@@ -1,0 +1,9 @@
+operational = false;
+state = 0;
+t = 0;
+life = 3;
+dFlash = 0;
+init = false;
+myLock = -4;
+image_speed = 0;
+visible = false;

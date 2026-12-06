@@ -1,0 +1,12 @@
+event_inherited();
+scr35_EnemyInit();
+scr35_EnemyDetails("KNIGHT", 100, 220);
+depth = 10;
+ySpeed = 0;
+xSpeed = 0;
+xLast = x;
+yLast = y;
+attackSide = scrChoose(-1, 1);
+y -= 64;
+z += 64;
+hpPrev = hp;

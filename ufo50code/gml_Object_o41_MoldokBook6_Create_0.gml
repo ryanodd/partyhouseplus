@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 27;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[7];
+species = SPECIES_MOLDOK;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_RETURN_BOOK;
+requestText[0] = scrStringExt("moldok_book6_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("moldok_book6_q2", "*", DIALOGUE_LENGTH, 0);
+requestShortText = requestText;
+completedText = scrStringExt("moldok_book6_c1", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

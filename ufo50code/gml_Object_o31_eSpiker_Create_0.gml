@@ -1,0 +1,10 @@
+event_inherited();
+state = 0;
+life = 103;
+invincible = 2;
+dangerous = false;
+stunnable = false;
+xCenter = 8;
+yCenter = 24;
+image_index = 0;
+auto = false;

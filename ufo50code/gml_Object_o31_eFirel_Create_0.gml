@@ -1,0 +1,12 @@
+event_inherited();
+stunnable = false;
+dropRate = 0;
+destroyOnTouch = true;
+hitFull = true;
+xCenter = 0;
+yCenter = 0;
+deathAnim = 2;
+core = true;
+sine = 0;
+image_speed = 0.2;
+depth = -250;

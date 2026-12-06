@@ -1,0 +1,11 @@
+event_inherited();
+life = -1;
+damageValue = 0;
+deletable = true;
+immobile = 2;
+dAnim = 30;
+ybar = y + 8;
+yfloor = -1;
+image_index = 3;
+image_speed = 0;
+depth = 10;

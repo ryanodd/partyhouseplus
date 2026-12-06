@@ -1,0 +1,11 @@
+event_inherited();
+scr29_InitPhysics();
+onFire = false;
+burnCounter = 0;
+plantDisease = false;
+plantCounter = 0;
+onGround = true;
+image_speed = 0;
+image_index = image_number - 1;
+depth = 100;
+scrFlickerInit(id);

@@ -1,0 +1,47 @@
+scrInputClear();
+skipFrame = 2;
+blink = 0;
+wallBlink = 0;
+blinkToggle = false;
+hurt = 0;
+xScr = 160;
+state = 0;
+atSurface = true;
+deadCount = 0;
+firstTextBox = false;
+faceLeft = false;
+xVel = 0;
+yVel = 0;
+acc = 0.1;
+dec = 0.05;
+speedMax = 1;
+currSpeed = 0;
+dashTime = 0;
+dashing = false;
+drawAngle = 0;
+fuelTanks = 4;
+fuelTanksMax = 4;
+fuelMax = 1000;
+
+if (o10_Game.fuelSys)
+    fuelMax = 1500;
+
+currFuel = o10_Game.currFuel;
+fuel_alert = false;
+lastSafeX = x;
+lastSafeY = y;
+toDrop = 0;
+dropCount = -10;
+lastDropped = -4;
+fuelPos_X = x;
+fuelPos_Y = y;
+canShoot = false;
+activeCount = 0;
+activeCountMax = 60;
+firingDelayMax = 25;
+firingDelay = firingDelayMax;
+missileDelayMax = 60;
+missileDelay = missileDelayMax;
+alarm[0] = 1;
+image_speed = 0.05;
+depth = 100;

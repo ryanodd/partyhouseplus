@@ -1,0 +1,10 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 19;
+dialogueColor = global.palette[6];
+hasRequestReward = true;
+mustRequest = false;
+requestText[0] = scrStringExt("cut_dust_bunny_1_q1", 0, DIALOGUE_LENGTH, 0);
+requestShortText[0] = scrStringExt("cut_dust_bunny_1_q1", 0, DIALOGUE_LENGTH, 0);
+requestEvent = EVENT_REMOVED_MITES;
+completedText[0] = scrStringExt("cut_dust_bunny_1_c1", 0, DIALOGUE_LENGTH, 0);
+passiveText = completedText;

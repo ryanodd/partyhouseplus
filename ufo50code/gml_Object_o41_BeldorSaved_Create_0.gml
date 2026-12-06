@@ -1,0 +1,16 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 27;
+faceDirection = LEFT;
+autoTalk = false;
+autoLook = false;
+biTalk = true;
+dialogueColor = global.palette[12];
+species = SPECIES_ALGAEAN;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_SAVED_KNIGHT;
+rewardStars = 50;
+completedText[0] = scrStringExt("beldor_saved_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("beldor_saved_c2", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("beldor_saved_p1", "*", DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("beldor_saved_p2", "*", DIALOGUE_LENGTH, 0);

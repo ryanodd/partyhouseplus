@@ -1,0 +1,9 @@
+depth = 2000;
+state = 0;
+step = 0;
+t = 0;
+mySfx[0] = sfx_grind01;
+mySfx[1] = sfx_grind02;
+mySfx[2] = sfx_grind03;
+mySfx[3] = sfx_grind04;
+image_speed = 0;

@@ -1,0 +1,11 @@
+state = 0;
+t = 0;
+image_speed = 0;
+vspeed = -5;
+gravity = 0.04;
+currCheck[2] = 0;
+currCheck[1] = 0;
+currCheck[0] = 0;
+tDraw = 0;
+rombo = 64;
+willHatch = true;

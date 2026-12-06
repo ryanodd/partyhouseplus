@@ -1,0 +1,12 @@
+operational = false;
+t = 0;
+dir = 0;
+xx = 0;
+yy = 0;
+tank[0] = -4;
+tank[1] = -4;
+tank[2] = -4;
+tank[3] = -4;
+image_speed = 0.1;
+depth = 50;
+visible = false;

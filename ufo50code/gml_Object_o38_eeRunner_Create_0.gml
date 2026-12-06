@@ -1,0 +1,16 @@
+event_inherited();
+life = 2;
+damageValue = 0;
+dAnim = 32;
+state = 0;
+active = true;
+immobile = 2;
+deletable = true;
+xsp = 1;
+ysp = -3;
+yland = y;
+y = camera_get_view_y(view_get_camera(0)) + 208;
+yy = y;
+face = scrChoose(-1, 1);
+sprite_index = s38_eeRunnerAir;
+image_speed = 0;

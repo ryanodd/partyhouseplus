@@ -1,0 +1,12 @@
+event_inherited();
+scr13_InitPhysics();
+scr13_InitSharedConstants();
+timer = 0;
+image_angle = scrChoose(0, 90, 180, 270);
+image_speed = 0;
+image_index = 0;
+ignoreWalls = true;
+ignoreFloor = true;
+lifeTimer = 0;
+frozen = false;
+scrFlickerInit(id);

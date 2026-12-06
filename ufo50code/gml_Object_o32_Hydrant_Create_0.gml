@@ -1,0 +1,10 @@
+event_inherited();
+USER_GET_BUSTED = 2;
+USER_START_SPEWING = 3;
+var n = 0;
+STATE_NORMAL = n++;
+STATE_BUSTED = n++;
+STATE_SPEWING = n++;
+state = STATE_NORMAL;
+spewTime = 0;
+visible = false;

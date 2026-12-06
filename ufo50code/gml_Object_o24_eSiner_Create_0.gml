@@ -1,0 +1,12 @@
+event_inherited();
+deathType = 3;
+face = -1;
+x = -1000;
+sine = 90;
+ysin = 0;
+init = false;
+siner[3] = -4;
+siner[2] = -4;
+siner[1] = -4;
+siner[0] = -4;
+image_speed = 0.2;

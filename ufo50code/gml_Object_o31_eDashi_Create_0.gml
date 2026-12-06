@@ -1,0 +1,13 @@
+event_inherited();
+lifeFull = 12;
+life = lifeFull;
+dropRate = 0;
+move = false;
+xShot[0] = 16;
+yShot[0] = 0;
+xShot[1] = 6;
+yShot[1] = -16;
+xShot[2] = -16;
+yShot[2] = 0;
+xShot[3] = -4;
+yShot[3] = 11;

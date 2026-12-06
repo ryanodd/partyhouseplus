@@ -1,0 +1,2 @@
+if (timer)
+    timer--;

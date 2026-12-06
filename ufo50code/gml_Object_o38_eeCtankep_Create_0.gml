@@ -1,0 +1,13 @@
+event_inherited();
+life = 2;
+damageValue = 1;
+dAnim = 34;
+image_speed = 0;
+xroot = x;
+yroot = y;
+siz = 0;
+pp = 0;
+xshot = x;
+yshot = y;
+init = false;
+sine = scrChoose(90, 270);

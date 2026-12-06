@@ -1,0 +1,11 @@
+depth = 90;
+image_speed = 0;
+dflash = 0;
+t = 0;
+step = 0;
+tFreeze = 180;
+tRecover = 10;
+mask[0] = s03_JackAMask0;
+mask[1] = s03_JackAMask1;
+mask[2] = s03_JackAMask2;
+mask[3] = s03_JackAMask3;

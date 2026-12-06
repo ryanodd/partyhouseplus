@@ -1,0 +1,15 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 28;
+autoLook = false;
+biTalk = true;
+faceDirection = RIGHT;
+dialogueColor = global.palette[3];
+species = SPECIES_MACHINE;
+hasRequestReward = true;
+mustRequest = false;
+requestScene = CUT_NO_PASSWORD;
+requestShortText = scrStringExt("computer_q1", "*", DIALOGUE_LENGTH, 0);
+requestEvent = EVENT_GOT_PASSWORD;
+completedScene = CUT_SELF_DESTRUCT;
+rewardRepeated = true;
+passiveText = "...";

@@ -1,0 +1,10 @@
+event_inherited();
+life = 12;
+immobile = 2;
+dAnim = 14;
+xsp = 2/3;
+mdir = -1;
+ysp = 0;
+tImg = 0;
+stateshot = 0;
+image_speed = 0;

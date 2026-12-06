@@ -1,0 +1,12 @@
+event_inherited();
+depth = 200;
+image_speed = 0.25;
+maxHP = 80;
+hp = maxHP;
+damage = 20;
+state = 0;
+hspd = 0;
+vspd = 0;
+moveCountMax = 160;
+moveCount = moveCountMax;
+num = -1;

@@ -1,0 +1,14 @@
+depth = 101;
+hp = 6;
+type = 0;
+invincibility = 0;
+blink = 0;
+blinkToggle = false;
+tough = false;
+mode = 0;
+offX = 0;
+offY = 0;
+pos = -1;
+targetX = 0;
+targetY = 0;
+n = 0;

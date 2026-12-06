@@ -1,0 +1,14 @@
+event_inherited();
+hpMax = 45;
+hp = hpMax;
+moveCountMax = 20;
+moveCount = moveCountMax;
+shotCountMax = 160;
+shotCount = 0;
+shotNumb = 0;
+moveUp = scrChoose(true, false);
+inDarkness = 0;
+direction = 0;
+speed = 1;
+image_speed = 0.2;
+depth = 200;

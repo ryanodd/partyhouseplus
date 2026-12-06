@@ -1,0 +1,14 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 19;
+faceDirection = RIGHT;
+dialogueColor = global.palette[6];
+hasRequestReward = true;
+mustRequest = false;
+requestText[0] = scrStringExt("cut_dust_bunny_5a_q1", 0, DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("cut_dust_bunny_5a_q2", 0, DIALOGUE_LENGTH, 0);
+requestShortText[0] = scrStringExt("cut_dust_bunny_5a_q1", 0, DIALOGUE_LENGTH, 0);
+requestShortText[1] = scrStringExt("cut_dust_bunny_5a_q2", 0, DIALOGUE_LENGTH, 0);
+requestEvent = EVENT_LEARN_ABOUT_DUST_MITES;
+completedText[0] = scrStringExt("cut_dust_bunny_5a_c1", 0, DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("cut_dust_bunny_5a_c2", 0, DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("cut_dust_bunny_5a_p", 0, DIALOGUE_LENGTH, 0);

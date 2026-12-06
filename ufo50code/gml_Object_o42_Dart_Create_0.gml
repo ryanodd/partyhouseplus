@@ -1,0 +1,12 @@
+event_inherited();
+gravityOn = false;
+ignoreFloor = true;
+ignoreWalls = true;
+GRAVITY = 0.25;
+TERMINAL_VELOCITY = 7;
+AIR_RESISTANCE = 0;
+STOP_X_AT_WALL = false;
+aimerAngle = 0;
+image_speed = 0;
+sticky = false;
+stickTimer = 0;

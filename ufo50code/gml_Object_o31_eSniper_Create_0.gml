@@ -1,0 +1,10 @@
+event_inherited();
+life = 6;
+dropRate = 0;
+invincible = 1;
+xCenter = 16;
+yCenter = 16;
+dangerous = false;
+xAim = x + 16;
+yAim = y + 24;
+visible = false;

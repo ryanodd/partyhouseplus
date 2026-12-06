@@ -1,0 +1,10 @@
+depth = 10000;
+active = false;
+state = 0;
+timeMax = 5940;
+time = timeMax;
+numMonsters = 3;
+numMonstersToGen = 3;
+numBigMonsters = 0;
+numBigMonstersMax = 0;
+killCount = 0;

@@ -1,0 +1,14 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 28;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[9];
+species = SPECIES_ANT;
+hasRequestReward = false;
+completedText[0] = scrStringExt("ant_bureaucrat_c1", 0, DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("ant_bureaucrat_c2", 0, DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("ant_bureaucrat_p1", 0, DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("ant_bureaucrat_p2", 0, DIALOGUE_LENGTH, 0);
+passiveText[2] = scrStringExt("ant_bureaucrat_p3", 0, DIALOGUE_LENGTH, 0);
+passiveText[3] = scrStringExt("ant_bureaucrat_p4", 0, DIALOGUE_LENGTH, 0);
+passiveText[4] = scrStringExt("ant_bureaucrat_p5", 0, DIALOGUE_LENGTH, 0);

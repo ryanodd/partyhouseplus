@@ -1,0 +1,12 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+ADDITIONAL_HEIGHT = 23;
+faceDirection = RIGHT;
+autoTalk = false;
+autoLook = true;
+dialogueColor = global.palette[2];
+species = SPECIES_TERMITE;
+completedText[0] = scrStringExt("termite_4b_c1", 0, DIALOGUE_LENGTH, 0);
+passiveText = completedText;

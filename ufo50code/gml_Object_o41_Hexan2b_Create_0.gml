@@ -1,0 +1,16 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+isMicro = true;
+ADDITIONAL_HEIGHT = 31;
+faceDirection = RIGHT;
+dialogueColor = global.palette[12];
+species = SPECIES_HEXAN;
+hasRequestReward = true;
+requestEvent = EVENT_HEXAN_CONVERSION;
+completedText[0] = scrStringExt("hexan2b_c1", "*", DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("hexan2b_c2", "*", DIALOGUE_LENGTH, 0);
+completedText[2] = scrStringExt("hexan2b_c3", "*", DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("hexan2b_p1", "*", DIALOGUE_LENGTH, 0);
+rewardStars = 15;

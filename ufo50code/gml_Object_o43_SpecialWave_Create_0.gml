@@ -1,0 +1,12 @@
+event_inherited();
+image_speed = 0.2;
+depth = 450;
+SCORE_OBJECT = true;
+KNOCKDOWN_OBJECT = true;
+KNOCKDOWN_LOSE_SPEED = false;
+IGNORE_WALLS = true;
+FRICTION = 0;
+creator = -4;
+master = false;
+masterSpeed = 1;
+beanbagCarrier = false;

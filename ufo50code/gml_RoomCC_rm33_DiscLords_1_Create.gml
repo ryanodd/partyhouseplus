@@ -1,0 +1,1 @@
+fixedV1 = UNIT_FISHMAN;

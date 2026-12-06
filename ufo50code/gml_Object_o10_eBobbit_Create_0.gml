@@ -1,0 +1,10 @@
+event_inherited();
+depth = 200;
+image_speed = 0.2;
+hpMax = 10;
+hp = hpMax;
+moveCountMax = 50;
+moveCount = moveCountMax;
+createBubbles = true;
+damage = 500;
+drawMe = false;

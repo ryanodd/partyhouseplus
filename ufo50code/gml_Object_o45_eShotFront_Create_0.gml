@@ -1,0 +1,14 @@
+depth = 2;
+image_speed = 0.5;
+z = 16;
+zstart = z;
+targetX = ((o45__pEngle.x + randSpace(16)) div 16) * 16;
+targetY = (((o45__pEngle.y - 20) + randSpace(16)) div 16) * 16;
+small = true;
+lerpamt = 0;
+crosshairToggle = 0;
+alarm[0] = 30;
+target = -4;
+can_dodge = true;
+bulletSpeed = 1;
+accelerate = 0.1;

@@ -1,0 +1,12 @@
+event_inherited();
+PLATFORM_GRACE_PIXELS = 1;
+ADDITIONAL_HEIGHT = 10;
+mode = STOP;
+shiftX = 0;
+shiftY = 6;
+iconLeft = 17;
+iconTop = 9;
+carryHeight = scr41_ObjectGetCarryHeight(id);
+addHeight = ADDITIONAL_HEIGHT;
+commandLevel = 1;
+harmful = false;

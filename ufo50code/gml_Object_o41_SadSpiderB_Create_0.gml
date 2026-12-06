@@ -1,0 +1,11 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+ADDITIONAL_HEIGHT = 26;
+faceDirection = RIGHT;
+autoLook = false;
+dialogueColor = global.palette[12];
+species = SPECIES_SPIDER;
+hasRequestReward = false;
+passiveText[0] = scrStringExt("happier_spider_p1", "*", DIALOGUE_LENGTH, 0);

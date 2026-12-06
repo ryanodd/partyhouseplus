@@ -1,0 +1,12 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+ADDITIONAL_HEIGHT = 25;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[13];
+species = SPECIES_PLASMOID;
+passiveText[0] = scrStringExt("plasknight_jailer_b_p1", "*", DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("plasknight_jailer_b_p2", "*", DIALOGUE_LENGTH, 0);
+passiveText[2] = scrStringExt("plasknight_jailer_b_p3", "*", DIALOGUE_LENGTH, 0);

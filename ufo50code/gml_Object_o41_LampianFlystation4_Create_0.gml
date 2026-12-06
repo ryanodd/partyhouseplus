@@ -1,0 +1,12 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 31;
+faceDirection = LEFT;
+autoLook = true;
+dialogueColor = global.palette[3];
+species = SPECIES_LAMPIAN;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_VISITED_MICRO;
+completedScene = CUT_FLYSTATION;
+passiveText = completedText;
+rewardRepeated = true;

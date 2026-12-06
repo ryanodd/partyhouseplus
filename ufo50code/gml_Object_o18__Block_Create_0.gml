@@ -1,0 +1,10 @@
+color = 1;
+val = 1;
+add = false;
+sub = false;
+moveTimer = 0;
+deltaX = 0;
+deltaY = 0;
+tBlink = 0;
+visible = false;
+movedTrig = false;

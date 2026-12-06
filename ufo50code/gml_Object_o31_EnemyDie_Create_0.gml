@@ -1,0 +1,12 @@
+dad = -4;
+rngSeed = -4;
+dropRate = 0;
+state = 0;
+t = 0;
+face = 1;
+dir = 0;
+num = 0;
+yOff = 0;
+xsp = 0;
+ysp = 0;
+image_speed = 0;

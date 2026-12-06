@@ -1,0 +1,12 @@
+scr09_GetConstants();
+life = 3;
+damage = 1;
+hit = false;
+faceLeft = false;
+knockdown = false;
+inAir = false;
+force = 1;
+isItem = false;
+ownerID = -4;
+xoff = 0;
+yoff = 0;

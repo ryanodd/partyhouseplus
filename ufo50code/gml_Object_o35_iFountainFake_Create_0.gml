@@ -1,0 +1,12 @@
+ox = 0;
+oy = 0;
+si = 20;
+sirange = 4;
+visRangeMax = 3;
+visRangeMin = 0;
+isWall = false;
+canMove = true;
+used = false;
+uses = 3;
+interactName[0] = scrString("env_fountain_prompt");
+interactRange = 0;

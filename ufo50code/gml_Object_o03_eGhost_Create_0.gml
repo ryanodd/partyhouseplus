@@ -1,0 +1,12 @@
+depth = 30;
+state = 0;
+t = 0;
+tDrain = 0;
+range = 20;
+tFlash = 0;
+dFlash = 0;
+sine = 90;
+ys = 0;
+target = -4;
+image_speed = 0.2;
+depth = -10;

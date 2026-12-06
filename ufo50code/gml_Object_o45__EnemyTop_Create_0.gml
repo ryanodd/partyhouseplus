@@ -1,0 +1,11 @@
+event_inherited();
+direction = 0;
+image_speed = 0.1;
+mode = -1;
+hp = 5;
+explodeOnContact = false;
+respawnOK = true;
+dir = 0;
+walkAnimToggle = 0;
+alarm[0] = 20;
+sleepCount = 0;

@@ -1,0 +1,18 @@
+event_inherited();
+depth = 16;
+hpMax = 160;
+hp = hpMax;
+moveCount = 120;
+origX = x;
+runDist = 384;
+z = 0;
+zVel = 0;
+grav = 0.1;
+shotsFired = 0;
+deathCount = 0;
+laserCount = 0;
+laserX = 0;
+alarm[0] = 200;
+worth = 200;
+skis_made = 0;
+deathSfx = false;

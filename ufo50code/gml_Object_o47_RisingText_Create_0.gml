@@ -1,0 +1,15 @@
+depth = -1000;
+text = scrString("level_up");
+textcolor = 16777215;
+textflash = -1;
+textflashtimer = 0;
+ysp = -7;
+xsp = 0;
+stepinterval = 3;
+step = 0;
+alarm[0] = 72;
+alarm[1] = 15;
+xx = x;
+yy = y;
+flashing = 0;
+flash = -12;

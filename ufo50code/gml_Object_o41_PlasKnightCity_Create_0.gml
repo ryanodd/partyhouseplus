@@ -1,0 +1,14 @@
+event_inherited();
+isMicro = true;
+ADDITIONAL_HEIGHT = 28;
+faceDirection = RIGHT;
+autoLook = false;
+dialogueColor = global.palette[6];
+species = SPECIES_PLASMOID;
+hasRequestReward = true;
+mustRequest = true;
+requestScene = CUT_PLASKNIGHT_CITY;
+requestShortText = scrStringExt("cut_plasknight_city_qs", "*", DIALOGUE_LENGTH, 0);
+requestStars = 50;
+completedScene = CUT_PLASKNIGHT_CITY2;
+passiveText[0] = scrStringExt("cut_plasknight_city_p1", "*", DIALOGUE_LENGTH, 0);

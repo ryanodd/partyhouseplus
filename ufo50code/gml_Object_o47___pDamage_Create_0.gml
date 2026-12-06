@@ -1,0 +1,1 @@
+destroyOnScreenClear = true;

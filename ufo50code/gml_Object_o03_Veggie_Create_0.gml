@@ -1,0 +1,15 @@
+event_inherited();
+life = -1;
+pointsWorth = 0;
+explosionType = 3;
+dangerous = false;
+veggieNum = 0;
+init = false;
+stop = true;
+spawnInvis = 40;
+ascend = 0;
+ugrav = 0.02;
+xSpeed = scrRandomRange(-1, 1);
+ySpeed = 0;
+maxFallSpeed = 2;
+maxHorizontalSpeed = 2;

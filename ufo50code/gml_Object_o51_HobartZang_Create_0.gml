@@ -1,0 +1,4 @@
+event_inherited();
+wanders = false;
+fixedDir = 0;
+looksAtPlayer = false;

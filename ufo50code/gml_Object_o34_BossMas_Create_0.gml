@@ -1,0 +1,12 @@
+depth = 20;
+state = 10;
+tPlat = 0;
+platType = 0;
+platTypePrev = 0;
+platRand = 20;
+noPlat = false;
+xEye = camera_get_view_x(view_get_camera(0)) + 288;
+yEye = 272;
+eye = instance_create(xEye, yEye, o34_BossEye);
+eye.depth = depth - 1;
+ysp = 0;

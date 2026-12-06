@@ -1,0 +1,17 @@
+event_inherited();
+isMicro = true;
+ADDITIONAL_HEIGHT = 28;
+faceDirection = LEFT;
+autoLook = false;
+dialogueColor = global.palette[12];
+species = SPECIES_HEXAN;
+hasRequestReward = true;
+mustRequest = false;
+requestText[0] = scrStringExt("hexan11_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("hexan11_q2", "*", DIALOGUE_LENGTH, 0);
+requestText[2] = scrStringExt("hexan11_q3", "*", DIALOGUE_LENGTH, 0);
+requestShortText = scrStringExt("hexan11_qs", "*", DIALOGUE_LENGTH, 0);
+requestObj = o41_HexanBaby;
+rewardStars = 15;
+rewardRepeated = true;
+completedScene = CUT_BABY_RETURN;

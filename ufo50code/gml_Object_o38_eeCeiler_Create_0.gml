@@ -1,0 +1,10 @@
+event_inherited();
+image_speed = 0;
+yface = -1;
+dir = 180;
+life = 1;
+coinValue = scrChoose(0, 1);
+coinValue = 0;
+yc = y;
+ysin = 0;
+sine = 90;

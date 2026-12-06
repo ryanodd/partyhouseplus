@@ -1,0 +1,14 @@
+event_inherited();
+life = 2;
+dropRate = 60;
+invincible = 2;
+deathAnim = 1;
+dangerous = false;
+x -= 4;
+y -= 8;
+state = 1;
+xAim = x;
+yAim = y + 2;
+block = instance_create(x - 8, y - 4, o31_SoftWall);
+block.image_yscale = 0.5;
+block.visible = false;

@@ -1,0 +1,14 @@
+active = false;
+hit = false;
+init = false;
+offset = 8;
+state = 0;
+t = 0;
+ysp = 0;
+sine = 90;
+dir = 0;
+destroyed[0] = false;
+destroyed[1] = false;
+speed = 0;
+direction = 0;
+image_speed = 0;

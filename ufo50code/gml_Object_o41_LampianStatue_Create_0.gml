@@ -1,0 +1,13 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 28;
+dialogueColor = global.palette[3];
+species = SPECIES_LAMPIAN;
+biTalk = true;
+autoLook = false;
+faceDirection = RIGHT;
+hasRequestReward = true;
+requestEvent = EVENT_VISITED_MICRO;
+completedText = scrStringExt("lamppost_standard", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;
+rewardHP = true;
+rewardRepeated = true;

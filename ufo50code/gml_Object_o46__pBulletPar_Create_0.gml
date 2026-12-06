@@ -1,0 +1,10 @@
+scrRandomize(39);
+shotType = 0;
+damage = 1;
+passThru = false;
+t = 0;
+num = 0;
+bounce = 0;
+hit = false;
+speed = 0;
+image_speed = 0.25;

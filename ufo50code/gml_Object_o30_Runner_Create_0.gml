@@ -1,0 +1,17 @@
+event_inherited();
+FRICTION = 0;
+STOPPED = 1;
+CHASE = 2;
+EXPLODE_ON_DEATH = false;
+LURE_TIME_SETTING = 39;
+moveDirection = false;
+faceDirection = RIGHT;
+state = STOPPED;
+timer = scrIRandom(40);
+spawnTimer = 40;
+hp = 1;
+damage = 30;
+rotateDirection = scrChoose(1, -1);
+rotateTimer = 0;
+depth = 400;
+mask_index = s30_RunnerMask;

@@ -1,0 +1,15 @@
+event_inherited();
+deathType = 5;
+invincible = 2;
+soulDestroy = false;
+face = -1;
+yLow = y;
+r = 2;
+rPre = r;
+mdir = 1;
+wpn = -4;
+dmgRecoil[0] = 120;
+dmgRecoil[1] = 80;
+dmgRecoil[2] = 40;
+currRecoil = 0;
+image_index = 6;

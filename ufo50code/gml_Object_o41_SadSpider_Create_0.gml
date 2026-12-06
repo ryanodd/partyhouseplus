@@ -1,0 +1,18 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 26;
+faceDirection = RIGHT;
+autoLook = false;
+dialogueColor = global.palette[12];
+species = SPECIES_SPIDER;
+hasRequestReward = true;
+requestText[0] = scrStringExt("sad_spider_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("sad_spider_q2", "*", DIALOGUE_LENGTH, 0);
+requestText[2] = scrStringExt("sad_spider_q3", "*", DIALOGUE_LENGTH, 0);
+requestText[3] = scrStringExt("sad_spider_q4", "*", DIALOGUE_LENGTH, 0);
+requestText[4] = scrStringExt("sad_spider_q5", "*", DIALOGUE_LENGTH, 0);
+requestShortText[0] = scrStringExt("sad_spider_qs1", "*", DIALOGUE_LENGTH, 0);
+requestShortText[1] = scrStringExt("sad_spider_qs2", "*", DIALOGUE_LENGTH, 0);
+requestObj = o41_Thread;
+completedScene = CUT_SAD_SPIDER;
+passiveText[0] = scrStringExt("sad_spider_p1", "*", DIALOGUE_LENGTH, 0);
+rewardStars = 15;

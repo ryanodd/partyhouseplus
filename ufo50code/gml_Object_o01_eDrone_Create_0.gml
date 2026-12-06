@@ -1,0 +1,12 @@
+event_inherited();
+depth = 100;
+hp = 2;
+weaponIdp = 0;
+dflash = 0;
+invincible = 0;
+face = 1;
+image_speed = 0.2;
+direction = scrIRandomRange(180, 360);
+state = 1;
+t = 60;
+flyMode = 0;

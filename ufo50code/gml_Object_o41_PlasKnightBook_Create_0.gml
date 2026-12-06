@@ -1,0 +1,15 @@
+event_inherited();
+isMicro = true;
+ADDITIONAL_HEIGHT = 25;
+faceDirection = LEFT;
+dialogueColor = global.palette[13];
+species = SPECIES_PLASMOID;
+hasRequestReward = true;
+mustRequest = false;
+requestScene = CUT_PLASKNIGHT_BOOK;
+requestShortText[0] = scrStringExt("cut_plasknight_book_qs1", 0, DIALOGUE_LENGTH, 0);
+requestEvent = EVENT_KING_EXPAND;
+completedText[0] = scrStringExt("cut_plasknight_book_c1", 0, DIALOGUE_LENGTH, 0);
+completedText[1] = scrStringExt("cut_plasknight_book_c2", 0, DIALOGUE_LENGTH, 0);
+passiveText[0] = scrStringExt("cut_plasknight_book_c1", 0, DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("cut_plasknight_book_c2", 0, DIALOGUE_LENGTH, 0);

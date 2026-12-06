@@ -1,0 +1,13 @@
+event_inherited();
+depth = 200;
+hpMax = 40;
+hp = hpMax;
+doesBump = false;
+image_speed = 0.2;
+shotCountMax = 100;
+shotCount = shotCountMax;
+createBubbles = false;
+direction = 0;
+speed = 0.8;
+shotAngle = 30;
+alarm[0] = 60;

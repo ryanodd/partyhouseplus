@@ -1,0 +1,12 @@
+depth = 1010;
+yy = y;
+ysp = 0.1;
+size = 1;
+image_speed = 0;
+birthed = 0;
+wavecount = 2;
+wavespawndir = 0;
+imginc = 0.04;
+imgindex = 0;
+ysp = 0;
+alarm[1] = 4;

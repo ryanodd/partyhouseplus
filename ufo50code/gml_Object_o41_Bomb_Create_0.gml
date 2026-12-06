@@ -1,0 +1,15 @@
+event_inherited();
+image_speed = 0.3;
+gravityOn = true;
+damage = 4;
+fliesOffScreen = true;
+breakOnGround = true;
+appearSprite = sFX_Flare;
+appearImageSpeed = 0.5;
+appearXShift = 0;
+appearYShift = 0;
+deathSprite = s41_Explosion;
+deathImageSpeed = 0.3;
+deathXShift = -8;
+deathYShift = -8;
+impactSfxType = 1;

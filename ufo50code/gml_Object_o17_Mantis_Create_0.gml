@@ -1,0 +1,18 @@
+event_inherited();
+depth = 50;
+hp = 3000;
+big = true;
+scoreVal = 600;
+blinkSprite = s17_MantisDamage;
+mask_index = s17_Mantis;
+image_speed = 0.2;
+currSpeed = 2;
+direction = 270;
+speed = currSpeed;
+fireTimerMax = 9;
+fireTimer = fireTimerMax;
+stopY = 96;
+pod = instance_create(x, y, o17_MantisPod);
+pod.depth = depth + 1;
+tPod = 0;
+podYOffset = 0;

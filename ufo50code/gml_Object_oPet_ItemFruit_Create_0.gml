@@ -1,0 +1,10 @@
+event_inherited();
+origX = x;
+origY = y;
+floorY = 172;
+inside = false;
+hasShadow = false;
+canBounce = false;
+state = 0;
+timer = 0;
+timerMax = scrIRandomRange(1, 4) * 60 * 60;

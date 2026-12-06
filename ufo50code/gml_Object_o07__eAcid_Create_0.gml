@@ -1,0 +1,14 @@
+depth = 1000;
+maxHP = 10;
+hp = maxHP;
+faceLeft = false;
+bounce = false;
+destroyOnImpact = false;
+damage = 10;
+moveCount = 0;
+invincibility = 0;
+blink = 0;
+blinkToggle = false;
+immuneToElec = true;
+immuneToGrav = true;
+alarm[0] = 1;

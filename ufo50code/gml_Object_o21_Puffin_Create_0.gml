@@ -1,0 +1,9 @@
+WAITING = 1;
+LEAVING = 2;
+RESCUING = 3;
+walrus = -4;
+targetPlat = -4;
+state = WAITING;
+faceDirection = 1;
+droppedShell = false;
+depth = 190;

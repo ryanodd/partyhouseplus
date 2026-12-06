@@ -1,0 +1,9 @@
+state = 0;
+step = 0;
+t = 0;
+life = 1;
+vulnerable = true;
+dFlash = 0;
+myDeathFx = 1;
+myDeathSound = sfx_explosion07b;
+image_speed = 0;

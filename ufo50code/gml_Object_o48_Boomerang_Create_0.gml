@@ -1,0 +1,13 @@
+event_inherited();
+image_speed = 0.2;
+returning = false;
+resources[0] = 0;
+resources[1] = 0;
+resources[2] = 0;
+resources[3] = 0;
+healthUpgrades = 0;
+mapParts = 0;
+itemType = -1;
+meat = 0;
+pause = 0;
+canGrab = true;

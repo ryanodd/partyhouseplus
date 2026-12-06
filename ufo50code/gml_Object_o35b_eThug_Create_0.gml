@@ -1,0 +1,12 @@
+state = 0;
+portraitNum = 1;
+name = scrStringManual("game_51_gods_thug", 0);
+hpMax = 40;
+hp = hpMax;
+spd = 1;
+apMax = 4;
+ap = apMax;
+steps = 0;
+stepsAP = 16;
+canMove = false;
+moved = false;

@@ -1,0 +1,9 @@
+depth = 1;
+t = 0;
+face = 1;
+dAnim = 0;
+tMax = 20;
+xsp = 1;
+ysp = -2;
+ygrav = 0.15;
+image_speed = 0;

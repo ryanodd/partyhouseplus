@@ -1,0 +1,4 @@
+if (open == 0)
+    desc = "A VISE IS ATTACHED TO THE WORKBENCH.";
+else
+    desc = "THE DESTROYED ORNAMENTAL EGG IS CRUSHED IN THE VISE.";

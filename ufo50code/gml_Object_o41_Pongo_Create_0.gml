@@ -1,0 +1,13 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 18;
+dialogueColor = global.palette[14];
+species = SPECIES_PONGO;
+faceDirection = LEFT;
+autoLook = false;
+hasRequestReward = true;
+mustRequest = false;
+requestEvent = EVENT_DOOR_OPENED;
+completedScene = CUT_PONGO;
+passiveText[0] = scrStringExt("pongo_p1", "*", DIALOGUE_LENGTH, 0);
+passiveText[1] = scrStringExt("pongo_p2", "*", DIALOGUE_LENGTH, 0);
+rewardEvent = EVENT_TALK_TO_PONGO;

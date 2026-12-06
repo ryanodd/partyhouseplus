@@ -1,0 +1,1 @@
+TAVERN_VISITS = 4;

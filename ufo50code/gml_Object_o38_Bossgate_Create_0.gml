@@ -1,0 +1,11 @@
+depth = 10;
+image_speed = 0;
+state = 0;
+t = 0;
+img = 0;
+wall = instance_create(x, y - 32, oBlockSq);
+wall.image_xscale = 3;
+wall.image_yscale = 3;
+pilotState = 0;
+pilotLerp = 0;
+num = 0;

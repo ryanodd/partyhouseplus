@@ -1,0 +1,15 @@
+event_inherited();
+ADDITIONAL_HEIGHT = 19;
+faceDirection = LEFT;
+autoTalk = false;
+autoLook = true;
+dialogueColor = global.palette[12];
+species = SPECIES_ALGAEAN;
+hasRequestReward = true;
+requestEvent = EVENT_STOPPED_WAR;
+mustRequest = false;
+requestText[0] = scrStringExt("beldor_merchant_q1", "*", DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("beldor_merchant_q2", "*", DIALOGUE_LENGTH, 0);
+requestShortText = requestText;
+completedText[0] = scrStringExt("beldor_merchant_c1", "*", DIALOGUE_LENGTH, 0);
+passiveText = completedText;

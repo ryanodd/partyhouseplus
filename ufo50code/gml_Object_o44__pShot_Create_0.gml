@@ -1,0 +1,10 @@
+type = 0;
+image_speed = 0.2;
+t = 16;
+damage = 10;
+slow = 0;
+piercing = false;
+penetrate = false;
+antiAir = false;
+flammable = 0;
+fireAttack = false;

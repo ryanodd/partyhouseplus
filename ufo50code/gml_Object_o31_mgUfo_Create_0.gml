@@ -1,0 +1,9 @@
+state = 0;
+dealDamage = true;
+turn = false;
+dir = 0;
+z = -30;
+helper = true;
+t = 0;
+sine = 90;
+xface = 1;

@@ -1,0 +1,13 @@
+takeDamage = false;
+dealDamage = true;
+xVel = 0;
+yVel = 0;
+zVel = 0;
+groundLevel = 0;
+zHeight = groundLevel;
+faceDir = 0;
+legFrame = 0;
+chaseTime = 0;
+targetX = x;
+targetY = y;
+damagePlayerSound = true;

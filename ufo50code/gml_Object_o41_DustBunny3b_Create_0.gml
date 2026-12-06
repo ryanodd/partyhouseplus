@@ -1,0 +1,17 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+ADDITIONAL_HEIGHT = 19;
+faceDirection = LEFT;
+dialogueColor = global.palette[6];
+hasRequestReward = true;
+requestScene = false;
+requestText[0] = scrStringExt("cut_dust_bunny_3b_q1", 0, DIALOGUE_LENGTH, 0);
+requestText[1] = scrStringExt("cut_dust_bunny_3b_q2", 0, DIALOGUE_LENGTH, 0);
+requestShortText = scrStringExt("cut_dust_bunny_3b_qs", 0, DIALOGUE_LENGTH, 0);
+requestObj[0] = o41_SmallDustSpecial;
+requestObj[1] = o41_MicroDustSpecial;
+completedScene = CUT_DUST_BUNNY;
+completedText[0] = false;
+passiveText = scrStringExt("cut_dust_bunny_3b_p", 0, DIALOGUE_LENGTH, 0);

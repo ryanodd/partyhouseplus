@@ -1,0 +1,16 @@
+event_inherited();
+FRICTION = false;
+IGNORE_WALLS = true;
+TOP_BOUNDARY = 20;
+BOTTOM_BOUNDARY = 190;
+LEFT_BOUNDARY = 12;
+RIGHT_BOUNDARY = 372;
+damage = 1;
+SHOOT_PUSH = 1.5;
+SHOOT_BOUNCE = 0;
+SHOOT_THROUGH = false;
+numBounces = 0;
+ignoreThisID = -4;
+lifeTimer = 100;
+groupID = 0;
+depth = 150;

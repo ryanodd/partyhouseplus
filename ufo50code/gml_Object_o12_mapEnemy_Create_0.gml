@@ -1,0 +1,9 @@
+depth = 100;
+image_speed = 0.1;
+kill = false;
+life = 10;
+height = -1;
+canMove = false;
+moveTimer = 0;
+deltaX = 0;
+deltaY = 0;

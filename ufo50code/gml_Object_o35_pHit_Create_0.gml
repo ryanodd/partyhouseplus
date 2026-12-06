@@ -1,0 +1,13 @@
+strikeDir = 0;
+alarm[0] = 2;
+attackPow = round(o35_Game.attackPow * (1 + ((o35_Game.isPowerful > 0) * 0.5)));
+isCritical = false;
+canPierce = false;
+canStun = false;
+ignoreDef = false;
+isPoisoned = 0;
+isBurning = 0;
+isSlowed = 0;
+canBeBlocked = true;
+bonusVsArmor = 0;
+critVsArmor = 0;

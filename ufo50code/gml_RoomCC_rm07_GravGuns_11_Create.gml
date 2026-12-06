@@ -1,0 +1,1 @@
+terminalID = "armory entrance";

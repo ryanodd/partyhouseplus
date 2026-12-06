@@ -1,0 +1,11 @@
+myScene = -1;
+myMessage = -1;
+str[0] = "";
+str[1] = "";
+str[2] = "";
+str[3] = "";
+delayCount = 0;
+delayTick = false;
+autoClose = false;
+alignCenter = false;
+soundText = -1;

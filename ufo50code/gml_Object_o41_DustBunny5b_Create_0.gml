@@ -1,0 +1,10 @@
+event_inherited();
+seed += 2;
+requestGivenMemory = seed;
+completedMemory = seed + 1;
+ADDITIONAL_HEIGHT = 19;
+faceDirection = RIGHT;
+dialogueColor = global.palette[6];
+completedText = scrStringExt("cut_dust_bunny_5b_c", 0, DIALOGUE_LENGTH, 0);
+passiveText = scrStringExt("cut_dust_bunny_5b_p", 0, DIALOGUE_LENGTH, 0);
+rewardStars = 20;

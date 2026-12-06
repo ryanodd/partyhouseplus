@@ -1,0 +1,1 @@
+terminalID = "outside the armory";

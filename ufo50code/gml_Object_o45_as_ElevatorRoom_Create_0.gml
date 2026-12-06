@@ -1,0 +1,10 @@
+depth = 2000000;
+elevator_distance_total = 0;
+elevator_distance_curr = 0;
+elevator_speed = 0;
+elevator_spawn = 0;
+elevator_spawn_count = 0;
+elevator_spawn_number = 0;
+jetpack_guys = 0;
+elevator_BG_pos = 0;
+spawned_enemies = [];

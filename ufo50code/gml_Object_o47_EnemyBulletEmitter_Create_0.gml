@@ -1,0 +1,9 @@
+mom = -4;
+shotdir = 0;
+shotsp = 1;
+burstcount = 0;
+burstamt = 1;
+burstint = 1;
+stickto = -1;
+stickoffsetset = 0;
+alarm[0] = 0;

@@ -1,0 +1,15 @@
+depth = 30;
+skipFrame = true;
+sprite_index = s18_FrogStandD;
+image_speed = 0.1;
+image_angle = 0;
+visible = false;
+tBlink = 0;
+moveTimer = 0;
+deltaX = 0;
+deltaY = 0;
+tx = 0;
+ty = 0;
+td = 0;
+yesNo = -1;
+yesNoWaiting = false;

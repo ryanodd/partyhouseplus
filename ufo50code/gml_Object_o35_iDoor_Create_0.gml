@@ -1,0 +1,13 @@
+ox = 0;
+oy = 0;
+si = 13;
+sirange = 3;
+visRangeMax = 3;
+visRangeMin = 1;
+isWall = false;
+canMove = false;
+locked = false;
+open = false;
+used = false;
+interactName[0] = scrString("env_door_open_prompt");
+interactRange = 1;

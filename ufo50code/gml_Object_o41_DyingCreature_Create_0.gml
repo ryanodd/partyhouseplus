@@ -1,0 +1,10 @@
+event_inherited();
+scr41_InitConstants();
+image_speed = 0;
+timer = 0;
+imageAngle = 0;
+ignoreFloor = true;
+ignoreWalls = true;
+gravityOn = false;
+gravityTimer = 0;
+depth = -15;

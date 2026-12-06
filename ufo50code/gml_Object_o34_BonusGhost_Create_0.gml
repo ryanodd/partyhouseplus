@@ -1,0 +1,9 @@
+depth = 10;
+state = 0;
+t = 0;
+canCollect = false;
+tAnim = 20;
+aImg = 0;
+dFlash = 1;
+yBoost = -0.4;
+image_speed = 0;

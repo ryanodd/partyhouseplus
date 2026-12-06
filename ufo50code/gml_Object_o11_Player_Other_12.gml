@@ -1,0 +1,11 @@
+mute(sfx_slash04);
+scrSfx(sfx_slash07, 5);
+var d = scrFX(s11_FxDust, 0.25, x - (12 * face), y + 4);
+d.image_xscale = face;
+sprite_index = sSlide[skin];
+image_index = 0;
+mask_index = s11_PlayerMaskSlide;
+jumpBuffer = false;
+slideBuffer = false;
+xmomentum = face;
+state = 6;

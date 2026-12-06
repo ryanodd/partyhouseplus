@@ -1,0 +1,9 @@
+depth = -10;
+xsp = 0;
+ysp = 0;
+track = false;
+xx = x;
+yy = y;
+bigStar = false;
+image_index = scrIRandom(7);
+image_speed = 0.25;

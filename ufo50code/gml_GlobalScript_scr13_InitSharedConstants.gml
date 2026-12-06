@@ -1,0 +1,52 @@
+function scr13_InitSharedConstants()
+{
+    AUTO_FIRE_RANGE = 224;
+    AUTO_THROW_RANGE_DYNAMITE = 80;
+    AUTO_THROW_RANGE_MIN_DYNAMITE = 48;
+    AUTO_THROW_RANGE = 56;
+    AUTO_THROW_RANGE_MIN = 16;
+    AUTO_THROW_RANGE_WEAK = 32;
+    COW_HEARING_RANGE = 224;
+    OFFICER_HEARING_RANGE = 320;
+    OFFICER_NOTIFY_RANGE = 120;
+    FIRING_TIME = 40;
+    DIZZY_TIME_PLAYER = 200;
+    DIZZY_TIME_AI = 152;
+    LOAD_TIME = 150;
+    PUNCH_TIME = 24;
+    PUSH_TIME = 24;
+    SIGHT_MEMORY = 2;
+    SHRAPNEL_METAL = 0;
+    SHRAPNEL_WOOD = 1;
+    SHRAPNEL_METAL_STRONG = 2;
+    SHRAPNEL_CRATE = 3;
+    SHRAPNEL_FEATHER = 4;
+    SHRAPNEL_DYNAMITE = 5;
+    SHRAPNEL_CONCRETE = 6;
+    SHRAPNEL_HORSESHOE = 7;
+    PU_AMMO = 1;
+    PU_EXPLODE = 2;
+    PU_JUMP = 3;
+    PU_HP = 4;
+    PU_PUNCH = 5;
+    PU_DRAW = 6;
+    PU_AMMO_SINGLE = 7;
+    NUM_POWERUPS = 6;
+    LEFT = -1;
+    RIGHT = 1;
+    OBJ_PICKUP = 1;
+    OBJ_THROWN = 2;
+    OBJ_CHARACTER = 3;
+    OBJ_WALLSWITCH = 4;
+    OBJ_DESTRUCTIBLE = 5;
+    OBJ_NONE = 0;
+    NUM_MIDDLE_CARS = 4;
+    
+    if (global.cheatID == 3)
+        NUM_MIDDLE_CARS = 3;
+    
+    AMMO_CHANCE_2P = 12;
+    
+    if (global.cheatID == 3)
+        AMMO_CHANCE_2P = 6;
+}

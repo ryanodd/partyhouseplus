@@ -1,0 +1,14 @@
+state = 0;
+t = 0;
+step = 0;
+xsp = -8;
+ysp = 0;
+sine = 90;
+ysin = 0;
+tThrust = 0;
+shoot = false;
+image_speed = 0;
+image_index = 0;
+dad = -4;
+z = 40;
+scr08_perspective();

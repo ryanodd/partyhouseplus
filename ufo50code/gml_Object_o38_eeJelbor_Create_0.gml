@@ -1,0 +1,13 @@
+event_inherited();
+life = -1;
+damageValue = 0;
+deletable = true;
+dAnim = 37;
+image_speed = 0.2;
+face = -1;
+ysp = 1;
+sinmod = 0;
+tDam = 0;
+init = false;
+active = true;
+state = 0;

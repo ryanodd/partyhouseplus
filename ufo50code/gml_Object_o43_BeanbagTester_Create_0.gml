@@ -1,0 +1,10 @@
+event_inherited();
+image_speed = 0.1;
+depth = 500;
+hits = 0;
+justHitID = -4;
+lifeTimer = 0;
+GHOST_OBJECT = true;
+wavy = false;
+waveCycle = 0;
+origin = -4;

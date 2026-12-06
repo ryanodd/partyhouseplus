@@ -1,0 +1,5 @@
+xCamMin = 1152;
+xCamMax = 1152;
+yCamMin = 896;
+yCamMax = 896;
+camMode = 0;

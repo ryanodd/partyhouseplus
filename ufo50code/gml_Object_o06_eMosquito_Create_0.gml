@@ -1,0 +1,18 @@
+event_inherited();
+image_speed = 0.6;
+depth = 200;
+z = 64;
+myDir = 0;
+mySpd = 0;
+isHurt = 0;
+playerTracking = 0;
+playerCollide = true;
+active = false;
+pursuePointX = x;
+pursuePointY = y;
+heightLevel = 1;
+killValue = 0;
+latchOn = -4;
+latchCount = 3;
+distFromLast = 0;
+wobble = 0;

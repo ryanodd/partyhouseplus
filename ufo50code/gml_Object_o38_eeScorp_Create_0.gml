@@ -1,0 +1,11 @@
+event_inherited();
+life = 3;
+t = 20;
+immobile = 2;
+dAnim = 11;
+xdist = 176;
+dir = -1;
+shotpre = false;
+face = -1;
+spd = 0;
+image_speed = 0;

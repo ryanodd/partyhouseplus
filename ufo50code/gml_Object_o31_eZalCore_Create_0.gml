@@ -1,0 +1,11 @@
+event_inherited();
+life = 6;
+invincible = 2;
+dangerous = false;
+dropRate = 0;
+stunnable = false;
+type = 0;
+spd = 0;
+tImg = 0;
+stopTrig = false;
+depth = 10;

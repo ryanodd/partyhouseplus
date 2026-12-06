@@ -1,0 +1,11 @@
+event_inherited();
+depth = 400;
+image_speed = 0.1;
+hp = 30;
+deathType = 1;
+createCountMax = 100;
+createCount = 0;
+state = 0;
+moveCount = 30;
+shotCount = 0;
+shotCountMax = 6;

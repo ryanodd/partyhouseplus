@@ -1,0 +1,13 @@
+t = 999;
+step = 0;
+xPre = 999;
+yPre = 999;
+explosionType = 0;
+tMax = 1;
+stepMax = 3;
+img = s38_ExplosionSmall;
+iSpd = 0.5;
+xVar = 10;
+yVar = 10;
+len = 8;
+dir = scrIRandomRange(0, 23) * 15;

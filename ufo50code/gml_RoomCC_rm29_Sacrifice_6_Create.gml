@@ -1,0 +1,1 @@
+killCredit = true;

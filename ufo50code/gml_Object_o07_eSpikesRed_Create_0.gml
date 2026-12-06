@@ -1,0 +1,11 @@
+depth = 5005;
+image_speed = 0.2;
+damage = 100;
+bounce = true;
+destroyOnImpact = false;
+immuneToElec = true;
+immuneToGrav = true;
+invincibility = 99;
+spr = sprite_index;
+flipCheck = true;
+active = true;

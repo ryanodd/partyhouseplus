@@ -1,5 +1,3 @@
-Cheerleader costs 5 -> 6
-
 Dancer costs 7 -> 6
 
 Introvert 1 pop -> 1 pop 1 cash OR +2 per empty space

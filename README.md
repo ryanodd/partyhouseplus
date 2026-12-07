@@ -29,9 +29,13 @@ Monkey 4 -> 5 pop
 
 Rock Star 3 -> 4 pop
 
+Security costs 4 -> 5
+
+Dancer costs 7 -> 6
+
 Driver costs 3 -> 5
 
-Auctioneer costs 9 -> 10
+Auctioneer costs 9 -> 11
 
 Wrestler costs 9 -> 10
 
@@ -41,15 +45,23 @@ Celebrity 2 pop 3 cash -> 6 pop
 
 Private I. costs 4 -> 5
 
+Mascot costs 5 -> 6
+
+Counselor costs 7 -> 6
+
 Bartender 2 -> 1 cash per trouble
 Bartender costs 11 -> 8
 
 Writer +2 -> +1 pop per trouble
 Writer costs 8 -> 7
 
+Spy costs 8 -> 9
+
 Cute Dog costs 7 -> 8
 
 Host 1 pop -> 1 cash
 
 Cheerleader costs 5 -> 6
+
+Superhero 3 -> 4 pop
 ```

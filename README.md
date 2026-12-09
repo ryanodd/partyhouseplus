@@ -5,8 +5,8 @@ A mod for the game "Party House" in the "UFO 50" game collection on Steam.
 Adjusts some of the costs & abilities of the party house guests.
 
 This mod aims to:
-- Weaken some of the dominant strategies in the game
-- Strengthen some of the less-powerful strategies in the game
+- Weaken some of the dominant guests in the game
+- Strengthen some of the less-useful guests in the game
 - Make the game slightly more difficult overall
 
 ## Usage
@@ -25,11 +25,19 @@ This mod aims to:
 ## Gameplay Changes:
 
 ```
+Old friend costs 2 -> 1
+
+Rich Pal costs 3 -> 2
+
 Monkey 4 -> 5 pop
 
 Rock Star 3 -> 4 pop
 
+Caterer costs 5 -> 6
+
 Security costs 4 -> 5
+
+Comedian costs 5 -> 6
 
 Dancer costs 7 -> 6
 
@@ -42,26 +50,28 @@ Wrestler costs 9 -> 10
 Cupid costs 8 -> 10
 
 Celebrity 2 pop 3 cash -> 6 pop
+Celebrity costs 11 -> 10
 
 Private I. costs 4 -> 5
 
-Mascot costs 5 -> 6
+Mascot costs 5 -> 7
 
 Counselor costs 7 -> 6
 
 Bartender 2 -> 1 cash per trouble
-Bartender costs 11 -> 8
+Bartender costs 11 -> 9
 
 Writer +2 -> +1 pop per trouble
-Writer costs 8 -> 7
 
 Spy costs 8 -> 9
 
 Cute Dog costs 7 -> 8
 
-Host 1 pop -> 1 cash
+Greeter 1 pop -> 1 cash
 
 Cheerleader costs 5 -> 6
 
-Superhero 3 -> 4 pop
+Dinosaur costs 25 -> 30
+
+Dragon costs 30 -> 35
 ```

@@ -25,28 +25,28 @@ function scr36_CreateCard(arg0)
             card.supply = STORE_SUPPLY + 1;
             break;
         case CHAR_COOL_BUDDY_M:
-            card.cost = 2;
+            card.cost = 1;
             card.popularity = 1;
             card.sprite_index = s36_GoodBuddyM;
             card.name = scrString("char_old_friend");
             card.oldfriend = true;
             break;
         case CHAR_COOL_BUDDY_M_2:
-            card.cost = 2;
+            card.cost = 1;
             card.popularity = 1;
             card.sprite_index = s36_GoodBuddy2M;
             card.name = scrStringExt("char_old_friend", 0, 10, 0);
             card.oldfriend = true;
             break;
         case CHAR_COOL_BUDDY_F:
-            card.cost = 2;
+            card.cost = 1;
             card.popularity = 1;
             card.sprite_index = s36_GoodBuddyF;
             card.name = scrStringExt("char_old_friend", 0, 10, 0);
             card.oldfriend = true;
             break;
         case CHAR_COOL_BUDDY_F_2:
-            card.cost = 2;
+            card.cost = 1;
             card.popularity = 1;
             card.sprite_index = s36_GoodBuddy2F;
             card.name = scrStringExt("char_old_friend", 0, 10, 0);
@@ -81,13 +81,13 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_wild_buddy", 0, 10, 0);
             break;
         case CHAR_RICH_FRIEND_M:
-            card.cost = 3;
+            card.cost = 2;
             card.money = 1;
             card.sprite_index = s36_RichFriendM;
             card.name = scrStringExt("char_rich_pal", 0, 10, 0);
             break;
         case CHAR_RICH_FRIEND_F:
-            card.cost = 3;
+            card.cost = 2;
             card.money = 1;
             card.sprite_index = s36_RichFriendF;
             card.name = scrStringExt("char_rich_pal", 0, 10, 0);
@@ -124,7 +124,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_ticket_taker", 0, 10, 0);
             break;
         case CHAR_CATERER:
-            card.cost = 5;
+            card.cost = 6;
             card.popularity = 4;
             card.money = -1;
             card.troublemaker = false;
@@ -158,7 +158,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_watch_dog", 0, 10, 0);
             break;
         case CHAR_COMEDIAN:
-            card.cost = 5;
+            card.cost = 6;
             card.money = -1;
             card.full = 5;
             card.sprite_index = s36_Comedian;
@@ -213,7 +213,7 @@ function scr36_CreateCard(arg0)
             break;
         case CHAR_CELEBRITY:
             card.popularity = 6;
-            card.cost = 11;
+            card.cost = 10;
             card.bring = 2;
             card.sprite_index = s36_Celebrity;
             card.name = scrStringExt("char_celebrity", 0, 10, 0);
@@ -236,7 +236,7 @@ function scr36_CreateCard(arg0)
             break;
         case CHAR_MASCOT:
             card.popularity = 1;
-            card.cost = 6;
+            card.cost = 7;
             card.schoolpride = true;
             card.sprite_index = s36_Mascot;
             card.name = scrStringExt("char_mascot", 0, 10, 0);
@@ -272,14 +272,14 @@ function scr36_CreateCard(arg0)
         case CHAR_BARTENDER:
             card.popularity = 1;
             card.troubleMoneyBonus = 1;
-            card.cost = 8;
+            card.cost = 9;
             card.sprite_index = s36_Bartender;
             card.name = scrStringExt("char_bartender", 0, 10, 0);
             break;
         case CHAR_WRITER:
             card.popularity = 1;
             card.troublePopBonus = 1;
-            card.cost = 7;
+            card.cost = 8;
             card.sprite_index = s36_Writer;
             card.name = scrStringExt("char_writer", 0, 10, 0);
             break;
@@ -348,7 +348,7 @@ function scr36_CreateCard(arg0)
             card.supply = STORE_SUPPLY + 1;
             break;
         case CHAR_DINOSAUR:
-            card.cost = 25;
+            card.cost = 30;
             card.prestige = 1;
             card.prestigeLow = true;
             card.troublemaker = true;
@@ -383,7 +383,7 @@ function scr36_CreateCard(arg0)
             card.supply = STORE_SUPPLY + 1;
             break;
         case CHAR_DRAGON:
-            card.cost = 30;
+            card.cost = 35;
             card.money = -3;
             card.prestige = 1;
             card.sprite_index = s36_Dragon;
@@ -411,7 +411,7 @@ function scr36_CreateCard(arg0)
         case CHAR_SUPERHERO:
             card.cost = 50;
             card.prestige = 1;
-            card.popularity = 4;
+            card.popularity = 3;
             card.sprite_index = s36_Superhero;
             card.name = scrStringExt("char_superhero", 0, 10, 0);
             card.supply = STORE_SUPPLY + 1;

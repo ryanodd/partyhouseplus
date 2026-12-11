@@ -116,7 +116,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_mr_popular", 0, 10, 0);
             break;
         case CHAR_TICKET_TAKER:
-            card.cost = 4;
+            card.cost = 5;
             card.popularity = -1;
             card.money = 2;
             card.troublemaker = false;
@@ -132,7 +132,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_caterer", 0, 10, 0);
             break;
         case CHAR_HIPPY:
-            card.cost = 4;
+            card.cost = 5;
             card.popularity = 1;
             card.peacekeeper = true;
             card.sprite_index = s36_Hippy;
@@ -149,7 +149,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_security", 0, 10, 0);
             break;
         case CHAR_DOG:
-            card.cost = 4;
+            card.cost = 5;
             card.popularity = 2;
             card.troublemaker = false;
             card.peacekeeper = false;
@@ -255,7 +255,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_counselor", 0, 10, 0);
             break;
         case CHAR_STYLIST:
-            card.cost = 7;
+            card.cost = 8;
             card.money = -1;
             card.upgrade = true;
             card.sprite_index = s36_Stylist;
@@ -305,7 +305,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_cute_dog", 0, 10, 0);
             break;
         case CHAR_MAGICIAN:
-            card.cost = 5;
+            card.cost = 7;
             card.popularity = 1;
             card.magicSwap = true;
             card.sprite_index = s36_Magician;
@@ -334,7 +334,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_werewolf", 0, 10, 0);
             break;
         case CHAR_CHEERLEADER:
-            card.cost = 6;
+            card.cost = 7;
             card.popularity = 1;
             card.refresh = true;
             card.sprite_index = s36_Cheerleader;

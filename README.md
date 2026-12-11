@@ -25,7 +25,7 @@ This mod aims to:
 ## Gameplay Changes:
 
 ```
-Old friend costs 2 -> 1
+Old Friend costs 2 -> 1
 
 Rich Pal costs 3 -> 2
 
@@ -33,9 +33,15 @@ Monkey 4 -> 5 pop
 
 Rock Star 3 -> 4 pop
 
+Ticket Taker costs 4 -> 5
+
 Caterer costs 5 -> 6
 
+Hippy costs 4 -> 5
+
 Security costs 4 -> 5
+
+Dog costs 4 -> 5
 
 Comedian costs 5 -> 6
 
@@ -58,6 +64,8 @@ Mascot costs 5 -> 7
 
 Counselor costs 7 -> 6
 
+Stylist costs 7 -> 8
+
 Bartender 2 -> 1 cash per trouble
 Bartender costs 11 -> 9
 
@@ -67,9 +75,11 @@ Spy costs 8 -> 9
 
 Cute Dog costs 7 -> 8
 
+Magician costs 5 -> 7
+
 Greeter 1 pop -> 1 cash
 
-Cheerleader costs 5 -> 6
+Cheerleader costs 5 -> 7
 
 Dinosaur costs 25 -> 30
 

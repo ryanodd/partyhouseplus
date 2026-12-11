@@ -55,7 +55,7 @@ Wrestler costs 9 -> 10
 
 Cupid costs 8 -> 10
 
-Celebrity 2 pop 3 cash -> 6 pop
+Celebrity 2 pop 3 money -> 6 pop
 Celebrity costs 11 -> 10
 
 Private I. costs 4 -> 5
@@ -66,7 +66,7 @@ Counselor costs 7 -> 6
 
 Stylist costs 7 -> 8
 
-Bartender 2 -> 1 cash per trouble
+Bartender 2 -> 1 money per trouble
 Bartender costs 11 -> 9
 
 Writer +2 -> +1 pop per trouble
@@ -77,7 +77,7 @@ Cute Dog costs 7 -> 8
 
 Magician costs 5 -> 7
 
-Greeter 1 pop -> 1 cash
+Greeter 1 pop -> 1 money
 
 Cheerleader costs 5 -> 7
 

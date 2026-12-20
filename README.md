@@ -67,13 +67,13 @@ Counselor costs 7 -> 6
 Stylist costs 7 -> 8
 
 Bartender 2 -> 1 money per trouble
-Bartender costs 11 -> 9
+Bartender costs 11 -> 8
 
 Writer +2 -> +1 pop per trouble
 
 Spy costs 8 -> 9
 
-Cute Dog costs 7 -> 8
+Cute Dog costs 7 -> 9
 
 Magician costs 5 -> 7
 

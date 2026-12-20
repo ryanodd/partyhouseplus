@@ -272,7 +272,7 @@ function scr36_CreateCard(arg0)
         case CHAR_BARTENDER:
             card.popularity = 1;
             card.troubleMoneyBonus = 1;
-            card.cost = 9;
+            card.cost = 8;
             card.sprite_index = s36_Bartender;
             card.name = scrStringExt("char_bartender", 0, 10, 0);
             break;
@@ -298,7 +298,7 @@ function scr36_CreateCard(arg0)
             card.name = scrStringExt("char_spy", 0, 10, 0);
             break;
         case CHAR_CUTE_DOG:
-            card.cost = 8;
+            card.cost = 9;
             card.popularity = 2;
             card.peacekeeper = true;
             card.sprite_index = s36_CuteDog;
